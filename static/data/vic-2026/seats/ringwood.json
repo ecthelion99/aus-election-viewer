@@ -1,0 +1,238 @@
+{
+  "id": "ringwood",
+  "name": "Ringwood",
+  "declared": true,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "Nick McGowan",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ringwood-District-results/Ringwood-results-distribution",
+  "updated": "",
+  "formal": 48984,
+  "informal": 2418,
+  "enrolled": 54911,
+  "majority": 24493,
+  "candidates": [
+    {
+      "name": "Rachel Halse",
+      "party": "Australian Labor Party",
+      "votes": 8838
+    },
+    {
+      "name": "Nick McGowan",
+      "party": "Liberal",
+      "votes": 20016
+    },
+    {
+      "name": "Christopher William Norton",
+      "party": "Labour DLP",
+      "votes": 259
+    },
+    {
+      "name": "Elaine Huang",
+      "party": "Family First",
+      "votes": 980
+    },
+    {
+      "name": "Prue Cutts",
+      "party": "",
+      "votes": 3038
+    },
+    {
+      "name": "Amy Mills",
+      "party": "The Greens",
+      "votes": 8061
+    },
+    {
+      "name": "John O'Connor",
+      "party": "One Nation Victoria",
+      "votes": 5430
+    },
+    {
+      "name": "Lyndon Walker",
+      "party": "Animal Justice Party",
+      "votes": 639
+    },
+    {
+      "name": "Jack Gardner",
+      "party": "Victorian Socialists",
+      "votes": 1723
+    }
+  ],
+  "rounds": [
+    {
+      "from": 2,
+      "transfers": [
+        64,
+        63,
+        0,
+        38,
+        14,
+        34,
+        30,
+        7,
+        9
+      ],
+      "totals": [
+        8902,
+        20079,
+        0,
+        1018,
+        3052,
+        8095,
+        5460,
+        646,
+        1732
+      ]
+    },
+    {
+      "from": 7,
+      "transfers": [
+        64,
+        56,
+        0,
+        67,
+        53,
+        253,
+        41,
+        0,
+        112
+      ],
+      "totals": [
+        8966,
+        20135,
+        0,
+        1085,
+        3105,
+        8348,
+        5501,
+        0,
+        1844
+      ]
+    },
+    {
+      "from": 3,
+      "transfers": [
+        90,
+        275,
+        0,
+        0,
+        178,
+        117,
+        383,
+        0,
+        42
+      ],
+      "totals": [
+        9056,
+        20410,
+        0,
+        0,
+        3283,
+        8465,
+        5884,
+        0,
+        1886
+      ]
+    },
+    {
+      "from": 8,
+      "transfers": [
+        127,
+        52,
+        0,
+        0,
+        190,
+        1464,
+        53,
+        0,
+        0
+      ],
+      "totals": [
+        9183,
+        20462,
+        0,
+        0,
+        3473,
+        9929,
+        5937,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 4,
+      "transfers": [
+        741,
+        859,
+        0,
+        0,
+        0,
+        1692,
+        181,
+        0,
+        0
+      ],
+      "totals": [
+        9924,
+        21321,
+        0,
+        0,
+        0,
+        11621,
+        6118,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 6,
+      "transfers": [
+        287,
+        5042,
+        0,
+        0,
+        0,
+        789,
+        0,
+        0,
+        0
+      ],
+      "totals": [
+        10211,
+        26363,
+        0,
+        0,
+        0,
+        12410,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        2534,
+        0,
+        0,
+        0,
+        7677,
+        0,
+        0,
+        0
+      ],
+      "totals": [
+        0,
+        28897,
+        0,
+        0,
+        0,
+        20087,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

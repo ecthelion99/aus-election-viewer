@@ -1,0 +1,196 @@
+{
+  "id": "lowan",
+  "name": "Lowan",
+  "declared": true,
+  "available": true,
+  "leader": "The Nationals",
+  "leaderName": "Emma Kealy",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Lowan-District-results/Lowan-results-distribution",
+  "updated": "",
+  "formal": 44194,
+  "informal": 3048,
+  "enrolled": 51035,
+  "majority": 22098,
+  "candidates": [
+    {
+      "name": "Kieran Butler",
+      "party": "",
+      "votes": 875
+    },
+    {
+      "name": "Karen Hyslop",
+      "party": "Australian Democrats",
+      "votes": 780
+    },
+    {
+      "name": "Emma Kealy",
+      "party": "The Nationals",
+      "votes": 18830
+    },
+    {
+      "name": "Sue Pavlovich",
+      "party": "Australian Labor Party",
+      "votes": 3635
+    },
+    {
+      "name": "Lee-Ann Elmes",
+      "party": "Family First",
+      "votes": 1010
+    },
+    {
+      "name": "Andrew Partridge",
+      "party": "One Nation Victoria",
+      "votes": 14849
+    },
+    {
+      "name": "Jos Downey",
+      "party": "Victorian Socialists",
+      "votes": 534
+    },
+    {
+      "name": "Jeff Moran",
+      "party": "The Greens",
+      "votes": 3681
+    }
+  ],
+  "rounds": [
+    {
+      "from": 6,
+      "transfers": [
+        12,
+        55,
+        32,
+        37,
+        24,
+        22,
+        0,
+        352
+      ],
+      "totals": [
+        887,
+        835,
+        18862,
+        3672,
+        1034,
+        14871,
+        0,
+        4033
+      ]
+    },
+    {
+      "from": 1,
+      "transfers": [
+        106,
+        0,
+        241,
+        115,
+        67,
+        75,
+        0,
+        231
+      ],
+      "totals": [
+        993,
+        0,
+        19103,
+        3787,
+        1101,
+        14946,
+        0,
+        4264
+      ]
+    },
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        0,
+        494,
+        123,
+        106,
+        117,
+        0,
+        153
+      ],
+      "totals": [
+        0,
+        0,
+        19597,
+        3910,
+        1207,
+        15063,
+        0,
+        4417
+      ]
+    },
+    {
+      "from": 4,
+      "transfers": [
+        0,
+        0,
+        389,
+        147,
+        0,
+        493,
+        0,
+        178
+      ],
+      "totals": [
+        0,
+        0,
+        19986,
+        4057,
+        0,
+        15556,
+        0,
+        4595
+      ]
+    },
+    {
+      "from": 3,
+      "transfers": [
+        0,
+        0,
+        1183,
+        0,
+        0,
+        494,
+        0,
+        2380
+      ],
+      "totals": [
+        0,
+        0,
+        21169,
+        0,
+        0,
+        16050,
+        0,
+        6975
+      ]
+    },
+    {
+      "from": 7,
+      "transfers": [
+        0,
+        0,
+        6006,
+        0,
+        0,
+        969,
+        0,
+        0
+      ],
+      "totals": [
+        0,
+        0,
+        27175,
+        0,
+        0,
+        17019,
+        0,
+        0
+      ]
+    }
+  ]
+}

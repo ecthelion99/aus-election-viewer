@@ -1,0 +1,238 @@
+{
+  "id": "shepparton",
+  "name": "Shepparton",
+  "declared": false,
+  "available": true,
+  "leader": "The Nationals",
+  "leaderName": "Shane Sali",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Shepparton-District-results/Shepparton-results-distribution",
+  "updated": "Monday, 14 December 2026 16:39:56",
+  "formal": 43546,
+  "informal": 3416,
+  "enrolled": 52626,
+  "majority": 21774,
+  "candidates": [
+    {
+      "name": "Shane Sali",
+      "party": "The Nationals",
+      "votes": 19008
+    },
+    {
+      "name": "Alison White",
+      "party": "Family First",
+      "votes": 710
+    },
+    {
+      "name": "Grace Verney",
+      "party": "The Greens",
+      "votes": 1902
+    },
+    {
+      "name": "Karen Hocking",
+      "party": "Victorian Socialists",
+      "votes": 522
+    },
+    {
+      "name": "Lou Costa",
+      "party": "",
+      "votes": 4723
+    },
+    {
+      "name": "Cayla Fin",
+      "party": "Australian Labor Party",
+      "votes": 2570
+    },
+    {
+      "name": "Phillip Bryant",
+      "party": "One Nation Victoria",
+      "votes": 13461
+    },
+    {
+      "name": "Faith Murphy-Ginger",
+      "party": "Animal Justice Party",
+      "votes": 395
+    },
+    {
+      "name": "Johnson Varkey",
+      "party": "",
+      "votes": 255
+    }
+  ],
+  "rounds": [
+    {
+      "from": 8,
+      "transfers": [
+        65,
+        15,
+        10,
+        6,
+        61,
+        20,
+        31,
+        47,
+        0
+      ],
+      "totals": [
+        19073,
+        725,
+        1912,
+        528,
+        4784,
+        2590,
+        13492,
+        442,
+        0
+      ]
+    },
+    {
+      "from": 7,
+      "transfers": [
+        57,
+        64,
+        93,
+        30,
+        65,
+        36,
+        97,
+        0,
+        0
+      ],
+      "totals": [
+        19130,
+        789,
+        2005,
+        558,
+        4849,
+        2626,
+        13589,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 3,
+      "transfers": [
+        58,
+        32,
+        276,
+        0,
+        143,
+        34,
+        15,
+        0,
+        0
+      ],
+      "totals": [
+        19188,
+        821,
+        2281,
+        0,
+        4992,
+        2660,
+        13604,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 1,
+      "transfers": [
+        270,
+        0,
+        127,
+        0,
+        115,
+        68,
+        241,
+        0,
+        0
+      ],
+      "totals": [
+        19458,
+        0,
+        2408,
+        0,
+        5107,
+        2728,
+        13845,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 2,
+      "transfers": [
+        609,
+        0,
+        0,
+        0,
+        877,
+        802,
+        120,
+        0,
+        0
+      ],
+      "totals": [
+        20067,
+        0,
+        0,
+        0,
+        5984,
+        3530,
+        13965,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 5,
+      "transfers": [
+        1308,
+        0,
+        0,
+        0,
+        1895,
+        0,
+        327,
+        0,
+        0
+      ],
+      "totals": [
+        21375,
+        0,
+        0,
+        0,
+        7879,
+        0,
+        14292,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 4,
+      "transfers": [
+        6659,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1220,
+        0,
+        0
+      ],
+      "totals": [
+        28034,
+        0,
+        0,
+        0,
+        0,
+        0,
+        15512,
+        0,
+        0
+      ]
+    }
+  ]
+}

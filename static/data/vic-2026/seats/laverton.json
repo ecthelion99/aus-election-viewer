@@ -1,0 +1,238 @@
+{
+  "id": "laverton",
+  "name": "Laverton",
+  "declared": false,
+  "available": true,
+  "leader": "Australian Labor Party",
+  "leaderName": "Sarah Connolly",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Laverton-District-results/Laverton-results-distribution",
+  "updated": "Monday, 14 December 2026 16:39:43",
+  "formal": 45415,
+  "informal": 4057,
+  "enrolled": 56046,
+  "majority": 22708,
+  "candidates": [
+    {
+      "name": "Lucy Nguyen",
+      "party": "The Greens",
+      "votes": 8666
+    },
+    {
+      "name": "Emma Mendelsohn",
+      "party": "The West Party",
+      "votes": 747
+    },
+    {
+      "name": "Rufo Paredes",
+      "party": "One Nation Victoria",
+      "votes": 6728
+    },
+    {
+      "name": "Jo Garcia",
+      "party": "Family First",
+      "votes": 1063
+    },
+    {
+      "name": "Sarah Connolly",
+      "party": "Australian Labor Party",
+      "votes": 12491
+    },
+    {
+      "name": "Shohre Mansouri Jajaee",
+      "party": "Animal Justice Party",
+      "votes": 518
+    },
+    {
+      "name": "Suchithra Chittedi",
+      "party": "The Republican",
+      "votes": 300
+    },
+    {
+      "name": "Ghada Noune",
+      "party": "Liberal",
+      "votes": 11869
+    },
+    {
+      "name": "Van Thanh Rudd",
+      "party": "Victorian Socialists",
+      "votes": 3033
+    }
+  ],
+  "rounds": [
+    {
+      "from": 6,
+      "transfers": [
+        46,
+        33,
+        18,
+        17,
+        78,
+        19,
+        0,
+        66,
+        23
+      ],
+      "totals": [
+        8712,
+        780,
+        6746,
+        1080,
+        12569,
+        537,
+        0,
+        11935,
+        3056
+      ]
+    },
+    {
+      "from": 5,
+      "transfers": [
+        156,
+        46,
+        30,
+        100,
+        74,
+        0,
+        0,
+        46,
+        85
+      ],
+      "totals": [
+        8868,
+        826,
+        6776,
+        1180,
+        12643,
+        0,
+        0,
+        11981,
+        3141
+      ]
+    },
+    {
+      "from": 1,
+      "transfers": [
+        225,
+        0,
+        115,
+        170,
+        119,
+        0,
+        0,
+        116,
+        81
+      ],
+      "totals": [
+        9093,
+        0,
+        6891,
+        1350,
+        12762,
+        0,
+        0,
+        12097,
+        3222
+      ]
+    },
+    {
+      "from": 3,
+      "transfers": [
+        305,
+        0,
+        408,
+        0,
+        204,
+        0,
+        0,
+        264,
+        169
+      ],
+      "totals": [
+        9398,
+        0,
+        7299,
+        0,
+        12966,
+        0,
+        0,
+        12361,
+        3391
+      ]
+    },
+    {
+      "from": 8,
+      "transfers": [
+        2575,
+        0,
+        114,
+        0,
+        357,
+        0,
+        0,
+        345,
+        0
+      ],
+      "totals": [
+        11973,
+        0,
+        7413,
+        0,
+        13323,
+        0,
+        0,
+        12706,
+        0
+      ]
+    },
+    {
+      "from": 2,
+      "transfers": [
+        1567,
+        0,
+        0,
+        0,
+        802,
+        0,
+        0,
+        5044,
+        0
+      ],
+      "totals": [
+        13540,
+        0,
+        0,
+        0,
+        14125,
+        0,
+        0,
+        17750,
+        0
+      ]
+    },
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        0,
+        0,
+        0,
+        10080,
+        0,
+        0,
+        3460,
+        0
+      ],
+      "totals": [
+        0,
+        0,
+        0,
+        0,
+        24205,
+        0,
+        0,
+        21210,
+        0
+      ]
+    }
+  ]
+}

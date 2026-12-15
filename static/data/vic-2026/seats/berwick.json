@@ -1,0 +1,238 @@
+{
+  "id": "berwick",
+  "name": "Berwick",
+  "declared": true,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "Brad Battin",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Berwick-District-results/Berwick-results-distribution",
+  "updated": "",
+  "formal": 58405,
+  "informal": 3543,
+  "enrolled": 67010,
+  "majority": 29203,
+  "candidates": [
+    {
+      "name": "Rana Khan",
+      "party": "Australian Labor Party",
+      "votes": 8728
+    },
+    {
+      "name": "Roshan De Silva",
+      "party": "The Greens",
+      "votes": 7631
+    },
+    {
+      "name": "Vincenzo De Paolis",
+      "party": "Family First",
+      "votes": 1149
+    },
+    {
+      "name": "Michael Piastrino",
+      "party": "One Nation Victoria",
+      "votes": 11269
+    },
+    {
+      "name": "Brad Battin",
+      "party": "Liberal",
+      "votes": 27656
+    },
+    {
+      "name": "Scott Dowling",
+      "party": "Citizens Party",
+      "votes": 248
+    },
+    {
+      "name": "David John",
+      "party": "",
+      "votes": 366
+    },
+    {
+      "name": "Nalinda Amarasiri Gunawardana",
+      "party": "Victorian Socialists",
+      "votes": 887
+    },
+    {
+      "name": "Ethelyn King",
+      "party": "Libertarian (formerly Liberal Democrats)",
+      "votes": 471
+    }
+  ],
+  "rounds": [
+    {
+      "from": 5,
+      "transfers": [
+        24,
+        37,
+        30,
+        36,
+        49,
+        0,
+        36,
+        20,
+        16
+      ],
+      "totals": [
+        8752,
+        7668,
+        1179,
+        11305,
+        27705,
+        0,
+        402,
+        907,
+        487
+      ]
+    },
+    {
+      "from": 6,
+      "transfers": [
+        52,
+        73,
+        57,
+        35,
+        77,
+        0,
+        0,
+        55,
+        53
+      ],
+      "totals": [
+        8804,
+        7741,
+        1236,
+        11340,
+        27782,
+        0,
+        0,
+        962,
+        540
+      ]
+    },
+    {
+      "from": 8,
+      "transfers": [
+        33,
+        54,
+        199,
+        67,
+        124,
+        0,
+        0,
+        63,
+        0
+      ],
+      "totals": [
+        8837,
+        7795,
+        1435,
+        11407,
+        27906,
+        0,
+        0,
+        1025,
+        0
+      ]
+    },
+    {
+      "from": 7,
+      "transfers": [
+        93,
+        733,
+        54,
+        34,
+        111,
+        0,
+        0,
+        0,
+        0
+      ],
+      "totals": [
+        8930,
+        8528,
+        1489,
+        11441,
+        28017,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 2,
+      "transfers": [
+        171,
+        343,
+        0,
+        631,
+        344,
+        0,
+        0,
+        0,
+        0
+      ],
+      "totals": [
+        9101,
+        8871,
+        0,
+        12072,
+        28361,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 1,
+      "transfers": [
+        6269,
+        0,
+        0,
+        638,
+        1964,
+        0,
+        0,
+        0,
+        0
+      ],
+      "totals": [
+        15370,
+        0,
+        0,
+        12710,
+        30325,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 3,
+      "transfers": [
+        1294,
+        0,
+        0,
+        0,
+        11416,
+        0,
+        0,
+        0,
+        0
+      ],
+      "totals": [
+        16664,
+        0,
+        0,
+        0,
+        41741,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

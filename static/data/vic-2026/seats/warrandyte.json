@@ -1,0 +1,124 @@
+{
+  "id": "warrandyte",
+  "name": "Warrandyte",
+  "declared": true,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "Nicole Werner",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Warrandyte-District-results/Warrandyte-results-distribution",
+  "updated": "",
+  "formal": 47413,
+  "informal": 1246,
+  "enrolled": 52068,
+  "majority": 23707,
+  "candidates": [
+    {
+      "name": "John Stanley",
+      "party": "Victorian Socialists",
+      "votes": 1500
+    },
+    {
+      "name": "Nicole Werner",
+      "party": "Liberal",
+      "votes": 26146
+    },
+    {
+      "name": "Rebecca Paterson",
+      "party": "Australian Labor Party",
+      "votes": 6588
+    },
+    {
+      "name": "Caleb Schwab",
+      "party": "Libertarian (formerly Liberal Democrats)",
+      "votes": 433
+    },
+    {
+      "name": "Vanessa Muradian",
+      "party": "The Greens",
+      "votes": 6539
+    },
+    {
+      "name": "Mark Burnside",
+      "party": "One Nation Victoria",
+      "votes": 6207
+    }
+  ],
+  "rounds": [
+    {
+      "from": 3,
+      "transfers": [
+        51,
+        154,
+        27,
+        0,
+        66,
+        135
+      ],
+      "totals": [
+        1551,
+        26300,
+        6615,
+        0,
+        6605,
+        6342
+      ]
+    },
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        204,
+        164,
+        0,
+        1139,
+        44
+      ],
+      "totals": [
+        0,
+        26504,
+        6779,
+        0,
+        7744,
+        6386
+      ]
+    },
+    {
+      "from": 5,
+      "transfers": [
+        0,
+        5494,
+        250,
+        0,
+        642,
+        0
+      ],
+      "totals": [
+        0,
+        31998,
+        7029,
+        0,
+        8386,
+        0
+      ]
+    },
+    {
+      "from": 2,
+      "transfers": [
+        0,
+        1707,
+        0,
+        0,
+        5322,
+        0
+      ],
+      "totals": [
+        0,
+        33705,
+        0,
+        0,
+        13708,
+        0
+      ]
+    }
+  ]
+}

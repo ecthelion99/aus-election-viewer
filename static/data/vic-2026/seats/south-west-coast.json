@@ -1,0 +1,124 @@
+{
+  "id": "south-west-coast",
+  "name": "South-West Coast",
+  "declared": true,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "Roma Britnell",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/South-West-Coast-District-results/South-West-Coast-results-distribution",
+  "updated": "",
+  "formal": 49032,
+  "informal": 1574,
+  "enrolled": 54428,
+  "majority": 24517,
+  "candidates": [
+    {
+      "name": "Tamhas Buchan",
+      "party": "Family First",
+      "votes": 1281
+    },
+    {
+      "name": "Richard Hughes",
+      "party": "One Nation Victoria",
+      "votes": 13669
+    },
+    {
+      "name": "Andrew Govanstone",
+      "party": "Australian Labor Party",
+      "votes": 5842
+    },
+    {
+      "name": "Silver Rose Watts",
+      "party": "The Greens",
+      "votes": 5713
+    },
+    {
+      "name": "Roma Britnell",
+      "party": "Liberal",
+      "votes": 21358
+    },
+    {
+      "name": "Hera Sheppard",
+      "party": "Victorian Socialists",
+      "votes": 1169
+    }
+  ],
+  "rounds": [
+    {
+      "from": 5,
+      "transfers": [
+        75,
+        38,
+        125,
+        842,
+        89,
+        0
+      ],
+      "totals": [
+        1356,
+        13707,
+        5967,
+        6555,
+        21447,
+        0
+      ]
+    },
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        671,
+        165,
+        235,
+        285,
+        0
+      ],
+      "totals": [
+        0,
+        14378,
+        6132,
+        6790,
+        21732,
+        0
+      ]
+    },
+    {
+      "from": 2,
+      "transfers": [
+        0,
+        608,
+        0,
+        4598,
+        926,
+        0
+      ],
+      "totals": [
+        0,
+        14986,
+        0,
+        11388,
+        22658,
+        0
+      ]
+    },
+    {
+      "from": 3,
+      "transfers": [
+        0,
+        1509,
+        0,
+        0,
+        9879,
+        0
+      ],
+      "totals": [
+        0,
+        16495,
+        0,
+        0,
+        32537,
+        0
+      ]
+    }
+  ]
+}

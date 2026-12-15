@@ -1,0 +1,238 @@
+{
+  "id": "richmond",
+  "name": "Richmond",
+  "declared": false,
+  "available": true,
+  "leader": "The Greens",
+  "leaderName": "Gabrielle de Vietri",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Richmond-District-results/Richmond-results-distribution",
+  "updated": "Monday, 14 December 2026 16:39:53",
+  "formal": 41876,
+  "informal": 2180,
+  "enrolled": 49900,
+  "majority": 20939,
+  "candidates": [
+    {
+      "name": "Harrison Rindfleish",
+      "party": "One Nation Victoria",
+      "votes": 2532
+    },
+    {
+      "name": "Charles Aponso",
+      "party": "Liberal",
+      "votes": 9563
+    },
+    {
+      "name": "Chris Dite",
+      "party": "Victorian Socialists",
+      "votes": 4318
+    },
+    {
+      "name": "Sarah McKenzie",
+      "party": "Australian Labor Party",
+      "votes": 7668
+    },
+    {
+      "name": "Christine Maynard",
+      "party": "",
+      "votes": 215
+    },
+    {
+      "name": "Bernadette Gray",
+      "party": "Libertarian (formerly Liberal Democrats)",
+      "votes": 191
+    },
+    {
+      "name": "Jack Pead-Philipson",
+      "party": "Australian Democrats",
+      "votes": 629
+    },
+    {
+      "name": "Gabrielle de Vietri",
+      "party": "The Greens",
+      "votes": 15981
+    },
+    {
+      "name": "David Meyer",
+      "party": "",
+      "votes": 779
+    }
+  ],
+  "rounds": [
+    {
+      "from": 5,
+      "transfers": [
+        49,
+        52,
+        10,
+        13,
+        11,
+        0,
+        27,
+        12,
+        17
+      ],
+      "totals": [
+        2581,
+        9615,
+        4328,
+        7681,
+        226,
+        0,
+        656,
+        15993,
+        796
+      ]
+    },
+    {
+      "from": 4,
+      "transfers": [
+        16,
+        34,
+        14,
+        35,
+        0,
+        0,
+        18,
+        13,
+        96
+      ],
+      "totals": [
+        2597,
+        9649,
+        4342,
+        7716,
+        0,
+        0,
+        674,
+        16006,
+        892
+      ]
+    },
+    {
+      "from": 6,
+      "transfers": [
+        17,
+        86,
+        126,
+        128,
+        0,
+        0,
+        0,
+        228,
+        89
+      ],
+      "totals": [
+        2614,
+        9735,
+        4468,
+        7844,
+        0,
+        0,
+        0,
+        16234,
+        981
+      ]
+    },
+    {
+      "from": 8,
+      "transfers": [
+        107,
+        273,
+        116,
+        183,
+        0,
+        0,
+        0,
+        302,
+        0
+      ],
+      "totals": [
+        2721,
+        10008,
+        4584,
+        8027,
+        0,
+        0,
+        0,
+        16536,
+        0
+      ]
+    },
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        2203,
+        216,
+        122,
+        0,
+        0,
+        0,
+        180,
+        0
+      ],
+      "totals": [
+        0,
+        12211,
+        4800,
+        8149,
+        0,
+        0,
+        0,
+        16716,
+        0
+      ]
+    },
+    {
+      "from": 2,
+      "transfers": [
+        0,
+        273,
+        0,
+        532,
+        0,
+        0,
+        0,
+        3995,
+        0
+      ],
+      "totals": [
+        0,
+        12484,
+        0,
+        8681,
+        0,
+        0,
+        0,
+        20711,
+        0
+      ]
+    },
+    {
+      "from": 3,
+      "transfers": [
+        0,
+        1522,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7159,
+        0
+      ],
+      "totals": [
+        0,
+        14006,
+        0,
+        0,
+        0,
+        0,
+        0,
+        27870,
+        0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "id": "wendouree",
+  "name": "Wendouree",
+  "declared": false,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "Gav Ronan",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Wendouree-District-results/Wendouree-results-distribution",
+  "updated": "Monday, 14 December 2026 16:39:59",
+  "formal": 46339,
+  "informal": 2492,
+  "enrolled": 53581,
+  "majority": 23170,
+  "candidates": [
+    {
+      "name": "Juliana Addison",
+      "party": "Australian Labor Party",
+      "votes": 11191
+    },
+    {
+      "name": "Stuart Robinson",
+      "party": "One Nation Victoria",
+      "votes": 10807
+    },
+    {
+      "name": "Ruth Byrne",
+      "party": "Family First",
+      "votes": 1272
+    },
+    {
+      "name": "Chris Meagher",
+      "party": "Victorian Socialists",
+      "votes": 1490
+    },
+    {
+      "name": "Gav Ronan",
+      "party": "Liberal",
+      "votes": 12980
+    },
+    {
+      "name": "Melissa Collins",
+      "party": "Animal Justice Party",
+      "votes": 1112
+    },
+    {
+      "name": "Ellen Burns",
+      "party": "The Greens",
+      "votes": 7487
+    }
+  ],
+  "rounds": [
+    {
+      "from": 5,
+      "transfers": [
+        100,
+        90,
+        178,
+        148,
+        87,
+        0,
+        509
+      ],
+      "totals": [
+        11291,
+        10897,
+        1450,
+        1638,
+        13067,
+        0,
+        7996
+      ]
+    },
+    {
+      "from": 2,
+      "transfers": [
+        184,
+        531,
+        0,
+        192,
+        286,
+        0,
+        257
+      ],
+      "totals": [
+        11475,
+        11428,
+        0,
+        1830,
+        13353,
+        0,
+        8253
+      ]
+    },
+    {
+      "from": 3,
+      "transfers": [
+        205,
+        117,
+        0,
+        0,
+        135,
+        0,
+        1373
+      ],
+      "totals": [
+        11680,
+        11545,
+        0,
+        0,
+        13488,
+        0,
+        9626
+      ]
+    },
+    {
+      "from": 6,
+      "transfers": [
+        7434,
+        705,
+        0,
+        0,
+        1487,
+        0,
+        0
+      ],
+      "totals": [
+        19114,
+        12250,
+        0,
+        0,
+        14975,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 1,
+      "transfers": [
+        1719,
+        0,
+        0,
+        0,
+        10531,
+        0,
+        0
+      ],
+      "totals": [
+        20833,
+        0,
+        0,
+        0,
+        25506,
+        0,
+        0
+      ]
+    }
+  ]
+}

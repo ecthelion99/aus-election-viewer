@@ -1,0 +1,124 @@
+{
+  "id": "oakleigh",
+  "name": "Oakleigh",
+  "declared": true,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "Martin Jung",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Oakleigh-District-results/Oakleigh-results-distribution",
+  "updated": "",
+  "formal": 48321,
+  "informal": 1261,
+  "enrolled": 54228,
+  "majority": 24161,
+  "candidates": [
+    {
+      "name": "Hsiang-Han Hsieh",
+      "party": "The Greens",
+      "votes": 9948
+    },
+    {
+      "name": "Steve Dimopoulos",
+      "party": "Australian Labor Party",
+      "votes": 12204
+    },
+    {
+      "name": "Martin Jung",
+      "party": "Liberal",
+      "votes": 17113
+    },
+    {
+      "name": "Brooke Carter",
+      "party": "One Nation Victoria",
+      "votes": 6219
+    },
+    {
+      "name": "Matthew Grinter",
+      "party": "Family First",
+      "votes": 848
+    },
+    {
+      "name": "Rowdy Bugter",
+      "party": "Victorian Socialists",
+      "votes": 1989
+    }
+  ],
+  "rounds": [
+    {
+      "from": 4,
+      "transfers": [
+        112,
+        77,
+        213,
+        314,
+        0,
+        132
+      ],
+      "totals": [
+        10060,
+        12281,
+        17326,
+        6533,
+        0,
+        2121
+      ]
+    },
+    {
+      "from": 5,
+      "transfers": [
+        1733,
+        206,
+        91,
+        91,
+        0,
+        0
+      ],
+      "totals": [
+        11793,
+        12487,
+        17417,
+        6624,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 3,
+      "transfers": [
+        684,
+        437,
+        5503,
+        0,
+        0,
+        0
+      ],
+      "totals": [
+        12477,
+        12924,
+        22920,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        10151,
+        2326,
+        0,
+        0,
+        0
+      ],
+      "totals": [
+        0,
+        23075,
+        25246,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

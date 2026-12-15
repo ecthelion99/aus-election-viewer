@@ -1,0 +1,238 @@
+{
+  "id": "ovens-valley",
+  "name": "Ovens Valley",
+  "declared": false,
+  "available": true,
+  "leader": "The Nationals",
+  "leaderName": "Tim McCurdy",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ovens-Valley-District-results/Ovens-Valley-results-distribution",
+  "updated": "Monday, 14 December 2026 16:39:51",
+  "formal": 42082,
+  "informal": 2781,
+  "enrolled": 49586,
+  "majority": 21042,
+  "candidates": [
+    {
+      "name": "Tim McCurdy",
+      "party": "The Nationals",
+      "votes": 14572
+    },
+    {
+      "name": "Julian Fidge",
+      "party": "Libertarian (formerly Liberal Democrats)",
+      "votes": 947
+    },
+    {
+      "name": "Bronwyn Murphy",
+      "party": "Victorian Socialists",
+      "votes": 415
+    },
+    {
+      "name": "James Rouel",
+      "party": "One Nation Victoria",
+      "votes": 12329
+    },
+    {
+      "name": "Steve Manning",
+      "party": "",
+      "votes": 8553
+    },
+    {
+      "name": "Carol Norton-Smith",
+      "party": "Family First",
+      "votes": 437
+    },
+    {
+      "name": "Jennifer Smith",
+      "party": "Australian Labor Party",
+      "votes": 2292
+    },
+    {
+      "name": "Benjamin Gilbert",
+      "party": "The Greens",
+      "votes": 2037
+    },
+    {
+      "name": "Sue Litchfield",
+      "party": "Animal Justice Party",
+      "votes": 500
+    }
+  ],
+  "rounds": [
+    {
+      "from": 2,
+      "transfers": [
+        13,
+        16,
+        0,
+        12,
+        107,
+        8,
+        21,
+        189,
+        49
+      ],
+      "totals": [
+        14585,
+        963,
+        0,
+        12341,
+        8660,
+        445,
+        2313,
+        2226,
+        549
+      ]
+    },
+    {
+      "from": 5,
+      "transfers": [
+        78,
+        59,
+        0,
+        145,
+        45,
+        0,
+        31,
+        39,
+        48
+      ],
+      "totals": [
+        14663,
+        1022,
+        0,
+        12486,
+        8705,
+        0,
+        2344,
+        2265,
+        597
+      ]
+    },
+    {
+      "from": 8,
+      "transfers": [
+        75,
+        31,
+        0,
+        60,
+        127,
+        0,
+        55,
+        249,
+        0
+      ],
+      "totals": [
+        14738,
+        1053,
+        0,
+        12546,
+        8832,
+        0,
+        2399,
+        2514,
+        0
+      ]
+    },
+    {
+      "from": 1,
+      "transfers": [
+        461,
+        0,
+        0,
+        309,
+        133,
+        0,
+        57,
+        93,
+        0
+      ],
+      "totals": [
+        15199,
+        0,
+        0,
+        12855,
+        8965,
+        0,
+        2456,
+        2607,
+        0
+      ]
+    },
+    {
+      "from": 6,
+      "transfers": [
+        460,
+        0,
+        0,
+        142,
+        488,
+        0,
+        0,
+        1366,
+        0
+      ],
+      "totals": [
+        15659,
+        0,
+        0,
+        12997,
+        9453,
+        0,
+        0,
+        3973,
+        0
+      ]
+    },
+    {
+      "from": 7,
+      "transfers": [
+        888,
+        0,
+        0,
+        241,
+        2844,
+        0,
+        0,
+        0,
+        0
+      ],
+      "totals": [
+        16547,
+        0,
+        0,
+        13238,
+        12297,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 4,
+      "transfers": [
+        10251,
+        0,
+        0,
+        2046,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "totals": [
+        26798,
+        0,
+        0,
+        15284,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

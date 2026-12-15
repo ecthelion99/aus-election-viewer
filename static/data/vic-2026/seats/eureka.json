@@ -1,0 +1,238 @@
+{
+  "id": "eureka",
+  "name": "Eureka",
+  "declared": false,
+  "available": true,
+  "leader": "One Nation Victoria",
+  "leaderName": "Paul Ballinger",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Eureka-District-results/Eureka-results-distribution",
+  "updated": "Monday, 14 December 2026 16:39:37",
+  "formal": 50242,
+  "informal": 3725,
+  "enrolled": 58117,
+  "majority": 25122,
+  "candidates": [
+    {
+      "name": "Belinda Zivkovic",
+      "party": "",
+      "votes": 1259
+    },
+    {
+      "name": "Sam McColl",
+      "party": "The Greens",
+      "votes": 7394
+    },
+    {
+      "name": "Michaela Settle",
+      "party": "Australian Labor Party",
+      "votes": 8419
+    },
+    {
+      "name": "Andy Raven",
+      "party": "Victorian Socialists",
+      "votes": 1177
+    },
+    {
+      "name": "Ian Maxwell Harkness",
+      "party": "Family First",
+      "votes": 1027
+    },
+    {
+      "name": "Wendy Morrison",
+      "party": "Animal Justice Party",
+      "votes": 869
+    },
+    {
+      "name": "Paul Ballinger",
+      "party": "One Nation Victoria",
+      "votes": 15257
+    },
+    {
+      "name": "Emma Muir",
+      "party": "Liberal",
+      "votes": 13827
+    },
+    {
+      "name": "Steven Venditti-Taylor",
+      "party": "",
+      "votes": 1013
+    }
+  ],
+  "rounds": [
+    {
+      "from": 5,
+      "transfers": [
+        61,
+        325,
+        71,
+        78,
+        182,
+        0,
+        64,
+        56,
+        32
+      ],
+      "totals": [
+        1320,
+        7719,
+        8490,
+        1255,
+        1209,
+        0,
+        15321,
+        13883,
+        1045
+      ]
+    },
+    {
+      "from": 8,
+      "transfers": [
+        244,
+        99,
+        119,
+        17,
+        43,
+        0,
+        122,
+        401,
+        0
+      ],
+      "totals": [
+        1564,
+        7818,
+        8609,
+        1272,
+        1252,
+        0,
+        15443,
+        14284,
+        0
+      ]
+    },
+    {
+      "from": 4,
+      "transfers": [
+        150,
+        173,
+        117,
+        130,
+        0,
+        0,
+        492,
+        190,
+        0
+      ],
+      "totals": [
+        1714,
+        7991,
+        8726,
+        1402,
+        0,
+        0,
+        15935,
+        14474,
+        0
+      ]
+    },
+    {
+      "from": 3,
+      "transfers": [
+        191,
+        972,
+        147,
+        0,
+        0,
+        0,
+        51,
+        41,
+        0
+      ],
+      "totals": [
+        1905,
+        8963,
+        8873,
+        0,
+        0,
+        0,
+        15986,
+        14515,
+        0
+      ]
+    },
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        1105,
+        278,
+        0,
+        0,
+        0,
+        235,
+        287,
+        0
+      ],
+      "totals": [
+        0,
+        10068,
+        9151,
+        0,
+        0,
+        0,
+        16221,
+        14802,
+        0
+      ]
+    },
+    {
+      "from": 2,
+      "transfers": [
+        0,
+        7479,
+        0,
+        0,
+        0,
+        0,
+        648,
+        1024,
+        0
+      ],
+      "totals": [
+        0,
+        17547,
+        0,
+        0,
+        0,
+        0,
+        16869,
+        15826,
+        0
+      ]
+    },
+    {
+      "from": 7,
+      "transfers": [
+        0,
+        3962,
+        0,
+        0,
+        0,
+        0,
+        11864,
+        0,
+        0
+      ],
+      "totals": [
+        0,
+        21509,
+        0,
+        0,
+        0,
+        0,
+        28733,
+        0,
+        0
+      ]
+    }
+  ]
+}

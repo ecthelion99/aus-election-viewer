@@ -1,0 +1,284 @@
+{
+  "id": "greenvale",
+  "name": "Greenvale",
+  "declared": false,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "Jim Overend",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Greenvale-District-results/Greenvale-results-distribution",
+  "updated": "Monday, 14 December 2026 16:39:40",
+  "formal": 43081,
+  "informal": 4793,
+  "enrolled": 55541,
+  "majority": 21541,
+  "candidates": [
+    {
+      "name": "Hassan Said",
+      "party": "",
+      "votes": 2652
+    },
+    {
+      "name": "Kirill Smelov",
+      "party": "Victorian Socialists",
+      "votes": 2067
+    },
+    {
+      "name": "Declan McGinness",
+      "party": "The Greens",
+      "votes": 4660
+    },
+    {
+      "name": "Chris Moore",
+      "party": "One Nation Victoria",
+      "votes": 10029
+    },
+    {
+      "name": "Yehya Zoughaib",
+      "party": "",
+      "votes": 614
+    },
+    {
+      "name": "Mazen Yohanna",
+      "party": "Citizens Party",
+      "votes": 1016
+    },
+    {
+      "name": "Michael Titheridge",
+      "party": "Family First",
+      "votes": 783
+    },
+    {
+      "name": "Rosanna Furina",
+      "party": "Animal Justice Party",
+      "votes": 479
+    },
+    {
+      "name": "Jim Overend",
+      "party": "Liberal",
+      "votes": 10697
+    },
+    {
+      "name": "Iwan Walters",
+      "party": "Australian Labor Party",
+      "votes": 10084
+    }
+  ],
+  "rounds": [
+    {
+      "from": 7,
+      "transfers": [
+        22,
+        36,
+        92,
+        36,
+        16,
+        32,
+        132,
+        0,
+        51,
+        62
+      ],
+      "totals": [
+        2674,
+        2103,
+        4752,
+        10065,
+        630,
+        1048,
+        915,
+        0,
+        10748,
+        10146
+      ]
+    },
+    {
+      "from": 4,
+      "transfers": [
+        288,
+        20,
+        49,
+        32,
+        0,
+        47,
+        30,
+        0,
+        125,
+        39
+      ],
+      "totals": [
+        2962,
+        2123,
+        4801,
+        10097,
+        0,
+        1095,
+        945,
+        0,
+        10873,
+        10185
+      ]
+    },
+    {
+      "from": 6,
+      "transfers": [
+        61,
+        62,
+        115,
+        235,
+        0,
+        185,
+        0,
+        0,
+        173,
+        114
+      ],
+      "totals": [
+        3023,
+        2185,
+        4916,
+        10332,
+        0,
+        1280,
+        0,
+        0,
+        11046,
+        10299
+      ]
+    },
+    {
+      "from": 5,
+      "transfers": [
+        181,
+        79,
+        146,
+        334,
+        0,
+        0,
+        0,
+        0,
+        277,
+        263
+      ],
+      "totals": [
+        3204,
+        2264,
+        5062,
+        10666,
+        0,
+        0,
+        0,
+        0,
+        11323,
+        10562
+      ]
+    },
+    {
+      "from": 1,
+      "transfers": [
+        331,
+        0,
+        1437,
+        112,
+        0,
+        0,
+        0,
+        0,
+        117,
+        267
+      ],
+      "totals": [
+        3535,
+        0,
+        6499,
+        10778,
+        0,
+        0,
+        0,
+        0,
+        11440,
+        10829
+      ]
+    },
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        0,
+        2286,
+        283,
+        0,
+        0,
+        0,
+        0,
+        385,
+        581
+      ],
+      "totals": [
+        0,
+        0,
+        8785,
+        11061,
+        0,
+        0,
+        0,
+        0,
+        11825,
+        11410
+      ]
+    },
+    {
+      "from": 2,
+      "transfers": [
+        0,
+        0,
+        0,
+        1409,
+        0,
+        0,
+        0,
+        0,
+        1481,
+        5895
+      ],
+      "totals": [
+        0,
+        0,
+        0,
+        12470,
+        0,
+        0,
+        0,
+        0,
+        13306,
+        17305
+      ]
+    },
+    {
+      "from": 3,
+      "transfers": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10912,
+        1558
+      ],
+      "totals": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        24218,
+        18863
+      ]
+    }
+  ]
+}

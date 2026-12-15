@@ -1,0 +1,238 @@
+{
+  "id": "point-cook",
+  "name": "Point Cook",
+  "declared": false,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "Raja Reddy",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Point-Cook-District-results/Point-Cook-results-distribution",
+  "updated": "Monday, 14 December 2026 16:39:52",
+  "formal": 47726,
+  "informal": 3139,
+  "enrolled": 55756,
+  "majority": 23864,
+  "candidates": [
+    {
+      "name": "Taylor Laine",
+      "party": "Victorian Socialists",
+      "votes": 2336
+    },
+    {
+      "name": "Mark Grech",
+      "party": "The West Party",
+      "votes": 1359
+    },
+    {
+      "name": "Paul Kelly",
+      "party": "Labour DLP",
+      "votes": 611
+    },
+    {
+      "name": "Mathew Hilakari",
+      "party": "Australian Labor Party",
+      "votes": 12144
+    },
+    {
+      "name": "Kirti Alle",
+      "party": "The Republican",
+      "votes": 120
+    },
+    {
+      "name": "Ponraj Krishna Pandi",
+      "party": "The Greens",
+      "votes": 5259
+    },
+    {
+      "name": "Keith Meure",
+      "party": "Family First",
+      "votes": 888
+    },
+    {
+      "name": "Raja Reddy",
+      "party": "Liberal",
+      "votes": 14923
+    },
+    {
+      "name": "Cameron Reid",
+      "party": "One Nation Victoria",
+      "votes": 10086
+    }
+  ],
+  "rounds": [
+    {
+      "from": 4,
+      "transfers": [
+        15,
+        14,
+        8,
+        33,
+        0,
+        13,
+        15,
+        19,
+        3
+      ],
+      "totals": [
+        2351,
+        1373,
+        619,
+        12177,
+        0,
+        5272,
+        903,
+        14942,
+        10089
+      ]
+    },
+    {
+      "from": 2,
+      "transfers": [
+        75,
+        79,
+        0,
+        209,
+        0,
+        83,
+        45,
+        81,
+        47
+      ],
+      "totals": [
+        2426,
+        1452,
+        0,
+        12386,
+        0,
+        5355,
+        948,
+        15023,
+        10136
+      ]
+    },
+    {
+      "from": 6,
+      "transfers": [
+        79,
+        135,
+        0,
+        80,
+        0,
+        154,
+        0,
+        166,
+        334
+      ],
+      "totals": [
+        2505,
+        1587,
+        0,
+        12466,
+        0,
+        5509,
+        0,
+        15189,
+        10470
+      ]
+    },
+    {
+      "from": 1,
+      "transfers": [
+        328,
+        0,
+        0,
+        285,
+        0,
+        274,
+        0,
+        465,
+        235
+      ],
+      "totals": [
+        2833,
+        0,
+        0,
+        12751,
+        0,
+        5783,
+        0,
+        15654,
+        10705
+      ]
+    },
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        0,
+        0,
+        797,
+        0,
+        1645,
+        0,
+        206,
+        185
+      ],
+      "totals": [
+        0,
+        0,
+        0,
+        13548,
+        0,
+        7428,
+        0,
+        15860,
+        10890
+      ]
+    },
+    {
+      "from": 5,
+      "transfers": [
+        0,
+        0,
+        0,
+        5556,
+        0,
+        0,
+        0,
+        1411,
+        461
+      ],
+      "totals": [
+        0,
+        0,
+        0,
+        19104,
+        0,
+        0,
+        0,
+        17271,
+        11351
+      ]
+    },
+    {
+      "from": 8,
+      "transfers": [
+        0,
+        0,
+        0,
+        2143,
+        0,
+        0,
+        0,
+        9208,
+        0
+      ],
+      "totals": [
+        0,
+        0,
+        0,
+        21247,
+        0,
+        0,
+        0,
+        26479,
+        0
+      ]
+    }
+  ]
+}

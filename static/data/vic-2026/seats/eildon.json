@@ -1,0 +1,196 @@
+{
+  "id": "eildon",
+  "name": "Eildon",
+  "declared": false,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "Cindy McLeish",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Eildon-District-results/Eildon-results-distribution",
+  "updated": "Monday, 14 December 2026 16:39:36",
+  "formal": 45447,
+  "informal": 2448,
+  "enrolled": 51711,
+  "majority": 22724,
+  "candidates": [
+    {
+      "name": "Tom Ward",
+      "party": "",
+      "votes": 2769
+    },
+    {
+      "name": "Cindy McLeish",
+      "party": "Liberal",
+      "votes": 15713
+    },
+    {
+      "name": "Tim Barber",
+      "party": "One Nation Victoria",
+      "votes": 14017
+    },
+    {
+      "name": "Joshua Mosely",
+      "party": "Family First",
+      "votes": 575
+    },
+    {
+      "name": "Talia Gulpilil",
+      "party": "The Greens",
+      "votes": 5919
+    },
+    {
+      "name": "Dylan Little",
+      "party": "Victorian Socialists",
+      "votes": 841
+    },
+    {
+      "name": "Kevin Gibson",
+      "party": "Australian Labor Party",
+      "votes": 4341
+    },
+    {
+      "name": "Chloe Bond",
+      "party": "Animal Justice Party",
+      "votes": 1272
+    }
+  ],
+  "rounds": [
+    {
+      "from": 3,
+      "transfers": [
+        34,
+        98,
+        276,
+        0,
+        49,
+        20,
+        27,
+        71
+      ],
+      "totals": [
+        2803,
+        15811,
+        14293,
+        0,
+        5968,
+        861,
+        4368,
+        1343
+      ]
+    },
+    {
+      "from": 5,
+      "transfers": [
+        108,
+        25,
+        21,
+        0,
+        499,
+        0,
+        61,
+        147
+      ],
+      "totals": [
+        2911,
+        15836,
+        14314,
+        0,
+        6467,
+        0,
+        4429,
+        1490
+      ]
+    },
+    {
+      "from": 7,
+      "transfers": [
+        362,
+        158,
+        135,
+        0,
+        676,
+        0,
+        159,
+        0
+      ],
+      "totals": [
+        3273,
+        15994,
+        14449,
+        0,
+        7143,
+        0,
+        4588,
+        0
+      ]
+    },
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        883,
+        437,
+        0,
+        1459,
+        0,
+        494,
+        0
+      ],
+      "totals": [
+        0,
+        16877,
+        14886,
+        0,
+        8602,
+        0,
+        5082,
+        0
+      ]
+    },
+    {
+      "from": 6,
+      "transfers": [
+        0,
+        712,
+        278,
+        0,
+        4092,
+        0,
+        0,
+        0
+      ],
+      "totals": [
+        0,
+        17589,
+        15164,
+        0,
+        12694,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 4,
+      "transfers": [
+        0,
+        11284,
+        1410,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "totals": [
+        0,
+        28873,
+        16574,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

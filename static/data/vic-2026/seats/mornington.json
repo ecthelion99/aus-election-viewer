@@ -1,0 +1,158 @@
+{
+  "id": "mornington",
+  "name": "Mornington",
+  "declared": true,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "Chris Crewther",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Mornington-District-results/Mornington-results-distribution",
+  "updated": "",
+  "formal": 43948,
+  "informal": 2640,
+  "enrolled": 50151,
+  "majority": 21975,
+  "candidates": [
+    {
+      "name": "Gene Brownlie",
+      "party": "Victorian Socialists",
+      "votes": 776
+    },
+    {
+      "name": "Kerry MacDonald",
+      "party": "Australian Labor Party",
+      "votes": 4574
+    },
+    {
+      "name": "Chris Crewther",
+      "party": "Liberal",
+      "votes": 22773
+    },
+    {
+      "name": "Ashli Beards",
+      "party": "One Nation Victoria",
+      "votes": 7023
+    },
+    {
+      "name": "Kai Titcher",
+      "party": "The Greens",
+      "votes": 4708
+    },
+    {
+      "name": "Melissa Goffin",
+      "party": "",
+      "votes": 3163
+    },
+    {
+      "name": "Adrian Maher",
+      "party": "",
+      "votes": 931
+    }
+  ],
+  "rounds": [
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        129,
+        32,
+        11,
+        497,
+        84,
+        23
+      ],
+      "totals": [
+        0,
+        4703,
+        22805,
+        7034,
+        5205,
+        3247,
+        954
+      ]
+    },
+    {
+      "from": 6,
+      "transfers": [
+        0,
+        85,
+        166,
+        46,
+        163,
+        494,
+        0
+      ],
+      "totals": [
+        0,
+        4788,
+        22971,
+        7080,
+        5368,
+        3741,
+        0
+      ]
+    },
+    {
+      "from": 5,
+      "transfers": [
+        0,
+        927,
+        841,
+        198,
+        1775,
+        0,
+        0
+      ],
+      "totals": [
+        0,
+        5715,
+        23812,
+        7278,
+        7143,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 1,
+      "transfers": [
+        0,
+        0,
+        1031,
+        225,
+        4459,
+        0,
+        0
+      ],
+      "totals": [
+        0,
+        0,
+        24843,
+        7503,
+        11602,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 3,
+      "transfers": [
+        0,
+        0,
+        6548,
+        0,
+        955,
+        0,
+        0
+      ],
+      "totals": [
+        0,
+        0,
+        31391,
+        0,
+        12557,
+        0,
+        0
+      ]
+    }
+  ]
+}

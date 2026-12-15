@@ -1,0 +1,238 @@
+{
+  "id": "macedon",
+  "name": "Macedon",
+  "declared": false,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "Kate Kendall",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Macedon-District-results/Macedon-results-distribution",
+  "updated": "Monday, 14 December 2026 16:39:44",
+  "formal": 45839,
+  "informal": 2329,
+  "enrolled": 51446,
+  "majority": 22920,
+  "candidates": [
+    {
+      "name": "Dom Bonanno",
+      "party": "",
+      "votes": 1106
+    },
+    {
+      "name": "Annette Death",
+      "party": "Australian Labor Party",
+      "votes": 7253
+    },
+    {
+      "name": "Catherine Wilson",
+      "party": "Victorian Socialists",
+      "votes": 1425
+    },
+    {
+      "name": "Marley McRae McLeod",
+      "party": "The Greens",
+      "votes": 6772
+    },
+    {
+      "name": "Michael Seton",
+      "party": "",
+      "votes": 1245
+    },
+    {
+      "name": "Bernadette Mayne",
+      "party": "Family First",
+      "votes": 514
+    },
+    {
+      "name": "Natalie Korinfsky",
+      "party": "Animal Justice Party",
+      "votes": 2246
+    },
+    {
+      "name": "Kate Kendall",
+      "party": "Liberal",
+      "votes": 15166
+    },
+    {
+      "name": "Damien Parolin",
+      "party": "One Nation Victoria",
+      "votes": 10112
+    }
+  ],
+  "rounds": [
+    {
+      "from": 5,
+      "transfers": [
+        30,
+        26,
+        15,
+        41,
+        39,
+        0,
+        78,
+        84,
+        201
+      ],
+      "totals": [
+        1136,
+        7279,
+        1440,
+        6813,
+        1284,
+        0,
+        2324,
+        15250,
+        10313
+      ]
+    },
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        213,
+        37,
+        92,
+        458,
+        0,
+        32,
+        183,
+        121
+      ],
+      "totals": [
+        0,
+        7492,
+        1477,
+        6905,
+        1742,
+        0,
+        2356,
+        15433,
+        10434
+      ]
+    },
+    {
+      "from": 2,
+      "transfers": [
+        0,
+        149,
+        0,
+        888,
+        86,
+        0,
+        311,
+        31,
+        12
+      ],
+      "totals": [
+        0,
+        7641,
+        0,
+        7793,
+        1828,
+        0,
+        2667,
+        15464,
+        10446
+      ]
+    },
+    {
+      "from": 4,
+      "transfers": [
+        0,
+        265,
+        0,
+        429,
+        0,
+        0,
+        366,
+        419,
+        349
+      ],
+      "totals": [
+        0,
+        7906,
+        0,
+        8222,
+        0,
+        0,
+        3033,
+        15883,
+        10795
+      ]
+    },
+    {
+      "from": 6,
+      "transfers": [
+        0,
+        400,
+        0,
+        2074,
+        0,
+        0,
+        0,
+        335,
+        224
+      ],
+      "totals": [
+        0,
+        8306,
+        0,
+        10296,
+        0,
+        0,
+        0,
+        16218,
+        11019
+      ]
+    },
+    {
+      "from": 1,
+      "transfers": [
+        0,
+        0,
+        0,
+        7164,
+        0,
+        0,
+        0,
+        822,
+        320
+      ],
+      "totals": [
+        0,
+        0,
+        0,
+        17460,
+        0,
+        0,
+        0,
+        17040,
+        11339
+      ]
+    },
+    {
+      "from": 8,
+      "transfers": [
+        0,
+        0,
+        0,
+        1495,
+        0,
+        0,
+        0,
+        9844,
+        0
+      ],
+      "totals": [
+        0,
+        0,
+        0,
+        18955,
+        0,
+        0,
+        0,
+        26884,
+        0
+      ]
+    }
+  ]
+}

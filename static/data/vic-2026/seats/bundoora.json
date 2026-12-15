@@ -1,0 +1,196 @@
+{
+  "id": "bundoora",
+  "name": "Bundoora",
+  "declared": true,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "Chris Parr",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bundoora-District-results/Bundoora-results-distribution",
+  "updated": "",
+  "formal": 42680,
+  "informal": 2518,
+  "enrolled": 48975,
+  "majority": 21341,
+  "candidates": [
+    {
+      "name": "Melissa Murphy-Webster",
+      "party": "",
+      "votes": 1157
+    },
+    {
+      "name": "Nina Laitala",
+      "party": "The Greens",
+      "votes": 6789
+    },
+    {
+      "name": "Chris Parr",
+      "party": "Liberal",
+      "votes": 13801
+    },
+    {
+      "name": "Bruce Whalley",
+      "party": "One Nation Victoria",
+      "votes": 7706
+    },
+    {
+      "name": "Rae Rancie",
+      "party": "Family First",
+      "votes": 716
+    },
+    {
+      "name": "Chloe Nicolosi",
+      "party": "Animal Justice Party",
+      "votes": 718
+    },
+    {
+      "name": "Colin Brooks",
+      "party": "Australian Labor Party",
+      "votes": 10060
+    },
+    {
+      "name": "Sagar Sanyal",
+      "party": "Victorian Socialists",
+      "votes": 1733
+    }
+  ],
+  "rounds": [
+    {
+      "from": 4,
+      "transfers": [
+        57,
+        64,
+        138,
+        269,
+        0,
+        103,
+        58,
+        27
+      ],
+      "totals": [
+        1214,
+        6853,
+        13939,
+        7975,
+        0,
+        821,
+        10118,
+        1760
+      ]
+    },
+    {
+      "from": 5,
+      "transfers": [
+        125,
+        268,
+        88,
+        98,
+        0,
+        0,
+        113,
+        129
+      ],
+      "totals": [
+        1339,
+        7121,
+        14027,
+        8073,
+        0,
+        0,
+        10231,
+        1889
+      ]
+    },
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        460,
+        387,
+        153,
+        0,
+        0,
+        154,
+        185
+      ],
+      "totals": [
+        0,
+        7581,
+        14414,
+        8226,
+        0,
+        0,
+        10385,
+        2074
+      ]
+    },
+    {
+      "from": 7,
+      "transfers": [
+        0,
+        1650,
+        97,
+        84,
+        0,
+        0,
+        243,
+        0
+      ],
+      "totals": [
+        0,
+        9231,
+        14511,
+        8310,
+        0,
+        0,
+        10628,
+        0
+      ]
+    },
+    {
+      "from": 3,
+      "transfers": [
+        0,
+        989,
+        6769,
+        0,
+        0,
+        0,
+        552,
+        0
+      ],
+      "totals": [
+        0,
+        10220,
+        21280,
+        0,
+        0,
+        0,
+        11180,
+        0
+      ]
+    },
+    {
+      "from": 1,
+      "transfers": [
+        0,
+        0,
+        2413,
+        0,
+        0,
+        0,
+        7807,
+        0
+      ],
+      "totals": [
+        0,
+        0,
+        23693,
+        0,
+        0,
+        0,
+        18987,
+        0
+      ]
+    }
+  ]
+}

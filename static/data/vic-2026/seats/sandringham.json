@@ -1,0 +1,94 @@
+{
+  "id": "sandringham",
+  "name": "Sandringham",
+  "declared": true,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "Brad Rowswell",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Sandringham-District-results/Sandringham-results-distribution",
+  "updated": "",
+  "formal": 45718,
+  "informal": 759,
+  "enrolled": 49842,
+  "majority": 22860,
+  "candidates": [
+    {
+      "name": "Lauren Stevenson",
+      "party": "Victorian Socialists",
+      "votes": 1674
+    },
+    {
+      "name": "Timon Fotakis",
+      "party": "The Greens",
+      "votes": 7773
+    },
+    {
+      "name": "Brad Rowswell",
+      "party": "Liberal",
+      "votes": 25004
+    },
+    {
+      "name": "Anastasia Sagris-Desmond",
+      "party": "Australian Labor Party",
+      "votes": 6527
+    },
+    {
+      "name": "Anthony Blight",
+      "party": "One Nation Victoria",
+      "votes": 4740
+    }
+  ],
+  "rounds": [
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        1373,
+        100,
+        165,
+        36
+      ],
+      "totals": [
+        0,
+        9146,
+        25104,
+        6692,
+        4776
+      ]
+    },
+    {
+      "from": 4,
+      "transfers": [
+        0,
+        461,
+        4091,
+        224,
+        0
+      ],
+      "totals": [
+        0,
+        9607,
+        29195,
+        6916,
+        0
+      ]
+    },
+    {
+      "from": 3,
+      "transfers": [
+        0,
+        5651,
+        1265,
+        0,
+        0
+      ],
+      "totals": [
+        0,
+        15258,
+        30460,
+        0,
+        0
+      ]
+    }
+  ]
+}

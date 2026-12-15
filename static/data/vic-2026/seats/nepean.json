@@ -1,0 +1,238 @@
+{
+  "id": "nepean",
+  "name": "Nepean",
+  "declared": false,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "Anthony Marsh",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Nepean-District-results/Nepean-results-distribution",
+  "updated": "Monday, 14 December 2026 16:39:49",
+  "formal": 44518,
+  "informal": 2881,
+  "enrolled": 51871,
+  "majority": 22260,
+  "candidates": [
+    {
+      "name": "Sianan Healy",
+      "party": "The Greens",
+      "votes": 6220
+    },
+    {
+      "name": "Surbhi Snowball",
+      "party": "Australian Labor Party",
+      "votes": 4137
+    },
+    {
+      "name": "Tamara Champion",
+      "party": "Animal Justice Party",
+      "votes": 746
+    },
+    {
+      "name": "Darren Hercus",
+      "party": "One Nation Victoria",
+      "votes": 8775
+    },
+    {
+      "name": "Kim Robbins",
+      "party": "",
+      "votes": 3245
+    },
+    {
+      "name": "Joseph Toscano",
+      "party": "",
+      "votes": 144
+    },
+    {
+      "name": "Seth Willcocks",
+      "party": "Victorian Socialists",
+      "votes": 515
+    },
+    {
+      "name": "Anthony Marsh",
+      "party": "Liberal",
+      "votes": 20278
+    },
+    {
+      "name": "Mike Brown",
+      "party": "Family First",
+      "votes": 458
+    }
+  ],
+  "rounds": [
+    {
+      "from": 5,
+      "transfers": [
+        19,
+        12,
+        6,
+        9,
+        74,
+        0,
+        12,
+        7,
+        5
+      ],
+      "totals": [
+        6239,
+        4149,
+        752,
+        8784,
+        3319,
+        0,
+        527,
+        20285,
+        463
+      ]
+    },
+    {
+      "from": 8,
+      "transfers": [
+        49,
+        13,
+        53,
+        171,
+        36,
+        0,
+        31,
+        110,
+        0
+      ],
+      "totals": [
+        6288,
+        4162,
+        805,
+        8955,
+        3355,
+        0,
+        558,
+        20395,
+        0
+      ]
+    },
+    {
+      "from": 6,
+      "transfers": [
+        326,
+        48,
+        53,
+        17,
+        83,
+        0,
+        0,
+        31,
+        0
+      ],
+      "totals": [
+        6614,
+        4210,
+        858,
+        8972,
+        3438,
+        0,
+        0,
+        20426,
+        0
+      ]
+    },
+    {
+      "from": 2,
+      "transfers": [
+        445,
+        90,
+        0,
+        91,
+        145,
+        0,
+        0,
+        87,
+        0
+      ],
+      "totals": [
+        7059,
+        4300,
+        0,
+        9063,
+        3583,
+        0,
+        0,
+        20513,
+        0
+      ]
+    },
+    {
+      "from": 4,
+      "transfers": [
+        1650,
+        862,
+        0,
+        349,
+        0,
+        0,
+        0,
+        722,
+        0
+      ],
+      "totals": [
+        8709,
+        5162,
+        0,
+        9412,
+        0,
+        0,
+        0,
+        21235,
+        0
+      ]
+    },
+    {
+      "from": 1,
+      "transfers": [
+        4396,
+        0,
+        0,
+        228,
+        0,
+        0,
+        0,
+        538,
+        0
+      ],
+      "totals": [
+        13105,
+        0,
+        0,
+        9640,
+        0,
+        0,
+        0,
+        21773,
+        0
+      ]
+    },
+    {
+      "from": 3,
+      "transfers": [
+        1476,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8164,
+        0
+      ],
+      "totals": [
+        14581,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        29937,
+        0
+      ]
+    }
+  ]
+}

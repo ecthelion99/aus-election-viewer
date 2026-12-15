@@ -1,0 +1,196 @@
+{
+  "id": "narre-warren-north",
+  "name": "Narre Warren North",
+  "declared": false,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "Shemane Nathanielsz",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Narre-Warren-North-District-results/Narre-Warren-North-results-distribution",
+  "updated": "Monday, 14 December 2026 16:39:48",
+  "formal": 45165,
+  "informal": 3232,
+  "enrolled": 53493,
+  "majority": 22583,
+  "candidates": [
+    {
+      "name": "Shemane Nathanielsz",
+      "party": "Liberal",
+      "votes": 13301
+    },
+    {
+      "name": "Sebastian Crutchfield",
+      "party": "One Nation Victoria",
+      "votes": 10750
+    },
+    {
+      "name": "Joshua Utoyo",
+      "party": "Libertarian (formerly Liberal Democrats)",
+      "votes": 373
+    },
+    {
+      "name": "Cristina Emmanuel",
+      "party": "Family First",
+      "votes": 1153
+    },
+    {
+      "name": "Martin Leahy",
+      "party": "Legalise Cannabis Victoria",
+      "votes": 1153
+    },
+    {
+      "name": "Belinda Wilson",
+      "party": "Australian Labor Party",
+      "votes": 11362
+    },
+    {
+      "name": "Hayley Perry",
+      "party": "The Greens",
+      "votes": 6084
+    },
+    {
+      "name": "Lachlan McCracken",
+      "party": "Victorian Socialists",
+      "votes": 989
+    }
+  ],
+  "rounds": [
+    {
+      "from": 2,
+      "transfers": [
+        87,
+        126,
+        0,
+        67,
+        30,
+        16,
+        27,
+        20
+      ],
+      "totals": [
+        13388,
+        10876,
+        0,
+        1220,
+        1183,
+        11378,
+        6111,
+        1009
+      ]
+    },
+    {
+      "from": 7,
+      "transfers": [
+        36,
+        28,
+        0,
+        58,
+        112,
+        61,
+        714,
+        0
+      ],
+      "totals": [
+        13424,
+        10904,
+        0,
+        1278,
+        1295,
+        11439,
+        6825,
+        0
+      ]
+    },
+    {
+      "from": 3,
+      "transfers": [
+        290,
+        471,
+        0,
+        0,
+        202,
+        158,
+        157,
+        0
+      ],
+      "totals": [
+        13714,
+        11375,
+        0,
+        0,
+        1497,
+        11597,
+        6982,
+        0
+      ]
+    },
+    {
+      "from": 4,
+      "transfers": [
+        204,
+        339,
+        0,
+        0,
+        0,
+        281,
+        673,
+        0
+      ],
+      "totals": [
+        13918,
+        11714,
+        0,
+        0,
+        0,
+        11878,
+        7655,
+        0
+      ]
+    },
+    {
+      "from": 6,
+      "transfers": [
+        1359,
+        570,
+        0,
+        0,
+        0,
+        5726,
+        0,
+        0
+      ],
+      "totals": [
+        15277,
+        12284,
+        0,
+        0,
+        0,
+        17604,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 1,
+      "transfers": [
+        10897,
+        0,
+        0,
+        0,
+        0,
+        1387,
+        0,
+        0
+      ],
+      "totals": [
+        26174,
+        0,
+        0,
+        0,
+        0,
+        18991,
+        0,
+        0
+      ]
+    }
+  ]
+}

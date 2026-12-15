@@ -1,0 +1,158 @@
+{
+  "id": "ashwood",
+  "name": "Ashwood",
+  "declared": true,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "Theo Zographos",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ashwood-District-results/Ashwood-results-distribution",
+  "updated": "",
+  "formal": 47248,
+  "informal": 1935,
+  "enrolled": 53131,
+  "majority": 23625,
+  "candidates": [
+    {
+      "name": "Enid Uwimana",
+      "party": "Family First",
+      "votes": 841
+    },
+    {
+      "name": "Tim Randall",
+      "party": "The Greens",
+      "votes": 8489
+    },
+    {
+      "name": "Matt Fregon",
+      "party": "Australian Labor Party",
+      "votes": 8152
+    },
+    {
+      "name": "Jacob Van Der Eynden",
+      "party": "Victorian Socialists",
+      "votes": 1276
+    },
+    {
+      "name": "Theo Zographos",
+      "party": "Liberal",
+      "votes": 22200
+    },
+    {
+      "name": "Hitendra K. Joshi",
+      "party": "",
+      "votes": 2080
+    },
+    {
+      "name": "Steven Mitchell",
+      "party": "One Nation Victoria",
+      "votes": 4210
+    }
+  ],
+  "rounds": [
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        235,
+        97,
+        42,
+        165,
+        74,
+        228
+      ],
+      "totals": [
+        0,
+        8724,
+        8249,
+        1318,
+        22365,
+        2154,
+        4438
+      ]
+    },
+    {
+      "from": 3,
+      "transfers": [
+        0,
+        975,
+        87,
+        0,
+        66,
+        167,
+        23
+      ],
+      "totals": [
+        0,
+        9699,
+        8336,
+        0,
+        22431,
+        2321,
+        4461
+      ]
+    },
+    {
+      "from": 5,
+      "transfers": [
+        0,
+        1230,
+        415,
+        0,
+        565,
+        0,
+        111
+      ],
+      "totals": [
+        0,
+        10929,
+        8751,
+        0,
+        22996,
+        0,
+        4572
+      ]
+    },
+    {
+      "from": 6,
+      "transfers": [
+        0,
+        522,
+        216,
+        0,
+        3834,
+        0,
+        0
+      ],
+      "totals": [
+        0,
+        11451,
+        8967,
+        0,
+        26830,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 2,
+      "transfers": [
+        0,
+        7153,
+        0,
+        0,
+        1814,
+        0,
+        0
+      ],
+      "totals": [
+        0,
+        18604,
+        0,
+        0,
+        28644,
+        0,
+        0
+      ]
+    }
+  ]
+}

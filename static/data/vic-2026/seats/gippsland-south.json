@@ -1,0 +1,158 @@
+{
+  "id": "gippsland-south",
+  "name": "Gippsland South",
+  "declared": true,
+  "available": true,
+  "leader": "The Nationals",
+  "leaderName": "Danny O'Brien",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Gippsland-South-District-results/Gippsland-South-results-distribution",
+  "updated": "",
+  "formal": 44442,
+  "informal": 2635,
+  "enrolled": 50953,
+  "majority": 22222,
+  "candidates": [
+    {
+      "name": "Amy Barry-MacAulay",
+      "party": "Australian Labor Party",
+      "votes": 4820
+    },
+    {
+      "name": "Jessica McAuliffe",
+      "party": "Animal Justice Party",
+      "votes": 980
+    },
+    {
+      "name": "Danny O'Brien",
+      "party": "The Nationals",
+      "votes": 17074
+    },
+    {
+      "name": "Phillip Schuhmann",
+      "party": "",
+      "votes": 518
+    },
+    {
+      "name": "Zave Evans",
+      "party": "The Greens",
+      "votes": 4683
+    },
+    {
+      "name": "Lachie McGennisken",
+      "party": "Victorian Socialists",
+      "votes": 761
+    },
+    {
+      "name": "Bianca Wilkie",
+      "party": "One Nation Victoria",
+      "votes": 15606
+    }
+  ],
+  "rounds": [
+    {
+      "from": 3,
+      "transfers": [
+        55,
+        68,
+        128,
+        0,
+        92,
+        49,
+        126
+      ],
+      "totals": [
+        4875,
+        1048,
+        17202,
+        0,
+        4775,
+        810,
+        15732
+      ]
+    },
+    {
+      "from": 5,
+      "transfers": [
+        72,
+        139,
+        51,
+        0,
+        516,
+        0,
+        32
+      ],
+      "totals": [
+        4947,
+        1187,
+        17253,
+        0,
+        5291,
+        0,
+        15764
+      ]
+    },
+    {
+      "from": 1,
+      "transfers": [
+        206,
+        0,
+        247,
+        0,
+        532,
+        0,
+        202
+      ],
+      "totals": [
+        5153,
+        0,
+        17500,
+        0,
+        5823,
+        0,
+        15966
+      ]
+    },
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        0,
+        1441,
+        0,
+        3401,
+        0,
+        311
+      ],
+      "totals": [
+        0,
+        0,
+        18941,
+        0,
+        9224,
+        0,
+        16277
+      ]
+    },
+    {
+      "from": 4,
+      "transfers": [
+        0,
+        0,
+        8473,
+        0,
+        0,
+        0,
+        751
+      ],
+      "totals": [
+        0,
+        0,
+        27414,
+        0,
+        0,
+        0,
+        17028
+      ]
+    }
+  ]
+}

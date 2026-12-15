@@ -1,0 +1,196 @@
+{
+  "id": "south-barwon",
+  "name": "South Barwon",
+  "declared": false,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "Libby Pettit",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/South-Barwon-District-results/South-Barwon-results-distribution",
+  "updated": "Monday, 14 December 2026 16:39:56",
+  "formal": 54318,
+  "informal": 2716,
+  "enrolled": 61036,
+  "majority": 27160,
+  "candidates": [
+    {
+      "name": "Rebecca Thistleton",
+      "party": "Australian Labor Party",
+      "votes": 9358
+    },
+    {
+      "name": "Ron Nelson",
+      "party": "",
+      "votes": 2933
+    },
+    {
+      "name": "Alan Barron",
+      "party": "Family First",
+      "votes": 1096
+    },
+    {
+      "name": "Freya Hedley",
+      "party": "Socialist Alliance",
+      "votes": 418
+    },
+    {
+      "name": "Madilyn Gorman",
+      "party": "Victorian Socialists",
+      "votes": 1283
+    },
+    {
+      "name": "Josh Geard",
+      "party": "One Nation Victoria",
+      "votes": 10618
+    },
+    {
+      "name": "Izzy Scherrer",
+      "party": "The Greens",
+      "votes": 10139
+    },
+    {
+      "name": "Libby Pettit",
+      "party": "Liberal",
+      "votes": 18473
+    }
+  ],
+  "rounds": [
+    {
+      "from": 3,
+      "transfers": [
+        27,
+        17,
+        20,
+        0,
+        227,
+        9,
+        107,
+        11
+      ],
+      "totals": [
+        9385,
+        2950,
+        1116,
+        0,
+        1510,
+        10627,
+        10246,
+        18484
+      ]
+    },
+    {
+      "from": 2,
+      "transfers": [
+        102,
+        241,
+        0,
+        0,
+        102,
+        363,
+        122,
+        186
+      ],
+      "totals": [
+        9487,
+        3191,
+        0,
+        0,
+        1612,
+        10990,
+        10368,
+        18670
+      ]
+    },
+    {
+      "from": 4,
+      "transfers": [
+        103,
+        114,
+        0,
+        0,
+        0,
+        76,
+        1259,
+        60
+      ],
+      "totals": [
+        9590,
+        3305,
+        0,
+        0,
+        0,
+        11066,
+        11627,
+        18730
+      ]
+    },
+    {
+      "from": 1,
+      "transfers": [
+        673,
+        0,
+        0,
+        0,
+        0,
+        1071,
+        723,
+        838
+      ],
+      "totals": [
+        10263,
+        0,
+        0,
+        0,
+        0,
+        12137,
+        12350,
+        19568
+      ]
+    },
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        979,
+        7715,
+        1569
+      ],
+      "totals": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        13116,
+        20065,
+        21137
+      ]
+    },
+    {
+      "from": 5,
+      "transfers": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2824,
+        10292
+      ],
+      "totals": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        22889,
+        31429
+      ]
+    }
+  ]
+}

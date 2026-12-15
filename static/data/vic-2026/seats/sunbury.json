@@ -1,0 +1,334 @@
+{
+  "id": "sunbury",
+  "name": "Sunbury",
+  "declared": false,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "Simmone Cottom",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Sunbury-District-results/Sunbury-results-distribution",
+  "updated": "Monday, 14 December 2026 16:39:57",
+  "formal": 44043,
+  "informal": 3678,
+  "enrolled": 51664,
+  "majority": 22022,
+  "candidates": [
+    {
+      "name": "Adam Bremner",
+      "party": "Victorian Socialists",
+      "votes": 2659
+    },
+    {
+      "name": "Elita Dabrowski",
+      "party": "One Nation Victoria",
+      "votes": 13484
+    },
+    {
+      "name": "Geoff Vine",
+      "party": "The West Party",
+      "votes": 272
+    },
+    {
+      "name": "Simmone Cottom",
+      "party": "Liberal",
+      "votes": 13313
+    },
+    {
+      "name": "Josh Bull",
+      "party": "Australian Labor Party",
+      "votes": 7510
+    },
+    {
+      "name": "Rohanna Mohr",
+      "party": "Animal Justice Party",
+      "votes": 773
+    },
+    {
+      "name": "Bhasker Reddy Bethi",
+      "party": "The Republican",
+      "votes": 58
+    },
+    {
+      "name": "John Stafford",
+      "party": "Labour DLP",
+      "votes": 395
+    },
+    {
+      "name": "Steve Jack Medcraft",
+      "party": "",
+      "votes": 460
+    },
+    {
+      "name": "Lauren Granger-Brown",
+      "party": "The Greens",
+      "votes": 4277
+    },
+    {
+      "name": "Elmer Batres",
+      "party": "Family First",
+      "votes": 842
+    }
+  ],
+  "rounds": [
+    {
+      "from": 6,
+      "transfers": [
+        10,
+        4,
+        5,
+        8,
+        4,
+        10,
+        0,
+        5,
+        3,
+        2,
+        7
+      ],
+      "totals": [
+        2669,
+        13488,
+        277,
+        13321,
+        7514,
+        783,
+        0,
+        400,
+        463,
+        4279,
+        849
+      ]
+    },
+    {
+      "from": 2,
+      "transfers": [
+        45,
+        45,
+        0,
+        39,
+        27,
+        26,
+        0,
+        36,
+        19,
+        31,
+        9
+      ],
+      "totals": [
+        2714,
+        13533,
+        0,
+        13360,
+        7541,
+        809,
+        0,
+        436,
+        482,
+        4310,
+        858
+      ]
+    },
+    {
+      "from": 7,
+      "transfers": [
+        17,
+        22,
+        0,
+        122,
+        90,
+        29,
+        0,
+        0,
+        65,
+        45,
+        46
+      ],
+      "totals": [
+        2731,
+        13555,
+        0,
+        13482,
+        7631,
+        838,
+        0,
+        0,
+        547,
+        4355,
+        904
+      ]
+    },
+    {
+      "from": 8,
+      "transfers": [
+        42,
+        58,
+        0,
+        114,
+        71,
+        61,
+        0,
+        0,
+        0,
+        78,
+        123
+      ],
+      "totals": [
+        2773,
+        13613,
+        0,
+        13596,
+        7702,
+        899,
+        0,
+        0,
+        0,
+        4433,
+        1027
+      ]
+    },
+    {
+      "from": 5,
+      "transfers": [
+        138,
+        76,
+        0,
+        91,
+        113,
+        0,
+        0,
+        0,
+        0,
+        328,
+        153
+      ],
+      "totals": [
+        2911,
+        13689,
+        0,
+        13687,
+        7815,
+        0,
+        0,
+        0,
+        0,
+        4761,
+        1180
+      ]
+    },
+    {
+      "from": 10,
+      "transfers": [
+        158,
+        328,
+        0,
+        264,
+        104,
+        0,
+        0,
+        0,
+        0,
+        326,
+        0
+      ],
+      "totals": [
+        3069,
+        14017,
+        0,
+        13951,
+        7919,
+        0,
+        0,
+        0,
+        0,
+        5087,
+        0
+      ]
+    },
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        409,
+        0,
+        203,
+        381,
+        0,
+        0,
+        0,
+        0,
+        2076,
+        0
+      ],
+      "totals": [
+        0,
+        14426,
+        0,
+        14154,
+        8300,
+        0,
+        0,
+        0,
+        0,
+        7163,
+        0
+      ]
+    },
+    {
+      "from": 9,
+      "transfers": [
+        0,
+        628,
+        0,
+        1152,
+        5383,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "totals": [
+        0,
+        15054,
+        0,
+        15306,
+        13683,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 4,
+      "transfers": [
+        0,
+        1961,
+        0,
+        11722,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "totals": [
+        0,
+        17015,
+        0,
+        27028,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

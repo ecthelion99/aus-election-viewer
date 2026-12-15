@@ -1,0 +1,158 @@
+{
+  "id": "albert-park",
+  "name": "Albert Park",
+  "declared": false,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "Andrew Cook",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Albert-Park-District-results/Albert-Park-results-distribution",
+  "updated": "Monday, 14 December 2026 16:39:30",
+  "formal": 42607,
+  "informal": 2012,
+  "enrolled": 51117,
+  "majority": 21304,
+  "candidates": [
+    {
+      "name": "Georgie Dragwidge",
+      "party": "",
+      "votes": 2332
+    },
+    {
+      "name": "Sonya Semmens",
+      "party": "The Greens",
+      "votes": 9810
+    },
+    {
+      "name": "Andrew Cook",
+      "party": "Liberal",
+      "votes": 16049
+    },
+    {
+      "name": "Nina Taylor",
+      "party": "Australian Labor Party",
+      "votes": 7497
+    },
+    {
+      "name": "Adrian William King",
+      "party": "",
+      "votes": 811
+    },
+    {
+      "name": "Tam Lindrum",
+      "party": "One Nation Victoria",
+      "votes": 4312
+    },
+    {
+      "name": "Colleen Bolger",
+      "party": "Victorian Socialists",
+      "votes": 1796
+    }
+  ],
+  "rounds": [
+    {
+      "from": 4,
+      "transfers": [
+        318,
+        120,
+        198,
+        70,
+        0,
+        74,
+        31
+      ],
+      "totals": [
+        2650,
+        9930,
+        16247,
+        7567,
+        0,
+        4386,
+        1827
+      ]
+    },
+    {
+      "from": 6,
+      "transfers": [
+        162,
+        1449,
+        34,
+        145,
+        0,
+        37,
+        0
+      ],
+      "totals": [
+        2812,
+        11379,
+        16281,
+        7712,
+        0,
+        4423,
+        0
+      ]
+    },
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        1445,
+        675,
+        520,
+        0,
+        172,
+        0
+      ],
+      "totals": [
+        0,
+        12824,
+        16956,
+        8232,
+        0,
+        4595,
+        0
+      ]
+    },
+    {
+      "from": 5,
+      "transfers": [
+        0,
+        557,
+        3786,
+        252,
+        0,
+        0,
+        0
+      ],
+      "totals": [
+        0,
+        13381,
+        20742,
+        8484,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 3,
+      "transfers": [
+        0,
+        7036,
+        1448,
+        0,
+        0,
+        0,
+        0
+      ],
+      "totals": [
+        0,
+        20417,
+        22190,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

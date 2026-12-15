@@ -1,0 +1,196 @@
+{
+  "id": "brighton",
+  "name": "Brighton",
+  "declared": true,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "James Newbury",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Brighton-District-results/Brighton-results-distribution",
+  "updated": "",
+  "formal": 44950,
+  "informal": 1864,
+  "enrolled": 50950,
+  "majority": 22476,
+  "candidates": [
+    {
+      "name": "Alexander Fagan",
+      "party": "One Nation Victoria",
+      "votes": 3747
+    },
+    {
+      "name": "John Casley",
+      "party": "",
+      "votes": 237
+    },
+    {
+      "name": "Anthony Hain",
+      "party": "Libertarian (formerly Liberal Democrats)",
+      "votes": 343
+    },
+    {
+      "name": "Bridget Mullahy",
+      "party": "Australian Labor Party",
+      "votes": 5474
+    },
+    {
+      "name": "Jessica Smith",
+      "party": "Victorian Socialists",
+      "votes": 1165
+    },
+    {
+      "name": "James Newbury",
+      "party": "Liberal",
+      "votes": 25661
+    },
+    {
+      "name": "Barry Vincent",
+      "party": "Family First",
+      "votes": 254
+    },
+    {
+      "name": "Ebony Bain",
+      "party": "The Greens",
+      "votes": 8069
+    }
+  ],
+  "rounds": [
+    {
+      "from": 1,
+      "transfers": [
+        28,
+        0,
+        31,
+        33,
+        23,
+        44,
+        21,
+        57
+      ],
+      "totals": [
+        3775,
+        0,
+        374,
+        5507,
+        1188,
+        25705,
+        275,
+        8126
+      ]
+    },
+    {
+      "from": 6,
+      "transfers": [
+        68,
+        0,
+        33,
+        22,
+        30,
+        57,
+        0,
+        65
+      ],
+      "totals": [
+        3843,
+        0,
+        407,
+        5529,
+        1218,
+        25762,
+        0,
+        8191
+      ]
+    },
+    {
+      "from": 2,
+      "transfers": [
+        143,
+        0,
+        0,
+        40,
+        36,
+        149,
+        0,
+        39
+      ],
+      "totals": [
+        3986,
+        0,
+        0,
+        5569,
+        1254,
+        25911,
+        0,
+        8230
+      ]
+    },
+    {
+      "from": 4,
+      "transfers": [
+        25,
+        0,
+        0,
+        147,
+        0,
+        92,
+        0,
+        990
+      ],
+      "totals": [
+        4011,
+        0,
+        0,
+        5716,
+        0,
+        26003,
+        0,
+        9220
+      ]
+    },
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        0,
+        0,
+        222,
+        0,
+        3529,
+        0,
+        260
+      ],
+      "totals": [
+        0,
+        0,
+        0,
+        5938,
+        0,
+        29532,
+        0,
+        9480
+      ]
+    },
+    {
+      "from": 3,
+      "transfers": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1166,
+        0,
+        4772
+      ],
+      "totals": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        30698,
+        0,
+        14252
+      ]
+    }
+  ]
+}

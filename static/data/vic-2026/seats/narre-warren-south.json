@@ -1,0 +1,196 @@
+{
+  "id": "narre-warren-south",
+  "name": "Narre Warren South",
+  "declared": false,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "Norliah Peterson",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Narre-Warren-South-District-results/Narre-Warren-South-results-distribution",
+  "updated": "Monday, 14 December 2026 16:39:48",
+  "formal": 48319,
+  "informal": 3664,
+  "enrolled": 57195,
+  "majority": 24160,
+  "candidates": [
+    {
+      "name": "Bailey McCracken",
+      "party": "Victorian Socialists",
+      "votes": 1219
+    },
+    {
+      "name": "Alan Currie",
+      "party": "Family First",
+      "votes": 1360
+    },
+    {
+      "name": "Trevor Hammond",
+      "party": "One Nation Victoria",
+      "votes": 10726
+    },
+    {
+      "name": "Lydia Denker",
+      "party": "Libertarian (formerly Liberal Democrats)",
+      "votes": 521
+    },
+    {
+      "name": "Scott Watson",
+      "party": "",
+      "votes": 1762
+    },
+    {
+      "name": "Jill Nambu",
+      "party": "The Greens",
+      "votes": 6902
+    },
+    {
+      "name": "Stefan Koomen",
+      "party": "Australian Labor Party",
+      "votes": 13195
+    },
+    {
+      "name": "Norliah Peterson",
+      "party": "Liberal",
+      "votes": 12634
+    }
+  ],
+  "rounds": [
+    {
+      "from": 3,
+      "transfers": [
+        37,
+        145,
+        95,
+        0,
+        61,
+        71,
+        33,
+        79
+      ],
+      "totals": [
+        1256,
+        1505,
+        10821,
+        0,
+        1823,
+        6973,
+        13228,
+        12713
+      ]
+    },
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        383,
+        90,
+        0,
+        88,
+        561,
+        80,
+        54
+      ],
+      "totals": [
+        0,
+        1888,
+        10911,
+        0,
+        1911,
+        7534,
+        13308,
+        12767
+      ]
+    },
+    {
+      "from": 1,
+      "transfers": [
+        0,
+        0,
+        813,
+        0,
+        268,
+        300,
+        205,
+        302
+      ],
+      "totals": [
+        0,
+        0,
+        11724,
+        0,
+        2179,
+        7834,
+        13513,
+        13069
+      ]
+    },
+    {
+      "from": 4,
+      "transfers": [
+        0,
+        0,
+        483,
+        0,
+        0,
+        895,
+        385,
+        416
+      ],
+      "totals": [
+        0,
+        0,
+        12207,
+        0,
+        0,
+        8729,
+        13898,
+        13485
+      ]
+    },
+    {
+      "from": 5,
+      "transfers": [
+        0,
+        0,
+        740,
+        0,
+        0,
+        0,
+        6308,
+        1681
+      ],
+      "totals": [
+        0,
+        0,
+        12947,
+        0,
+        0,
+        0,
+        20206,
+        15166
+      ]
+    },
+    {
+      "from": 2,
+      "transfers": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2815,
+        10132
+      ],
+      "totals": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        23021,
+        25298
+      ]
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "id": "st-albans",
+  "name": "St Albans",
+  "declared": true,
+  "available": true,
+  "leader": "Australian Labor Party",
+  "leaderName": "Natalie Suleyman",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/St-Albans-District-results/St-Albans-results-distribution",
+  "updated": "",
+  "formal": 38073,
+  "informal": 4052,
+  "enrolled": 47825,
+  "majority": 19037,
+  "candidates": [
+    {
+      "name": "Luân Walker",
+      "party": "The West Party",
+      "votes": 1496
+    },
+    {
+      "name": "Thuc Bao Huynh",
+      "party": "The Greens",
+      "votes": 4555
+    },
+    {
+      "name": "Leanna Nguyen",
+      "party": "Victorian Socialists",
+      "votes": 2702
+    },
+    {
+      "name": "Natalie Suleyman",
+      "party": "Australian Labor Party",
+      "votes": 11336
+    },
+    {
+      "name": "Rob Dunstan",
+      "party": "Liberal",
+      "votes": 9878
+    },
+    {
+      "name": "Kerry Janten",
+      "party": "",
+      "votes": 272
+    },
+    {
+      "name": "Alex Hakizimana",
+      "party": "Family First",
+      "votes": 744
+    },
+    {
+      "name": "John Cowell",
+      "party": "One Nation Victoria",
+      "votes": 6908
+    },
+    {
+      "name": "Davinder Kaur",
+      "party": "The Republican",
+      "votes": 182
+    }
+  ],
+  "rounds": [
+    {
+      "from": 8,
+      "transfers": [
+        35,
+        18,
+        7,
+        17,
+        16,
+        15,
+        22,
+        52,
+        0
+      ],
+      "totals": [
+        1531,
+        4573,
+        2709,
+        11353,
+        9894,
+        287,
+        766,
+        6960,
+        0
+      ]
+    },
+    {
+      "from": 5,
+      "transfers": [
+        49,
+        44,
+        29,
+        26,
+        64,
+        0,
+        48,
+        27,
+        0
+      ],
+      "totals": [
+        1580,
+        4617,
+        2738,
+        11379,
+        9958,
+        0,
+        814,
+        6987,
+        0
+      ]
+    },
+    {
+      "from": 6,
+      "transfers": [
+        140,
+        108,
+        84,
+        126,
+        115,
+        0,
+        0,
+        241,
+        0
+      ],
+      "totals": [
+        1720,
+        4725,
+        2822,
+        11505,
+        10073,
+        0,
+        0,
+        7228,
+        0
+      ]
+    },
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        858,
+        318,
+        162,
+        207,
+        0,
+        0,
+        175,
+        0
+      ],
+      "totals": [
+        0,
+        5583,
+        3140,
+        11667,
+        10280,
+        0,
+        0,
+        7403,
+        0
+      ]
+    },
+    {
+      "from": 2,
+      "transfers": [
+        0,
+        2234,
+        0,
+        491,
+        271,
+        0,
+        0,
+        144,
+        0
+      ],
+      "totals": [
+        0,
+        7817,
+        0,
+        12158,
+        10551,
+        0,
+        0,
+        7547,
+        0
+      ]
+    },
+    {
+      "from": 7,
+      "transfers": [
+        0,
+        1262,
+        0,
+        529,
+        5756,
+        0,
+        0,
+        0,
+        0
+      ],
+      "totals": [
+        0,
+        9079,
+        0,
+        12687,
+        16307,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 1,
+      "transfers": [
+        0,
+        0,
+        0,
+        6732,
+        2347,
+        0,
+        0,
+        0,
+        0
+      ],
+      "totals": [
+        0,
+        0,
+        0,
+        19419,
+        18654,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

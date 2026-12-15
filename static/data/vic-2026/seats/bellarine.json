@@ -1,0 +1,196 @@
+{
+  "id": "bellarine",
+  "name": "Bellarine",
+  "declared": false,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "Callum Whitehead",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bellarine-District-results/Bellarine-results-distribution",
+  "updated": "Monday, 14 December 2026 16:39:32",
+  "formal": 53035,
+  "informal": 2807,
+  "enrolled": 59824,
+  "majority": 26518,
+  "candidates": [
+    {
+      "name": "Callum Whitehead",
+      "party": "Liberal",
+      "votes": 19290
+    },
+    {
+      "name": "Alison Marchant",
+      "party": "Australian Labor Party",
+      "votes": 11792
+    },
+    {
+      "name": "Ross McRae",
+      "party": "One Nation Victoria",
+      "votes": 10068
+    },
+    {
+      "name": "Ronan Keogh",
+      "party": "Victorian Socialists",
+      "votes": 637
+    },
+    {
+      "name": "Kate Lockhart",
+      "party": "",
+      "votes": 1227
+    },
+    {
+      "name": "Guy Manuell",
+      "party": "Family First",
+      "votes": 682
+    },
+    {
+      "name": "Dom Williams",
+      "party": "Socialist Alliance",
+      "votes": 218
+    },
+    {
+      "name": "Mitch Pope",
+      "party": "The Greens",
+      "votes": 9121
+    }
+  ],
+  "rounds": [
+    {
+      "from": 6,
+      "transfers": [
+        4,
+        18,
+        5,
+        92,
+        13,
+        17,
+        0,
+        69
+      ],
+      "totals": [
+        19294,
+        11810,
+        10073,
+        729,
+        1240,
+        699,
+        0,
+        9190
+      ]
+    },
+    {
+      "from": 5,
+      "transfers": [
+        114,
+        49,
+        308,
+        37,
+        65,
+        0,
+        0,
+        126
+      ],
+      "totals": [
+        19408,
+        11859,
+        10381,
+        766,
+        1305,
+        0,
+        0,
+        9316
+      ]
+    },
+    {
+      "from": 3,
+      "transfers": [
+        29,
+        56,
+        32,
+        0,
+        93,
+        0,
+        0,
+        556
+      ],
+      "totals": [
+        19437,
+        11915,
+        10413,
+        0,
+        1398,
+        0,
+        0,
+        9872
+      ]
+    },
+    {
+      "from": 4,
+      "transfers": [
+        235,
+        244,
+        125,
+        0,
+        0,
+        0,
+        0,
+        794
+      ],
+      "totals": [
+        19672,
+        12159,
+        10538,
+        0,
+        0,
+        0,
+        0,
+        10666
+      ]
+    },
+    {
+      "from": 2,
+      "transfers": [
+        8666,
+        599,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1273
+      ],
+      "totals": [
+        28338,
+        12758,
+        0,
+        0,
+        0,
+        0,
+        0,
+        11939
+      ]
+    },
+    {
+      "from": 7,
+      "transfers": [
+        3061,
+        8878,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "totals": [
+        31399,
+        21636,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

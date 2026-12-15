@@ -1,0 +1,284 @@
+{
+  "id": "kew",
+  "name": "Kew",
+  "declared": true,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "Jess Wilson",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Kew-District-results/Kew-results-distribution",
+  "updated": "",
+  "formal": 45145,
+  "informal": 2154,
+  "enrolled": 51115,
+  "majority": 22573,
+  "candidates": [
+    {
+      "name": "Man Liang",
+      "party": "",
+      "votes": 285
+    },
+    {
+      "name": "Sophie Torney",
+      "party": "",
+      "votes": 9619
+    },
+    {
+      "name": "Jackie Carter",
+      "party": "The Greens",
+      "votes": 3596
+    },
+    {
+      "name": "David Sun",
+      "party": "Australian Labor Party",
+      "votes": 2901
+    },
+    {
+      "name": "David Laird",
+      "party": "One Nation Victoria",
+      "votes": 2483
+    },
+    {
+      "name": "Samantha Lincolne",
+      "party": "Victorian Socialists",
+      "votes": 963
+    },
+    {
+      "name": "Jess Wilson",
+      "party": "Liberal",
+      "votes": 24570
+    },
+    {
+      "name": "Ann Seeley",
+      "party": "Family First",
+      "votes": 331
+    },
+    {
+      "name": "Juliet Hales",
+      "party": "Animal Justice Party",
+      "votes": 322
+    },
+    {
+      "name": "Finlay Davis",
+      "party": "",
+      "votes": 75
+    }
+  ],
+  "rounds": [
+    {
+      "from": 9,
+      "transfers": [
+        14,
+        17,
+        4,
+        0,
+        6,
+        0,
+        6,
+        11,
+        17,
+        0
+      ],
+      "totals": [
+        299,
+        9636,
+        3600,
+        2901,
+        2489,
+        963,
+        24576,
+        342,
+        339,
+        0
+      ]
+    },
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        190,
+        29,
+        28,
+        5,
+        6,
+        26,
+        8,
+        7,
+        0
+      ],
+      "totals": [
+        0,
+        9826,
+        3629,
+        2929,
+        2494,
+        969,
+        24602,
+        350,
+        346,
+        0
+      ]
+    },
+    {
+      "from": 8,
+      "transfers": [
+        0,
+        74,
+        126,
+        20,
+        8,
+        37,
+        33,
+        48,
+        0,
+        0
+      ],
+      "totals": [
+        0,
+        9900,
+        3755,
+        2949,
+        2502,
+        1006,
+        24635,
+        398,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 7,
+      "transfers": [
+        0,
+        43,
+        38,
+        17,
+        146,
+        26,
+        128,
+        0,
+        0,
+        0
+      ],
+      "totals": [
+        0,
+        9943,
+        3793,
+        2966,
+        2648,
+        1032,
+        24763,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 5,
+      "transfers": [
+        0,
+        164,
+        762,
+        51,
+        12,
+        0,
+        43,
+        0,
+        0,
+        0
+      ],
+      "totals": [
+        0,
+        10107,
+        4555,
+        3017,
+        2660,
+        0,
+        24806,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 4,
+      "transfers": [
+        0,
+        309,
+        110,
+        67,
+        0,
+        0,
+        2174,
+        0,
+        0,
+        0
+      ],
+      "totals": [
+        0,
+        10416,
+        4665,
+        3084,
+        0,
+        0,
+        26980,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 3,
+      "transfers": [
+        0,
+        1434,
+        1056,
+        0,
+        0,
+        0,
+        594,
+        0,
+        0,
+        0
+      ],
+      "totals": [
+        0,
+        11850,
+        5721,
+        0,
+        0,
+        0,
+        27574,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 2,
+      "transfers": [
+        0,
+        4559,
+        0,
+        0,
+        0,
+        0,
+        1162,
+        0,
+        0,
+        0
+      ],
+      "totals": [
+        0,
+        16409,
+        0,
+        0,
+        0,
+        0,
+        28736,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

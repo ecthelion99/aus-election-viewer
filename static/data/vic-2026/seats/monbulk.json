@@ -1,0 +1,158 @@
+{
+  "id": "monbulk",
+  "name": "Monbulk",
+  "declared": false,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "Clare Fitzmaurice",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Monbulk-District-results/Monbulk-results-distribution",
+  "updated": "Monday, 14 December 2026 16:39:46",
+  "formal": 44711,
+  "informal": 1840,
+  "enrolled": 50003,
+  "majority": 22356,
+  "candidates": [
+    {
+      "name": "Clare Fitzmaurice",
+      "party": "Liberal",
+      "votes": 13169
+    },
+    {
+      "name": "Craig Manners",
+      "party": "Family First",
+      "votes": 894
+    },
+    {
+      "name": "Daniela De Martino",
+      "party": "Australian Labor Party",
+      "votes": 8972
+    },
+    {
+      "name": "Adrian Dowell",
+      "party": "One Nation Victoria",
+      "votes": 9829
+    },
+    {
+      "name": "Merran Blair",
+      "party": "The Greens",
+      "votes": 8562
+    },
+    {
+      "name": "Alyssa Wormald",
+      "party": "Animal Justice Party",
+      "votes": 1278
+    },
+    {
+      "name": "Noah Briggs",
+      "party": "Victorian Socialists",
+      "votes": 2007
+    }
+  ],
+  "rounds": [
+    {
+      "from": 1,
+      "transfers": [
+        217,
+        0,
+        67,
+        416,
+        61,
+        91,
+        42
+      ],
+      "totals": [
+        13386,
+        0,
+        9039,
+        10245,
+        8623,
+        1369,
+        2049
+      ]
+    },
+    {
+      "from": 5,
+      "transfers": [
+        136,
+        0,
+        124,
+        126,
+        695,
+        0,
+        288
+      ],
+      "totals": [
+        13522,
+        0,
+        9163,
+        10371,
+        9318,
+        0,
+        2337
+      ]
+    },
+    {
+      "from": 6,
+      "transfers": [
+        116,
+        0,
+        220,
+        85,
+        1916,
+        0,
+        0
+      ],
+      "totals": [
+        13638,
+        0,
+        9383,
+        10456,
+        11234,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 2,
+      "transfers": [
+        1175,
+        0,
+        0,
+        450,
+        7758,
+        0,
+        0
+      ],
+      "totals": [
+        14813,
+        0,
+        0,
+        10906,
+        18992,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 3,
+      "transfers": [
+        9291,
+        0,
+        0,
+        0,
+        1615,
+        0,
+        0
+      ],
+      "totals": [
+        24104,
+        0,
+        0,
+        0,
+        20607,
+        0,
+        0
+      ]
+    }
+  ]
+}

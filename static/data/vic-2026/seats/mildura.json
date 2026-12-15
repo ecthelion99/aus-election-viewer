@@ -1,0 +1,158 @@
+{
+  "id": "mildura",
+  "name": "Mildura",
+  "declared": true,
+  "available": true,
+  "leader": "The Nationals",
+  "leaderName": "Jade Benham",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Mildura-District-results/Mildura-results-distribution",
+  "updated": "",
+  "formal": 40208,
+  "informal": 2383,
+  "enrolled": 48557,
+  "majority": 20105,
+  "candidates": [
+    {
+      "name": "Joselyne Ntahomvukiye",
+      "party": "Family First",
+      "votes": 804
+    },
+    {
+      "name": "Guy Cooper",
+      "party": "One Nation Victoria",
+      "votes": 15658
+    },
+    {
+      "name": "Renee Nayef",
+      "party": "Victorian Socialists",
+      "votes": 407
+    },
+    {
+      "name": "Jade Benham",
+      "party": "The Nationals",
+      "votes": 17315
+    },
+    {
+      "name": "Vanessa Fries",
+      "party": "Animal Justice Party",
+      "votes": 526
+    },
+    {
+      "name": "Stella Zigouras",
+      "party": "Australian Labor Party",
+      "votes": 2483
+    },
+    {
+      "name": "Katie Clements",
+      "party": "The Greens",
+      "votes": 3015
+    }
+  ],
+  "rounds": [
+    {
+      "from": 2,
+      "transfers": [
+        34,
+        28,
+        0,
+        36,
+        64,
+        27,
+        218
+      ],
+      "totals": [
+        838,
+        15686,
+        0,
+        17351,
+        590,
+        2510,
+        3233
+      ]
+    },
+    {
+      "from": 4,
+      "transfers": [
+        132,
+        71,
+        0,
+        85,
+        0,
+        73,
+        229
+      ],
+      "totals": [
+        970,
+        15757,
+        0,
+        17436,
+        0,
+        2583,
+        3462
+      ]
+    },
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        468,
+        0,
+        214,
+        0,
+        99,
+        189
+      ],
+      "totals": [
+        0,
+        16225,
+        0,
+        17650,
+        0,
+        2682,
+        3651
+      ]
+    },
+    {
+      "from": 5,
+      "transfers": [
+        0,
+        287,
+        0,
+        600,
+        0,
+        0,
+        1795
+      ],
+      "totals": [
+        0,
+        16512,
+        0,
+        18250,
+        0,
+        0,
+        5446
+      ]
+    },
+    {
+      "from": 6,
+      "transfers": [
+        0,
+        778,
+        0,
+        4668,
+        0,
+        0,
+        0
+      ],
+      "totals": [
+        0,
+        17290,
+        0,
+        22918,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

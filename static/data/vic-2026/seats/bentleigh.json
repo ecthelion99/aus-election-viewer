@@ -1,0 +1,124 @@
+{
+  "id": "bentleigh",
+  "name": "Bentleigh",
+  "declared": false,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "Tynan Putt",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bentleigh-District-results/Bentleigh-results-distribution",
+  "updated": "Monday, 14 December 2026 16:39:33",
+  "formal": 49905,
+  "informal": 1267,
+  "enrolled": 54956,
+  "majority": 24953,
+  "candidates": [
+    {
+      "name": "Tynan Putt",
+      "party": "Liberal",
+      "votes": 23025
+    },
+    {
+      "name": "Tony Vainoras",
+      "party": "Citizens Party",
+      "votes": 419
+    },
+    {
+      "name": "Herbert Lonsing",
+      "party": "One Nation Victoria",
+      "votes": 6621
+    },
+    {
+      "name": "Claire Proctor",
+      "party": "The Greens",
+      "votes": 6729
+    },
+    {
+      "name": "Nick Staikos",
+      "party": "Australian Labor Party",
+      "votes": 11673
+    },
+    {
+      "name": "Liam Kruger",
+      "party": "Victorian Socialists",
+      "votes": 1438
+    }
+  ],
+  "rounds": [
+    {
+      "from": 1,
+      "transfers": [
+        97,
+        0,
+        113,
+        78,
+        49,
+        82
+      ],
+      "totals": [
+        23122,
+        0,
+        6734,
+        6807,
+        11722,
+        1520
+      ]
+    },
+    {
+      "from": 5,
+      "transfers": [
+        107,
+        0,
+        51,
+        1152,
+        210,
+        0
+      ],
+      "totals": [
+        23229,
+        0,
+        6785,
+        7959,
+        11932,
+        0
+      ]
+    },
+    {
+      "from": 2,
+      "transfers": [
+        5874,
+        0,
+        0,
+        597,
+        314,
+        0
+      ],
+      "totals": [
+        29103,
+        0,
+        0,
+        8556,
+        12246,
+        0
+      ]
+    },
+    {
+      "from": 3,
+      "transfers": [
+        1767,
+        0,
+        0,
+        0,
+        6789,
+        0
+      ],
+      "totals": [
+        30870,
+        0,
+        0,
+        0,
+        19035,
+        0
+      ]
+    }
+  ]
+}

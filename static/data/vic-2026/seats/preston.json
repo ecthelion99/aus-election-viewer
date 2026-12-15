@@ -1,0 +1,334 @@
+{
+  "id": "preston",
+  "name": "Preston",
+  "declared": false,
+  "available": true,
+  "leader": "The Greens",
+  "leaderName": "Loki Sangarya",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Preston-District-results/Preston-results-distribution",
+  "updated": "Monday, 14 December 2026 16:39:53",
+  "formal": 43846,
+  "informal": 4089,
+  "enrolled": 53545,
+  "majority": 21924,
+  "candidates": [
+    {
+      "name": "Tim Date",
+      "party": "I'm Voting to Avoid the Fine",
+      "votes": 730
+    },
+    {
+      "name": "Zheng Chin",
+      "party": "",
+      "votes": 2228
+    },
+    {
+      "name": "Hamza Al Katranji",
+      "party": "Liberal",
+      "votes": 8833
+    },
+    {
+      "name": "Julio Valencia",
+      "party": "Family First",
+      "votes": 618
+    },
+    {
+      "name": "William Fowles",
+      "party": "",
+      "votes": 122
+    },
+    {
+      "name": "Loki Sangarya",
+      "party": "The Greens",
+      "votes": 9050
+    },
+    {
+      "name": "Serena Ashmore",
+      "party": "Victorian Socialists",
+      "votes": 6098
+    },
+    {
+      "name": "Mark Bryant",
+      "party": "Free Palestine",
+      "votes": 271
+    },
+    {
+      "name": "Franco Guardiani",
+      "party": "One Nation Victoria",
+      "votes": 5780
+    },
+    {
+      "name": "Simon Dower",
+      "party": "Climate Action Now",
+      "votes": 156
+    },
+    {
+      "name": "Nathan Lambert",
+      "party": "Australian Labor Party",
+      "votes": 9960
+    }
+  ],
+  "rounds": [
+    {
+      "from": 4,
+      "transfers": [
+        16,
+        37,
+        12,
+        19,
+        0,
+        12,
+        7,
+        2,
+        6,
+        4,
+        7
+      ],
+      "totals": [
+        746,
+        2265,
+        8845,
+        637,
+        0,
+        9062,
+        6105,
+        273,
+        5786,
+        160,
+        9967
+      ]
+    },
+    {
+      "from": 9,
+      "transfers": [
+        9,
+        6,
+        12,
+        16,
+        0,
+        40,
+        17,
+        18,
+        16,
+        0,
+        26
+      ],
+      "totals": [
+        755,
+        2271,
+        8857,
+        653,
+        0,
+        9102,
+        6122,
+        291,
+        5802,
+        0,
+        9993
+      ]
+    },
+    {
+      "from": 7,
+      "transfers": [
+        34,
+        14,
+        44,
+        30,
+        0,
+        73,
+        37,
+        0,
+        26,
+        0,
+        33
+      ],
+      "totals": [
+        789,
+        2285,
+        8901,
+        683,
+        0,
+        9175,
+        6159,
+        0,
+        5828,
+        0,
+        10026
+      ]
+    },
+    {
+      "from": 3,
+      "transfers": [
+        117,
+        54,
+        178,
+        0,
+        0,
+        72,
+        48,
+        0,
+        152,
+        0,
+        62
+      ],
+      "totals": [
+        906,
+        2339,
+        9079,
+        0,
+        0,
+        9247,
+        6207,
+        0,
+        5980,
+        0,
+        10088
+      ]
+    },
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        459,
+        143,
+        0,
+        0,
+        84,
+        54,
+        0,
+        71,
+        0,
+        95
+      ],
+      "totals": [
+        0,
+        2798,
+        9222,
+        0,
+        0,
+        9331,
+        6261,
+        0,
+        6051,
+        0,
+        10183
+      ]
+    },
+    {
+      "from": 1,
+      "transfers": [
+        0,
+        0,
+        593,
+        0,
+        0,
+        732,
+        1069,
+        0,
+        107,
+        0,
+        297
+      ],
+      "totals": [
+        0,
+        0,
+        9815,
+        0,
+        0,
+        10063,
+        7330,
+        0,
+        6158,
+        0,
+        10480
+      ]
+    },
+    {
+      "from": 8,
+      "transfers": [
+        0,
+        0,
+        4291,
+        0,
+        0,
+        570,
+        723,
+        0,
+        0,
+        0,
+        574
+      ],
+      "totals": [
+        0,
+        0,
+        14106,
+        0,
+        0,
+        10633,
+        8053,
+        0,
+        0,
+        0,
+        11054
+      ]
+    },
+    {
+      "from": 6,
+      "transfers": [
+        0,
+        0,
+        535,
+        0,
+        0,
+        6850,
+        0,
+        0,
+        0,
+        0,
+        668
+      ],
+      "totals": [
+        0,
+        0,
+        14641,
+        0,
+        0,
+        17483,
+        0,
+        0,
+        0,
+        0,
+        11722
+      ]
+    },
+    {
+      "from": 10,
+      "transfers": [
+        0,
+        0,
+        2312,
+        0,
+        0,
+        9410,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "totals": [
+        0,
+        0,
+        16953,
+        0,
+        0,
+        26893,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

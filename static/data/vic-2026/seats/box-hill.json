@@ -1,0 +1,196 @@
+{
+  "id": "box-hill",
+  "name": "Box Hill",
+  "declared": false,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "Sally Houguet",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Box-Hill-District-results/Box-Hill-results-distribution",
+  "updated": "Monday, 14 December 2026 16:39:34",
+  "formal": 47031,
+  "informal": 1813,
+  "enrolled": 52758,
+  "majority": 23516,
+  "candidates": [
+    {
+      "name": "Aaron Qin",
+      "party": "The Greens",
+      "votes": 8083
+    },
+    {
+      "name": "Heena Cheung",
+      "party": "",
+      "votes": 2077
+    },
+    {
+      "name": "Jamie Baker",
+      "party": "One Nation Victoria",
+      "votes": 3971
+    },
+    {
+      "name": "Sally Houguet",
+      "party": "Liberal",
+      "votes": 20375
+    },
+    {
+      "name": "Sue-Ellen McGrath",
+      "party": "Labour DLP",
+      "votes": 355
+    },
+    {
+      "name": "Paul Hamer",
+      "party": "Australian Labor Party",
+      "votes": 9877
+    },
+    {
+      "name": "Saravina Afaj",
+      "party": "Victorian Socialists",
+      "votes": 1455
+    },
+    {
+      "name": "Peter Fagg",
+      "party": "Family First",
+      "votes": 838
+    }
+  ],
+  "rounds": [
+    {
+      "from": 4,
+      "transfers": [
+        58,
+        9,
+        36,
+        75,
+        0,
+        123,
+        11,
+        43
+      ],
+      "totals": [
+        8141,
+        2086,
+        4007,
+        20450,
+        0,
+        10000,
+        1466,
+        881
+      ]
+    },
+    {
+      "from": 7,
+      "transfers": [
+        90,
+        135,
+        289,
+        235,
+        0,
+        75,
+        57,
+        0
+      ],
+      "totals": [
+        8231,
+        2221,
+        4296,
+        20685,
+        0,
+        10075,
+        1523,
+        0
+      ]
+    },
+    {
+      "from": 6,
+      "transfers": [
+        1078,
+        242,
+        17,
+        42,
+        0,
+        144,
+        0,
+        0
+      ],
+      "totals": [
+        9309,
+        2463,
+        4313,
+        20727,
+        0,
+        10219,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 1,
+      "transfers": [
+        1593,
+        0,
+        140,
+        340,
+        0,
+        390,
+        0,
+        0
+      ],
+      "totals": [
+        10902,
+        0,
+        4453,
+        21067,
+        0,
+        10609,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 2,
+      "transfers": [
+        469,
+        0,
+        0,
+        3747,
+        0,
+        237,
+        0,
+        0
+      ],
+      "totals": [
+        11371,
+        0,
+        0,
+        24814,
+        0,
+        10846,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 5,
+      "transfers": [
+        8618,
+        0,
+        0,
+        2228,
+        0,
+        0,
+        0,
+        0
+      ],
+      "totals": [
+        19989,
+        0,
+        0,
+        27042,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

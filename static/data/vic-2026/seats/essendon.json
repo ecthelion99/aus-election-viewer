@@ -1,0 +1,196 @@
+{
+  "id": "essendon",
+  "name": "Essendon",
+  "declared": false,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "Tommy Le Deux",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Essendon-District-results/Essendon-results-distribution",
+  "updated": "Monday, 14 December 2026 16:39:37",
+  "formal": 46486,
+  "informal": 2767,
+  "enrolled": 53729,
+  "majority": 23244,
+  "candidates": [
+    {
+      "name": "John Barnes",
+      "party": "One Nation Victoria",
+      "votes": 5616
+    },
+    {
+      "name": "Ava Adams",
+      "party": "",
+      "votes": 2295
+    },
+    {
+      "name": "Tommy Le Deux",
+      "party": "Liberal",
+      "votes": 13916
+    },
+    {
+      "name": "Anab Mohamud",
+      "party": "",
+      "votes": 262
+    },
+    {
+      "name": "Kat Theodosis",
+      "party": "Australian Labor Party",
+      "votes": 8490
+    },
+    {
+      "name": "James Williams",
+      "party": "The Greens",
+      "votes": 7914
+    },
+    {
+      "name": "Oscar Yildiz",
+      "party": "",
+      "votes": 4266
+    },
+    {
+      "name": "Michal Kedem",
+      "party": "Victorian Socialists",
+      "votes": 3727
+    }
+  ],
+  "rounds": [
+    {
+      "from": 3,
+      "transfers": [
+        17,
+        49,
+        40,
+        0,
+        36,
+        60,
+        35,
+        25
+      ],
+      "totals": [
+        5633,
+        2344,
+        13956,
+        0,
+        8526,
+        7974,
+        4301,
+        3752
+      ]
+    },
+    {
+      "from": 1,
+      "transfers": [
+        154,
+        0,
+        276,
+        0,
+        412,
+        485,
+        893,
+        124
+      ],
+      "totals": [
+        5787,
+        0,
+        14232,
+        0,
+        8938,
+        8459,
+        5194,
+        3876
+      ]
+    },
+    {
+      "from": 7,
+      "transfers": [
+        41,
+        0,
+        45,
+        0,
+        279,
+        3301,
+        210,
+        0
+      ],
+      "totals": [
+        5828,
+        0,
+        14277,
+        0,
+        9217,
+        11760,
+        5404,
+        0
+      ]
+    },
+    {
+      "from": 6,
+      "transfers": [
+        649,
+        0,
+        2389,
+        0,
+        807,
+        1559,
+        0,
+        0
+      ],
+      "totals": [
+        6477,
+        0,
+        16666,
+        0,
+        10024,
+        13319,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        0,
+        5499,
+        0,
+        341,
+        637,
+        0,
+        0
+      ],
+      "totals": [
+        0,
+        0,
+        22165,
+        0,
+        10365,
+        13956,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 4,
+      "transfers": [
+        0,
+        0,
+        1892,
+        0,
+        0,
+        8473,
+        0,
+        0
+      ],
+      "totals": [
+        0,
+        0,
+        24057,
+        0,
+        0,
+        22429,
+        0,
+        0
+      ]
+    }
+  ]
+}

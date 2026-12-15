@@ -1,0 +1,158 @@
+{
+  "id": "rowville",
+  "name": "Rowville",
+  "declared": true,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "Max Williams",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Rowville-District-results/Rowville-results-distribution",
+  "updated": "",
+  "formal": 45067,
+  "informal": 2134,
+  "enrolled": 50564,
+  "majority": 22534,
+  "candidates": [
+    {
+      "name": "David Massey",
+      "party": "The Greens",
+      "votes": 5482
+    },
+    {
+      "name": "Max Williams",
+      "party": "Liberal",
+      "votes": 21988
+    },
+    {
+      "name": "Fiona Dobrzynski",
+      "party": "Family First",
+      "votes": 1208
+    },
+    {
+      "name": "Muhammad Shahbaz",
+      "party": "Australian Labor Party",
+      "votes": 6820
+    },
+    {
+      "name": "Bradley Watt",
+      "party": "One Nation Victoria",
+      "votes": 8143
+    },
+    {
+      "name": "Scott Robson",
+      "party": "Libertarian (formerly Liberal Democrats)",
+      "votes": 360
+    },
+    {
+      "name": "Lars Hiemstra",
+      "party": "Victorian Socialists",
+      "votes": 1066
+    }
+  ],
+  "rounds": [
+    {
+      "from": 5,
+      "transfers": [
+        31,
+        89,
+        110,
+        28,
+        67,
+        0,
+        35
+      ],
+      "totals": [
+        5513,
+        22077,
+        1318,
+        6848,
+        8210,
+        0,
+        1101
+      ]
+    },
+    {
+      "from": 6,
+      "transfers": [
+        800,
+        47,
+        74,
+        122,
+        58,
+        0,
+        0
+      ],
+      "totals": [
+        6313,
+        22124,
+        1392,
+        6970,
+        8268,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 2,
+      "transfers": [
+        280,
+        382,
+        0,
+        172,
+        558,
+        0,
+        0
+      ],
+      "totals": [
+        6593,
+        22506,
+        0,
+        7142,
+        8826,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        1617,
+        0,
+        4575,
+        401,
+        0,
+        0
+      ],
+      "totals": [
+        0,
+        24123,
+        0,
+        11717,
+        9227,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 4,
+      "transfers": [
+        0,
+        8464,
+        0,
+        763,
+        0,
+        0,
+        0
+      ],
+      "totals": [
+        0,
+        32587,
+        0,
+        12480,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

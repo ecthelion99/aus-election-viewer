@@ -1,0 +1,158 @@
+{
+  "id": "bendigo-west",
+  "name": "Bendigo West",
+  "declared": false,
+  "available": true,
+  "leader": "The Nationals",
+  "leaderName": "David Hutchings",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bendigo-West-District-results/Bendigo-West-results-distribution",
+  "updated": "Monday, 14 December 2026 16:39:33",
+  "formal": 43282,
+  "informal": 2333,
+  "enrolled": 49735,
+  "majority": 21642,
+  "candidates": [
+    {
+      "name": "Tayne Shalevski",
+      "party": "Victorian Socialists",
+      "votes": 2180
+    },
+    {
+      "name": "David Hutchings",
+      "party": "The Nationals",
+      "votes": 11933
+    },
+    {
+      "name": "Debra Tranter",
+      "party": "Animal Justice Party",
+      "votes": 1953
+    },
+    {
+      "name": "Brenton Baldwin",
+      "party": "Australian Labor Party",
+      "votes": 8467
+    },
+    {
+      "name": "Liza Shaw",
+      "party": "The Greens",
+      "votes": 7529
+    },
+    {
+      "name": "Christos Harisopoulos",
+      "party": "Family First",
+      "votes": 892
+    },
+    {
+      "name": "Ellen Morgan",
+      "party": "One Nation Victoria",
+      "votes": 10328
+    }
+  ],
+  "rounds": [
+    {
+      "from": 5,
+      "transfers": [
+        52,
+        134,
+        121,
+        75,
+        125,
+        0,
+        385
+      ],
+      "totals": [
+        2232,
+        12067,
+        2074,
+        8542,
+        7654,
+        0,
+        10713
+      ]
+    },
+    {
+      "from": 2,
+      "transfers": [
+        339,
+        269,
+        0,
+        289,
+        991,
+        0,
+        186
+      ],
+      "totals": [
+        2571,
+        12336,
+        0,
+        8831,
+        8645,
+        0,
+        10899
+      ]
+    },
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        415,
+        0,
+        253,
+        1802,
+        0,
+        101
+      ],
+      "totals": [
+        0,
+        12751,
+        0,
+        9084,
+        10447,
+        0,
+        11000
+      ]
+    },
+    {
+      "from": 3,
+      "transfers": [
+        0,
+        1321,
+        0,
+        0,
+        7292,
+        0,
+        471
+      ],
+      "totals": [
+        0,
+        14072,
+        0,
+        0,
+        17739,
+        0,
+        11471
+      ]
+    },
+    {
+      "from": 6,
+      "transfers": [
+        0,
+        9530,
+        0,
+        0,
+        1941,
+        0,
+        0
+      ],
+      "totals": [
+        0,
+        23602,
+        0,
+        0,
+        19680,
+        0,
+        0
+      ]
+    }
+  ]
+}

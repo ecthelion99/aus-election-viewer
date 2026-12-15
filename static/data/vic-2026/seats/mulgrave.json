@@ -1,0 +1,196 @@
+{
+  "id": "mulgrave",
+  "name": "Mulgrave",
+  "declared": false,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "Charles Tran",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Mulgrave-District-results/Mulgrave-results-distribution",
+  "updated": "Monday, 14 December 2026 16:39:47",
+  "formal": 40580,
+  "informal": 3099,
+  "enrolled": 48090,
+  "majority": 20291,
+  "candidates": [
+    {
+      "name": "Cody Rebbechi",
+      "party": "One Nation Victoria",
+      "votes": 5967
+    },
+    {
+      "name": "Paul J Schofield",
+      "party": "The Greens",
+      "votes": 4534
+    },
+    {
+      "name": "Charles Tran",
+      "party": "Liberal",
+      "votes": 13754
+    },
+    {
+      "name": "Eden Foster",
+      "party": "Australian Labor Party",
+      "votes": 11376
+    },
+    {
+      "name": "Fotini Theodossopoulou",
+      "party": "Libertarian (formerly Liberal Democrats)",
+      "votes": 463
+    },
+    {
+      "name": "Stewart Dobrzynski",
+      "party": "Family First",
+      "votes": 690
+    },
+    {
+      "name": "Ian Cook",
+      "party": "",
+      "votes": 2815
+    },
+    {
+      "name": "Connor Buchanan",
+      "party": "Victorian Socialists",
+      "votes": 981
+    }
+  ],
+  "rounds": [
+    {
+      "from": 4,
+      "transfers": [
+        64,
+        47,
+        97,
+        55,
+        0,
+        86,
+        98,
+        16
+      ],
+      "totals": [
+        6031,
+        4581,
+        13851,
+        11431,
+        0,
+        776,
+        2913,
+        997
+      ]
+    },
+    {
+      "from": 5,
+      "transfers": [
+        247,
+        82,
+        132,
+        86,
+        0,
+        0,
+        170,
+        59
+      ],
+      "totals": [
+        6278,
+        4663,
+        13983,
+        11517,
+        0,
+        0,
+        3083,
+        1056
+      ]
+    },
+    {
+      "from": 7,
+      "transfers": [
+        41,
+        702,
+        46,
+        128,
+        0,
+        0,
+        139,
+        0
+      ],
+      "totals": [
+        6319,
+        5365,
+        14029,
+        11645,
+        0,
+        0,
+        3222,
+        0
+      ]
+    },
+    {
+      "from": 6,
+      "transfers": [
+        720,
+        476,
+        1462,
+        564,
+        0,
+        0,
+        0,
+        0
+      ],
+      "totals": [
+        7039,
+        5841,
+        15491,
+        12209,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 1,
+      "transfers": [
+        403,
+        0,
+        1155,
+        4283,
+        0,
+        0,
+        0,
+        0
+      ],
+      "totals": [
+        7442,
+        0,
+        16646,
+        16492,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        0,
+        6379,
+        1063,
+        0,
+        0,
+        0,
+        0
+      ],
+      "totals": [
+        0,
+        0,
+        23025,
+        17555,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

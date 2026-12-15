@@ -1,0 +1,196 @@
+{
+  "id": "cranbourne",
+  "name": "Cranbourne",
+  "declared": false,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "Gino Tripodi",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Cranbourne-District-results/Cranbourne-results-distribution",
+  "updated": "Monday, 14 December 2026 16:39:34",
+  "formal": 49813,
+  "informal": 3496,
+  "enrolled": 58761,
+  "majority": 24907,
+  "candidates": [
+    {
+      "name": "Liam Urquiola",
+      "party": "Legalise Cannabis Victoria",
+      "votes": 1950
+    },
+    {
+      "name": "Craig Baird",
+      "party": "Libertarian (formerly Liberal Democrats)",
+      "votes": 538
+    },
+    {
+      "name": "Annalise Mercer",
+      "party": "The Greens",
+      "votes": 6166
+    },
+    {
+      "name": "Gino Tripodi",
+      "party": "Liberal",
+      "votes": 14591
+    },
+    {
+      "name": "Pauline Richards",
+      "party": "Australian Labor Party",
+      "votes": 11947
+    },
+    {
+      "name": "Reem Yunis",
+      "party": "Victorian Socialists",
+      "votes": 1080
+    },
+    {
+      "name": "Andrew Hirst",
+      "party": "One Nation Victoria",
+      "votes": 12281
+    },
+    {
+      "name": "Shane Foreman",
+      "party": "Family First",
+      "votes": 1260
+    }
+  ],
+  "rounds": [
+    {
+      "from": 1,
+      "transfers": [
+        91,
+        0,
+        77,
+        140,
+        59,
+        15,
+        57,
+        99
+      ],
+      "totals": [
+        2041,
+        0,
+        6243,
+        14731,
+        12006,
+        1095,
+        12338,
+        1359
+      ]
+    },
+    {
+      "from": 5,
+      "transfers": [
+        139,
+        0,
+        698,
+        39,
+        117,
+        0,
+        31,
+        71
+      ],
+      "totals": [
+        2180,
+        0,
+        6941,
+        14770,
+        12123,
+        0,
+        12369,
+        1430
+      ]
+    },
+    {
+      "from": 7,
+      "transfers": [
+        233,
+        0,
+        204,
+        307,
+        181,
+        0,
+        505,
+        0
+      ],
+      "totals": [
+        2413,
+        0,
+        7145,
+        15077,
+        12304,
+        0,
+        12874,
+        0
+      ]
+    },
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        0,
+        1276,
+        331,
+        360,
+        0,
+        446,
+        0
+      ],
+      "totals": [
+        0,
+        0,
+        8421,
+        15408,
+        12664,
+        0,
+        13320,
+        0
+      ]
+    },
+    {
+      "from": 2,
+      "transfers": [
+        0,
+        0,
+        0,
+        2180,
+        5414,
+        0,
+        827,
+        0
+      ],
+      "totals": [
+        0,
+        0,
+        0,
+        17588,
+        18078,
+        0,
+        14147,
+        0
+      ]
+    },
+    {
+      "from": 6,
+      "transfers": [
+        0,
+        0,
+        0,
+        12111,
+        2036,
+        0,
+        0,
+        0
+      ],
+      "totals": [
+        0,
+        0,
+        0,
+        29699,
+        20114,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

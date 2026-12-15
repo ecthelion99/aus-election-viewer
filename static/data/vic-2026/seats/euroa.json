@@ -1,0 +1,158 @@
+{
+  "id": "euroa",
+  "name": "Euroa",
+  "declared": false,
+  "available": true,
+  "leader": "The Nationals",
+  "leaderName": "Annabelle Cleeland",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Euroa-District-results/Euroa-results-distribution",
+  "updated": "Monday, 14 December 2026 16:39:37",
+  "formal": 46304,
+  "informal": 2306,
+  "enrolled": 53147,
+  "majority": 23153,
+  "candidates": [
+    {
+      "name": "Annabelle Cleeland",
+      "party": "The Nationals",
+      "votes": 20103
+    },
+    {
+      "name": "Moussa Taouk",
+      "party": "Family First",
+      "votes": 763
+    },
+    {
+      "name": "Alysia Regan",
+      "party": "The Greens",
+      "votes": 3437
+    },
+    {
+      "name": "Karina Kelly",
+      "party": "Animal Justice Party",
+      "votes": 1000
+    },
+    {
+      "name": "Julian Kelly",
+      "party": "Australian Labor Party",
+      "votes": 4462
+    },
+    {
+      "name": "Steve Campbell",
+      "party": "One Nation Victoria",
+      "votes": 15642
+    },
+    {
+      "name": "Zoe Lyle",
+      "party": "Victorian Socialists",
+      "votes": 897
+    }
+  ],
+  "rounds": [
+    {
+      "from": 1,
+      "transfers": [
+        207,
+        0,
+        100,
+        127,
+        43,
+        254,
+        32
+      ],
+      "totals": [
+        20310,
+        0,
+        3537,
+        1127,
+        4505,
+        15896,
+        929
+      ]
+    },
+    {
+      "from": 6,
+      "transfers": [
+        71,
+        0,
+        464,
+        233,
+        104,
+        57,
+        0
+      ],
+      "totals": [
+        20381,
+        0,
+        4001,
+        1360,
+        4609,
+        15953,
+        0
+      ]
+    },
+    {
+      "from": 3,
+      "transfers": [
+        267,
+        0,
+        735,
+        0,
+        158,
+        200,
+        0
+      ],
+      "totals": [
+        20648,
+        0,
+        4736,
+        0,
+        4767,
+        16153,
+        0
+      ]
+    },
+    {
+      "from": 2,
+      "transfers": [
+        1347,
+        0,
+        0,
+        0,
+        3111,
+        278,
+        0
+      ],
+      "totals": [
+        21995,
+        0,
+        0,
+        0,
+        7878,
+        16431,
+        0
+      ]
+    },
+    {
+      "from": 4,
+      "transfers": [
+        7003,
+        0,
+        0,
+        0,
+        0,
+        875,
+        0
+      ],
+      "totals": [
+        28998,
+        0,
+        0,
+        0,
+        0,
+        17306,
+        0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "id": "brunswick",
+  "name": "Brunswick",
+  "declared": false,
+  "available": true,
+  "leader": "The Greens",
+  "leaderName": "Adam Pulford",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Brunswick-District-results/Brunswick-results-distribution",
+  "updated": "Monday, 14 December 2026 16:39:35",
+  "formal": 48192,
+  "informal": 2467,
+  "enrolled": 56194,
+  "majority": 24097,
+  "candidates": [
+    {
+      "name": "Naomi Farmer",
+      "party": "Victorian Socialists",
+      "votes": 8645
+    },
+    {
+      "name": "John Margelis",
+      "party": "Liberal",
+      "votes": 6310
+    },
+    {
+      "name": "Adam Pulford",
+      "party": "The Greens",
+      "votes": 21312
+    },
+    {
+      "name": "Adam Helman",
+      "party": "One Nation Victoria",
+      "votes": 2383
+    },
+    {
+      "name": "India Rose",
+      "party": "Animal Justice Party",
+      "votes": 850
+    },
+    {
+      "name": "Gabe Steger",
+      "party": "Australian Labor Party",
+      "votes": 7682
+    },
+    {
+      "name": "Jack Amanatidis",
+      "party": "",
+      "votes": 249
+    },
+    {
+      "name": "Melissa Yuan",
+      "party": "",
+      "votes": 761
+    }
+  ],
+  "rounds": [
+    {
+      "from": 6,
+      "transfers": [
+        16,
+        26,
+        15,
+        20,
+        6,
+        30,
+        0,
+        136
+      ],
+      "totals": [
+        8661,
+        6336,
+        21327,
+        2403,
+        856,
+        7712,
+        0,
+        897
+      ]
+    },
+    {
+      "from": 4,
+      "transfers": [
+        229,
+        41,
+        372,
+        48,
+        0,
+        100,
+        0,
+        66
+      ],
+      "totals": [
+        8890,
+        6377,
+        21699,
+        2451,
+        0,
+        7812,
+        0,
+        963
+      ]
+    },
+    {
+      "from": 7,
+      "transfers": [
+        199,
+        164,
+        323,
+        52,
+        0,
+        225,
+        0,
+        0
+      ],
+      "totals": [
+        9089,
+        6541,
+        22022,
+        2503,
+        0,
+        8037,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 3,
+      "transfers": [
+        219,
+        1937,
+        203,
+        0,
+        0,
+        144,
+        0,
+        0
+      ],
+      "totals": [
+        9308,
+        8478,
+        22225,
+        0,
+        0,
+        8181,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 5,
+      "transfers": [
+        3767,
+        876,
+        3538,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "totals": [
+        13075,
+        9354,
+        25763,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 1,
+      "transfers": [
+        3497,
+        0,
+        5857,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "totals": [
+        16572,
+        0,
+        31620,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

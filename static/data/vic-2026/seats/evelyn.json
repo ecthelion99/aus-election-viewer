@@ -1,0 +1,158 @@
+{
+  "id": "evelyn",
+  "name": "Evelyn",
+  "declared": false,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "Bridget Vallence",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Evelyn-District-results/Evelyn-results-distribution",
+  "updated": "Monday, 14 December 2026 16:39:38",
+  "formal": 47711,
+  "informal": 2102,
+  "enrolled": 53163,
+  "majority": 23856,
+  "candidates": [
+    {
+      "name": "Analise Sherlock",
+      "party": "Australian Labor Party",
+      "votes": 5983
+    },
+    {
+      "name": "Michelle O'Brien",
+      "party": "Family First",
+      "votes": 1301
+    },
+    {
+      "name": "Andrew Henley",
+      "party": "The Greens",
+      "votes": 6085
+    },
+    {
+      "name": "Bridget Vallence",
+      "party": "Liberal",
+      "votes": 19992
+    },
+    {
+      "name": "Jan Heald",
+      "party": "Animal Justice Party",
+      "votes": 868
+    },
+    {
+      "name": "Daniel Killey",
+      "party": "One Nation Victoria",
+      "votes": 12120
+    },
+    {
+      "name": "James Scanlon",
+      "party": "Victorian Socialists",
+      "votes": 1362
+    }
+  ],
+  "rounds": [
+    {
+      "from": 4,
+      "transfers": [
+        71,
+        138,
+        374,
+        114,
+        0,
+        64,
+        107
+      ],
+      "totals": [
+        6054,
+        1439,
+        6459,
+        20106,
+        0,
+        12184,
+        1469
+      ]
+    },
+    {
+      "from": 1,
+      "transfers": [
+        135,
+        0,
+        217,
+        371,
+        0,
+        609,
+        107
+      ],
+      "totals": [
+        6189,
+        0,
+        6676,
+        20477,
+        0,
+        12793,
+        1576
+      ]
+    },
+    {
+      "from": 6,
+      "transfers": [
+        135,
+        0,
+        1220,
+        119,
+        0,
+        102,
+        0
+      ],
+      "totals": [
+        6324,
+        0,
+        7896,
+        20596,
+        0,
+        12895,
+        0
+      ]
+    },
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        0,
+        5009,
+        958,
+        0,
+        357,
+        0
+      ],
+      "totals": [
+        0,
+        0,
+        12905,
+        21554,
+        0,
+        13252,
+        0
+      ]
+    },
+    {
+      "from": 2,
+      "transfers": [
+        0,
+        0,
+        0,
+        11706,
+        0,
+        1199,
+        0
+      ],
+      "totals": [
+        0,
+        0,
+        0,
+        33260,
+        0,
+        14451,
+        0
+      ]
+    }
+  ]
+}

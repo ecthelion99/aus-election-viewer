@@ -1,0 +1,158 @@
+{
+  "id": "glen-waverley",
+  "name": "Glen Waverley",
+  "declared": false,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "Jacky Sun",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Glen-Waverley-District-results/Glen-Waverley-results-distribution",
+  "updated": "Monday, 14 December 2026 16:39:40",
+  "formal": 44959,
+  "informal": 1900,
+  "enrolled": 50821,
+  "majority": 22480,
+  "candidates": [
+    {
+      "name": "Jacky Sun",
+      "party": "Liberal",
+      "votes": 21981
+    },
+    {
+      "name": "Toyo White",
+      "party": "The Greens",
+      "votes": 5728
+    },
+    {
+      "name": "Segar Nadarajah",
+      "party": "Labour DLP",
+      "votes": 496
+    },
+    {
+      "name": "Brad Cox",
+      "party": "One Nation Victoria",
+      "votes": 4522
+    },
+    {
+      "name": "Anna Dobie",
+      "party": "Family First",
+      "votes": 876
+    },
+    {
+      "name": "Nicholas Siow",
+      "party": "Victorian Socialists",
+      "votes": 1137
+    },
+    {
+      "name": "John Mullahy",
+      "party": "Australian Labor Party",
+      "votes": 10219
+    }
+  ],
+  "rounds": [
+    {
+      "from": 2,
+      "transfers": [
+        127,
+        118,
+        0,
+        54,
+        69,
+        13,
+        115
+      ],
+      "totals": [
+        22108,
+        5846,
+        0,
+        4576,
+        945,
+        1150,
+        10334
+      ]
+    },
+    {
+      "from": 4,
+      "transfers": [
+        232,
+        152,
+        0,
+        329,
+        0,
+        137,
+        95
+      ],
+      "totals": [
+        22340,
+        5998,
+        0,
+        4905,
+        0,
+        1287,
+        10429
+      ]
+    },
+    {
+      "from": 5,
+      "transfers": [
+        83,
+        959,
+        0,
+        76,
+        0,
+        0,
+        169
+      ],
+      "totals": [
+        22423,
+        6957,
+        0,
+        4981,
+        0,
+        0,
+        10598
+      ]
+    },
+    {
+      "from": 3,
+      "transfers": [
+        4174,
+        552,
+        0,
+        0,
+        0,
+        0,
+        255
+      ],
+      "totals": [
+        26597,
+        7509,
+        0,
+        0,
+        0,
+        0,
+        10853
+      ]
+    },
+    {
+      "from": 1,
+      "transfers": [
+        1957,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5552
+      ],
+      "totals": [
+        28554,
+        0,
+        0,
+        0,
+        0,
+        0,
+        16405
+      ]
+    }
+  ]
+}

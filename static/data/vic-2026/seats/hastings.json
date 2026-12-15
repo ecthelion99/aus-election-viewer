@@ -1,0 +1,158 @@
+{
+  "id": "hastings",
+  "name": "Hastings",
+  "declared": false,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "Frank Schiefler",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Hastings-District-results/Hastings-results-distribution",
+  "updated": "Monday, 14 December 2026 16:39:40",
+  "formal": 44747,
+  "informal": 2373,
+  "enrolled": 50849,
+  "majority": 22374,
+  "candidates": [
+    {
+      "name": "Chloe Coulson",
+      "party": "Animal Justice Party",
+      "votes": 1445
+    },
+    {
+      "name": "Michael Denman",
+      "party": "Victorian Socialists",
+      "votes": 993
+    },
+    {
+      "name": "Isaac Willoughby",
+      "party": "The Greens",
+      "votes": 5252
+    },
+    {
+      "name": "Paul Mercurio",
+      "party": "Australian Labor Party",
+      "votes": 7934
+    },
+    {
+      "name": "Frank Schiefler",
+      "party": "Liberal",
+      "votes": 15390
+    },
+    {
+      "name": "Jason Smart",
+      "party": "",
+      "votes": 406
+    },
+    {
+      "name": "Peter Angelico",
+      "party": "One Nation Victoria",
+      "votes": 13327
+    }
+  ],
+  "rounds": [
+    {
+      "from": 5,
+      "transfers": [
+        74,
+        29,
+        67,
+        48,
+        70,
+        0,
+        118
+      ],
+      "totals": [
+        1519,
+        1022,
+        5319,
+        7982,
+        15460,
+        0,
+        13445
+      ]
+    },
+    {
+      "from": 1,
+      "transfers": [
+        265,
+        0,
+        621,
+        71,
+        40,
+        0,
+        25
+      ],
+      "totals": [
+        1784,
+        0,
+        5940,
+        8053,
+        15500,
+        0,
+        13470
+      ]
+    },
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        0,
+        1128,
+        227,
+        231,
+        0,
+        198
+      ],
+      "totals": [
+        0,
+        0,
+        7068,
+        8280,
+        15731,
+        0,
+        13668
+      ]
+    },
+    {
+      "from": 2,
+      "transfers": [
+        0,
+        0,
+        0,
+        5510,
+        1132,
+        0,
+        426
+      ],
+      "totals": [
+        0,
+        0,
+        0,
+        13790,
+        16863,
+        0,
+        14094
+      ]
+    },
+    {
+      "from": 3,
+      "transfers": [
+        0,
+        0,
+        0,
+        0,
+        12189,
+        0,
+        1601
+      ],
+      "totals": [
+        0,
+        0,
+        0,
+        0,
+        29052,
+        0,
+        15695
+      ]
+    }
+  ]
+}

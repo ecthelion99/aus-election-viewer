@@ -1,0 +1,196 @@
+{
+  "id": "dandenong",
+  "name": "Dandenong",
+  "declared": false,
+  "available": true,
+  "leader": "Australian Labor Party",
+  "leaderName": "Gabrielle Williams",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Dandenong-District-results/Dandenong-results-distribution",
+  "updated": "Monday, 14 December 2026 16:39:35",
+  "formal": 42603,
+  "informal": 4858,
+  "enrolled": 54251,
+  "majority": 21302,
+  "candidates": [
+    {
+      "name": "William Billings",
+      "party": "Liberal",
+      "votes": 10868
+    },
+    {
+      "name": "Jack McMahon",
+      "party": "Victorian Socialists",
+      "votes": 1271
+    },
+    {
+      "name": "Arshad Ali Khan",
+      "party": "",
+      "votes": 685
+    },
+    {
+      "name": "Jacqueline Harvey",
+      "party": "Family First",
+      "votes": 1260
+    },
+    {
+      "name": "Gabrielle Williams",
+      "party": "Australian Labor Party",
+      "votes": 14650
+    },
+    {
+      "name": "Jordan Forte",
+      "party": "Libertarian (formerly Liberal Democrats)",
+      "votes": 362
+    },
+    {
+      "name": "Catherine D'Arcy",
+      "party": "The Greens",
+      "votes": 6240
+    },
+    {
+      "name": "Glenda Wright",
+      "party": "One Nation Victoria",
+      "votes": 7267
+    }
+  ],
+  "rounds": [
+    {
+      "from": 5,
+      "transfers": [
+        78,
+        18,
+        14,
+        74,
+        65,
+        0,
+        49,
+        64
+      ],
+      "totals": [
+        10946,
+        1289,
+        699,
+        1334,
+        14715,
+        0,
+        6289,
+        7331
+      ]
+    },
+    {
+      "from": 2,
+      "transfers": [
+        94,
+        114,
+        0,
+        120,
+        203,
+        0,
+        139,
+        29
+      ],
+      "totals": [
+        11040,
+        1403,
+        0,
+        1454,
+        14918,
+        0,
+        6428,
+        7360
+      ]
+    },
+    {
+      "from": 1,
+      "transfers": [
+        179,
+        0,
+        0,
+        184,
+        168,
+        0,
+        829,
+        43
+      ],
+      "totals": [
+        11219,
+        0,
+        0,
+        1638,
+        15086,
+        0,
+        7257,
+        7403
+      ]
+    },
+    {
+      "from": 3,
+      "transfers": [
+        376,
+        0,
+        0,
+        0,
+        354,
+        0,
+        416,
+        492
+      ],
+      "totals": [
+        11595,
+        0,
+        0,
+        0,
+        15440,
+        0,
+        7673,
+        7895
+      ]
+    },
+    {
+      "from": 6,
+      "transfers": [
+        1376,
+        0,
+        0,
+        0,
+        5599,
+        0,
+        0,
+        698
+      ],
+      "totals": [
+        12971,
+        0,
+        0,
+        0,
+        21039,
+        0,
+        0,
+        8593
+      ]
+    },
+    {
+      "from": 7,
+      "transfers": [
+        6960,
+        0,
+        0,
+        0,
+        1633,
+        0,
+        0,
+        0
+      ],
+      "totals": [
+        19931,
+        0,
+        0,
+        0,
+        22672,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

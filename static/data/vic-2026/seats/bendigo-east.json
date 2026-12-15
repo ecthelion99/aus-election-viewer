@@ -1,0 +1,238 @@
+{
+  "id": "bendigo-east",
+  "name": "Bendigo East",
+  "declared": false,
+  "available": true,
+  "leader": "The Nationals",
+  "leaderName": "Andrew Lethlean",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bendigo-East-District-results/Bendigo-East-results-distribution",
+  "updated": "Monday, 14 December 2026 16:39:33",
+  "formal": 48773,
+  "informal": 3347,
+  "enrolled": 56152,
+  "majority": 24387,
+  "candidates": [
+    {
+      "name": "Des John",
+      "party": "Family First",
+      "votes": 1435
+    },
+    {
+      "name": "Bonnie Dunn",
+      "party": "Animal Justice Party",
+      "votes": 1338
+    },
+    {
+      "name": "Denali Norsen",
+      "party": "Victorian Socialists",
+      "votes": 1204
+    },
+    {
+      "name": "Cheryl Hawken",
+      "party": "One Nation Victoria",
+      "votes": 10803
+    },
+    {
+      "name": "Andrew Lethlean",
+      "party": "The Nationals",
+      "votes": 18704
+    },
+    {
+      "name": "Liz Wright",
+      "party": "",
+      "votes": 892
+    },
+    {
+      "name": "Kristie Hoskins",
+      "party": "",
+      "votes": 238
+    },
+    {
+      "name": "Tim Rickwood",
+      "party": "Australian Labor Party",
+      "votes": 8216
+    },
+    {
+      "name": "Michael Tolhurst",
+      "party": "The Greens",
+      "votes": 5943
+    }
+  ],
+  "rounds": [
+    {
+      "from": 6,
+      "transfers": [
+        12,
+        8,
+        4,
+        11,
+        17,
+        159,
+        0,
+        14,
+        13
+      ],
+      "totals": [
+        1447,
+        1346,
+        1208,
+        10814,
+        18721,
+        1051,
+        0,
+        8230,
+        5956
+      ]
+    },
+    {
+      "from": 5,
+      "transfers": [
+        83,
+        144,
+        122,
+        59,
+        222,
+        0,
+        0,
+        170,
+        251
+      ],
+      "totals": [
+        1530,
+        1490,
+        1330,
+        10873,
+        18943,
+        0,
+        0,
+        8400,
+        6207
+      ]
+    },
+    {
+      "from": 2,
+      "transfers": [
+        48,
+        260,
+        0,
+        23,
+        53,
+        0,
+        0,
+        101,
+        845
+      ],
+      "totals": [
+        1578,
+        1750,
+        0,
+        10896,
+        18996,
+        0,
+        0,
+        8501,
+        7052
+      ]
+    },
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        507,
+        0,
+        541,
+        277,
+        0,
+        0,
+        123,
+        130
+      ],
+      "totals": [
+        0,
+        2257,
+        0,
+        11437,
+        19273,
+        0,
+        0,
+        8624,
+        7182
+      ]
+    },
+    {
+      "from": 1,
+      "transfers": [
+        0,
+        0,
+        0,
+        540,
+        336,
+        0,
+        0,
+        294,
+        1087
+      ],
+      "totals": [
+        0,
+        0,
+        0,
+        11977,
+        19609,
+        0,
+        0,
+        8918,
+        8269
+      ]
+    },
+    {
+      "from": 8,
+      "transfers": [
+        0,
+        0,
+        0,
+        473,
+        1446,
+        0,
+        0,
+        6350,
+        0
+      ],
+      "totals": [
+        0,
+        0,
+        0,
+        12450,
+        21055,
+        0,
+        0,
+        15268,
+        0
+      ]
+    },
+    {
+      "from": 3,
+      "transfers": [
+        0,
+        0,
+        0,
+        0,
+        11459,
+        0,
+        0,
+        991,
+        0
+      ],
+      "totals": [
+        0,
+        0,
+        0,
+        0,
+        32514,
+        0,
+        0,
+        16259,
+        0
+      ]
+    }
+  ]
+}

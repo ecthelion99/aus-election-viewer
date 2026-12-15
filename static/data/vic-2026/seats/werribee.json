@@ -1,0 +1,284 @@
+{
+  "id": "werribee",
+  "name": "Werribee",
+  "declared": false,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "Reece Clark",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Werribee-District-results/Werribee-results-distribution",
+  "updated": "Monday, 14 December 2026 16:39:59",
+  "formal": 52201,
+  "informal": 4070,
+  "enrolled": 62801,
+  "majority": 26101,
+  "candidates": [
+    {
+      "name": "Paul Hopper",
+      "party": "The West Party",
+      "votes": 4190
+    },
+    {
+      "name": "Tushar Kumar",
+      "party": "The Greens",
+      "votes": 5538
+    },
+    {
+      "name": "Paul Pateras",
+      "party": "One Nation Victoria",
+      "votes": 12261
+    },
+    {
+      "name": "Reece Clark",
+      "party": "Liberal",
+      "votes": 13534
+    },
+    {
+      "name": "Matt Emerson",
+      "party": "Family First",
+      "votes": 1515
+    },
+    {
+      "name": "John Lister",
+      "party": "Australian Labor Party",
+      "votes": 11486
+    },
+    {
+      "name": "Jeremy Orchard",
+      "party": "Labour DLP",
+      "votes": 388
+    },
+    {
+      "name": "Sue Munro",
+      "party": "Victorian Socialists",
+      "votes": 2784
+    },
+    {
+      "name": "Monica Sharma Raizada",
+      "party": "",
+      "votes": 336
+    },
+    {
+      "name": "Sandhya Kayagurla",
+      "party": "The Republican",
+      "votes": 169
+    }
+  ],
+  "rounds": [
+    {
+      "from": 9,
+      "transfers": [
+        12,
+        32,
+        6,
+        19,
+        13,
+        13,
+        4,
+        14,
+        56,
+        0
+      ],
+      "totals": [
+        4202,
+        5570,
+        12267,
+        13553,
+        1528,
+        11499,
+        392,
+        2798,
+        392,
+        0
+      ]
+    },
+    {
+      "from": 6,
+      "transfers": [
+        36,
+        75,
+        22,
+        65,
+        43,
+        100,
+        0,
+        35,
+        16,
+        0
+      ],
+      "totals": [
+        4238,
+        5645,
+        12289,
+        13618,
+        1571,
+        11599,
+        0,
+        2833,
+        408,
+        0
+      ]
+    },
+    {
+      "from": 8,
+      "transfers": [
+        64,
+        84,
+        14,
+        51,
+        33,
+        58,
+        0,
+        104,
+        0,
+        0
+      ],
+      "totals": [
+        4302,
+        5729,
+        12303,
+        13669,
+        1604,
+        11657,
+        0,
+        2937,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 4,
+      "transfers": [
+        361,
+        242,
+        363,
+        231,
+        0,
+        271,
+        0,
+        136,
+        0,
+        0
+      ],
+      "totals": [
+        4663,
+        5971,
+        12666,
+        13900,
+        0,
+        11928,
+        0,
+        3073,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 7,
+      "transfers": [
+        373,
+        1938,
+        125,
+        170,
+        0,
+        467,
+        0,
+        0,
+        0,
+        0
+      ],
+      "totals": [
+        5036,
+        7909,
+        12791,
+        14070,
+        0,
+        12395,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        1669,
+        1084,
+        1279,
+        0,
+        1004,
+        0,
+        0,
+        0,
+        0
+      ],
+      "totals": [
+        0,
+        9578,
+        13875,
+        15349,
+        0,
+        13399,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 1,
+      "transfers": [
+        0,
+        0,
+        1402,
+        1785,
+        0,
+        6391,
+        0,
+        0,
+        0,
+        0
+      ],
+      "totals": [
+        0,
+        0,
+        15277,
+        17134,
+        0,
+        19790,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 2,
+      "transfers": [
+        0,
+        0,
+        0,
+        12870,
+        0,
+        2407,
+        0,
+        0,
+        0,
+        0
+      ],
+      "totals": [
+        0,
+        0,
+        0,
+        30004,
+        0,
+        22197,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

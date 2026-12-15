@@ -1,0 +1,124 @@
+{
+  "id": "thomastown",
+  "name": "Thomastown",
+  "declared": false,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "Belinda Stojcevski",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Thomastown-District-results/Thomastown-results-distribution",
+  "updated": "Monday, 14 December 2026 16:39:58",
+  "formal": 47366,
+  "informal": 2644,
+  "enrolled": 56190,
+  "majority": 23684,
+  "candidates": [
+    {
+      "name": "Rob Rancie",
+      "party": "Family First",
+      "votes": 2004
+    },
+    {
+      "name": "Belinda Stojcevski",
+      "party": "Liberal",
+      "votes": 13217
+    },
+    {
+      "name": "Nadia Anthony",
+      "party": "One Nation Victoria",
+      "votes": 10043
+    },
+    {
+      "name": "Priya Reddy",
+      "party": "Victorian Socialists",
+      "votes": 4611
+    },
+    {
+      "name": "Bronwyn Halfpenny",
+      "party": "Australian Labor Party",
+      "votes": 12387
+    },
+    {
+      "name": "Gavin Trewella",
+      "party": "The Greens",
+      "votes": 5104
+    }
+  ],
+  "rounds": [
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        709,
+        510,
+        251,
+        243,
+        291
+      ],
+      "totals": [
+        0,
+        13926,
+        10553,
+        4862,
+        12630,
+        5395
+      ]
+    },
+    {
+      "from": 3,
+      "transfers": [
+        0,
+        605,
+        338,
+        0,
+        893,
+        3026
+      ],
+      "totals": [
+        0,
+        14531,
+        10891,
+        0,
+        13523,
+        8421
+      ]
+    },
+    {
+      "from": 5,
+      "transfers": [
+        0,
+        1377,
+        665,
+        0,
+        6379,
+        0
+      ],
+      "totals": [
+        0,
+        15908,
+        11556,
+        0,
+        19902,
+        0
+      ]
+    },
+    {
+      "from": 2,
+      "transfers": [
+        0,
+        9719,
+        0,
+        0,
+        1837,
+        0
+      ],
+      "totals": [
+        0,
+        25627,
+        0,
+        0,
+        21739,
+        0
+      ]
+    }
+  ]
+}

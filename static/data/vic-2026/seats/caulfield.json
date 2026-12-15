@@ -1,0 +1,158 @@
+{
+  "id": "caulfield",
+  "name": "Caulfield",
+  "declared": true,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "David Southwick",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Caulfield-District-results/Caulfield-results-distribution",
+  "updated": "",
+  "formal": 44130,
+  "informal": 1708,
+  "enrolled": 51087,
+  "majority": 22066,
+  "candidates": [
+    {
+      "name": "Angel Dolejší",
+      "party": "The Greens",
+      "votes": 8519
+    },
+    {
+      "name": "Yaakov Ziv Shroot",
+      "party": "",
+      "votes": 589
+    },
+    {
+      "name": "Malak Ababneh",
+      "party": "Victorian Socialists",
+      "votes": 1793
+    },
+    {
+      "name": "Mikaela Stafrace",
+      "party": "Australian Labor Party",
+      "votes": 6118
+    },
+    {
+      "name": "Geneviève Gilbert",
+      "party": "Family First",
+      "votes": 319
+    },
+    {
+      "name": "David Southwick",
+      "party": "Liberal",
+      "votes": 23136
+    },
+    {
+      "name": "Michael Abelman",
+      "party": "One Nation Victoria",
+      "votes": 3656
+    }
+  ],
+  "rounds": [
+    {
+      "from": 4,
+      "transfers": [
+        59,
+        17,
+        27,
+        37,
+        0,
+        69,
+        110
+      ],
+      "totals": [
+        8578,
+        606,
+        1820,
+        6155,
+        0,
+        23205,
+        3766
+      ]
+    },
+    {
+      "from": 1,
+      "transfers": [
+        100,
+        0,
+        77,
+        136,
+        0,
+        226,
+        67
+      ],
+      "totals": [
+        8678,
+        0,
+        1897,
+        6291,
+        0,
+        23431,
+        3833
+      ]
+    },
+    {
+      "from": 2,
+      "transfers": [
+        1617,
+        0,
+        0,
+        206,
+        0,
+        57,
+        17
+      ],
+      "totals": [
+        10295,
+        0,
+        0,
+        6497,
+        0,
+        23488,
+        3850
+      ]
+    },
+    {
+      "from": 6,
+      "transfers": [
+        284,
+        0,
+        0,
+        108,
+        0,
+        3458,
+        0
+      ],
+      "totals": [
+        10579,
+        0,
+        0,
+        6605,
+        0,
+        26946,
+        0
+      ]
+    },
+    {
+      "from": 3,
+      "transfers": [
+        5022,
+        0,
+        0,
+        0,
+        0,
+        1583,
+        0
+      ],
+      "totals": [
+        15601,
+        0,
+        0,
+        0,
+        0,
+        28529,
+        0
+      ]
+    }
+  ]
+}

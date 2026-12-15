@@ -1,0 +1,284 @@
+{
+  "id": "broadmeadows",
+  "name": "Broadmeadows",
+  "declared": false,
+  "available": true,
+  "leader": "The Greens",
+  "leaderName": "Maryam Nasim",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Broadmeadows-District-results/Broadmeadows-results-distribution",
+  "updated": "Monday, 14 December 2026 16:39:35",
+  "formal": 39505,
+  "informal": 4465,
+  "enrolled": 51575,
+  "majority": 19753,
+  "candidates": [
+    {
+      "name": "Mutullah Can Yolbulan",
+      "party": "Victorian Socialists",
+      "votes": 2881
+    },
+    {
+      "name": "Mohamad El Youssef",
+      "party": "",
+      "votes": 696
+    },
+    {
+      "name": "Baris Duzova",
+      "party": "Liberal",
+      "votes": 7596
+    },
+    {
+      "name": "Maryam Nasim",
+      "party": "The Greens",
+      "votes": 6957
+    },
+    {
+      "name": "Mohamad Elmustapha",
+      "party": "",
+      "votes": 892
+    },
+    {
+      "name": "Kathleen Matthews-Ward",
+      "party": "Australian Labor Party",
+      "votes": 9997
+    },
+    {
+      "name": "Russell Wilson",
+      "party": "Family First",
+      "votes": 731
+    },
+    {
+      "name": "Ethan Keirs",
+      "party": "One Nation Victoria",
+      "votes": 7073
+    },
+    {
+      "name": "Rachel Unicomb",
+      "party": "Animal Justice Party",
+      "votes": 608
+    },
+    {
+      "name": "Sue Bolton",
+      "party": "Socialist Alliance",
+      "votes": 2074
+    }
+  ],
+  "rounds": [
+    {
+      "from": 8,
+      "transfers": [
+        56,
+        10,
+        42,
+        153,
+        23,
+        72,
+        103,
+        65,
+        0,
+        84
+      ],
+      "totals": [
+        2937,
+        706,
+        7638,
+        7110,
+        915,
+        10069,
+        834,
+        7138,
+        0,
+        2158
+      ]
+    },
+    {
+      "from": 1,
+      "transfers": [
+        152,
+        0,
+        53,
+        185,
+        243,
+        44,
+        19,
+        2,
+        0,
+        8
+      ],
+      "totals": [
+        3089,
+        0,
+        7691,
+        7295,
+        1158,
+        10113,
+        853,
+        7140,
+        0,
+        2166
+      ]
+    },
+    {
+      "from": 6,
+      "transfers": [
+        47,
+        0,
+        108,
+        102,
+        47,
+        144,
+        0,
+        295,
+        0,
+        110
+      ],
+      "totals": [
+        3136,
+        0,
+        7799,
+        7397,
+        1205,
+        10257,
+        0,
+        7435,
+        0,
+        2276
+      ]
+    },
+    {
+      "from": 4,
+      "transfers": [
+        171,
+        0,
+        85,
+        513,
+        0,
+        157,
+        0,
+        50,
+        0,
+        229
+      ],
+      "totals": [
+        3307,
+        0,
+        7884,
+        7910,
+        0,
+        10414,
+        0,
+        7485,
+        0,
+        2505
+      ]
+    },
+    {
+      "from": 9,
+      "transfers": [
+        796,
+        0,
+        63,
+        1180,
+        0,
+        237,
+        0,
+        229,
+        0,
+        0
+      ],
+      "totals": [
+        4103,
+        0,
+        7947,
+        9090,
+        0,
+        10651,
+        0,
+        7714,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        0,
+        666,
+        2986,
+        0,
+        346,
+        0,
+        105,
+        0,
+        0
+      ],
+      "totals": [
+        0,
+        0,
+        8613,
+        12076,
+        0,
+        10997,
+        0,
+        7819,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 7,
+      "transfers": [
+        0,
+        0,
+        5911,
+        902,
+        0,
+        1006,
+        0,
+        0,
+        0,
+        0
+      ],
+      "totals": [
+        0,
+        0,
+        14524,
+        12978,
+        0,
+        12003,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 5,
+      "transfers": [
+        0,
+        0,
+        3052,
+        8951,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "totals": [
+        0,
+        0,
+        17576,
+        21929,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

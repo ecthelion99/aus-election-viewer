@@ -1,0 +1,711 @@
+{
+  "retrieved": "2026-12-14T06:24:39.496Z",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district",
+  "updated": "Monday, 14 December 2026 16:40:02",
+  "seats": [
+    {
+      "id": "albert-park",
+      "name": "Albert Park",
+      "declared": false,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Andrew Cook"
+    },
+    {
+      "id": "ashwood",
+      "name": "Ashwood",
+      "declared": true,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Theo Zographos"
+    },
+    {
+      "id": "bass",
+      "name": "Bass",
+      "declared": false,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Rochelle Halstead"
+    },
+    {
+      "id": "bayswater",
+      "name": "Bayswater",
+      "declared": false,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "David Kitchen"
+    },
+    {
+      "id": "bellarine",
+      "name": "Bellarine",
+      "declared": false,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Callum Whitehead"
+    },
+    {
+      "id": "benambra",
+      "name": "Benambra",
+      "declared": false,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Steve Martin"
+    },
+    {
+      "id": "bendigo-east",
+      "name": "Bendigo East",
+      "declared": false,
+      "available": true,
+      "leader": "The Nationals",
+      "leaderName": "Andrew Lethlean"
+    },
+    {
+      "id": "bendigo-west",
+      "name": "Bendigo West",
+      "declared": false,
+      "available": true,
+      "leader": "The Nationals",
+      "leaderName": "David Hutchings"
+    },
+    {
+      "id": "bentleigh",
+      "name": "Bentleigh",
+      "declared": false,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Tynan Putt"
+    },
+    {
+      "id": "berwick",
+      "name": "Berwick",
+      "declared": true,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Brad Battin"
+    },
+    {
+      "id": "box-hill",
+      "name": "Box Hill",
+      "declared": false,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Sally Houguet"
+    },
+    {
+      "id": "brighton",
+      "name": "Brighton",
+      "declared": true,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "James Newbury"
+    },
+    {
+      "id": "broadmeadows",
+      "name": "Broadmeadows",
+      "declared": false,
+      "available": true,
+      "leader": "The Greens",
+      "leaderName": "Maryam Nasim"
+    },
+    {
+      "id": "brunswick",
+      "name": "Brunswick",
+      "declared": false,
+      "available": true,
+      "leader": "The Greens",
+      "leaderName": "Adam Pulford"
+    },
+    {
+      "id": "bulleen",
+      "name": "Bulleen",
+      "declared": true,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Matthew Guy"
+    },
+    {
+      "id": "bundoora",
+      "name": "Bundoora",
+      "declared": true,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Chris Parr"
+    },
+    {
+      "id": "carrum",
+      "name": "Carrum",
+      "declared": false,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Jeff Shelley"
+    },
+    {
+      "id": "caulfield",
+      "name": "Caulfield",
+      "declared": true,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "David Southwick"
+    },
+    {
+      "id": "clarinda",
+      "name": "Clarinda",
+      "declared": false,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "John Paganis"
+    },
+    {
+      "id": "cranbourne",
+      "name": "Cranbourne",
+      "declared": false,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Gino Tripodi"
+    },
+    {
+      "id": "croydon",
+      "name": "Croydon",
+      "declared": false,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Toby Wooldridge"
+    },
+    {
+      "id": "dandenong",
+      "name": "Dandenong",
+      "declared": false,
+      "available": true,
+      "leader": "Australian Labor Party",
+      "leaderName": "Gabrielle Williams"
+    },
+    {
+      "id": "eildon",
+      "name": "Eildon",
+      "declared": false,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Cindy McLeish"
+    },
+    {
+      "id": "eltham",
+      "name": "Eltham",
+      "declared": false,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Paul Byrnes"
+    },
+    {
+      "id": "essendon",
+      "name": "Essendon",
+      "declared": false,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Tommy Le Deux"
+    },
+    {
+      "id": "eureka",
+      "name": "Eureka",
+      "declared": false,
+      "available": true,
+      "leader": "One Nation Victoria",
+      "leaderName": "Paul Ballinger"
+    },
+    {
+      "id": "euroa",
+      "name": "Euroa",
+      "declared": false,
+      "available": true,
+      "leader": "The Nationals",
+      "leaderName": "Annabelle Cleeland"
+    },
+    {
+      "id": "evelyn",
+      "name": "Evelyn",
+      "declared": false,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Bridget Vallence"
+    },
+    {
+      "id": "footscray",
+      "name": "Footscray",
+      "declared": false,
+      "available": true,
+      "leader": "The Greens",
+      "leaderName": "Elena Pereyra"
+    },
+    {
+      "id": "frankston",
+      "name": "Frankston",
+      "declared": false,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Bree Ambry"
+    },
+    {
+      "id": "geelong",
+      "name": "Geelong",
+      "declared": false,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Andy Pobjoy"
+    },
+    {
+      "id": "gippsland-east",
+      "name": "Gippsland East",
+      "declared": false,
+      "available": true,
+      "leader": "The Nationals",
+      "leaderName": "Gemma Rendell"
+    },
+    {
+      "id": "gippsland-south",
+      "name": "Gippsland South",
+      "declared": true,
+      "available": true,
+      "leader": "The Nationals",
+      "leaderName": "Danny O'Brien"
+    },
+    {
+      "id": "glen-waverley",
+      "name": "Glen Waverley",
+      "declared": false,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Jacky Sun"
+    },
+    {
+      "id": "greenvale",
+      "name": "Greenvale",
+      "declared": false,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Jim Overend"
+    },
+    {
+      "id": "hastings",
+      "name": "Hastings",
+      "declared": false,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Frank Schiefler"
+    },
+    {
+      "id": "hawthorn",
+      "name": "Hawthorn",
+      "declared": true,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "John Pesutto"
+    },
+    {
+      "id": "ivanhoe",
+      "name": "Ivanhoe",
+      "declared": false,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Oscar Lopez Rios"
+    },
+    {
+      "id": "kalkallo",
+      "name": "Kalkallo",
+      "declared": false,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Eddie Dadisho"
+    },
+    {
+      "id": "kew",
+      "name": "Kew",
+      "declared": true,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Jess Wilson"
+    },
+    {
+      "id": "kororoit",
+      "name": "Kororoit",
+      "declared": false,
+      "available": false,
+      "leader": "Liberal",
+      "leaderName": "Jack Chakoma"
+    },
+    {
+      "id": "lara",
+      "name": "Lara",
+      "declared": false,
+      "available": true,
+      "leader": "One Nation Victoria",
+      "leaderName": "Steven Spyros"
+    },
+    {
+      "id": "laverton",
+      "name": "Laverton",
+      "declared": false,
+      "available": true,
+      "leader": "Australian Labor Party",
+      "leaderName": "Sarah Connolly"
+    },
+    {
+      "id": "lowan",
+      "name": "Lowan",
+      "declared": true,
+      "available": true,
+      "leader": "The Nationals",
+      "leaderName": "Emma Kealy"
+    },
+    {
+      "id": "macedon",
+      "name": "Macedon",
+      "declared": false,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Kate Kendall"
+    },
+    {
+      "id": "malvern",
+      "name": "Malvern",
+      "declared": true,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Amelia Hamer"
+    },
+    {
+      "id": "melbourne",
+      "name": "Melbourne",
+      "declared": false,
+      "available": true,
+      "leader": "The Greens",
+      "leaderName": "Ellen Sandell"
+    },
+    {
+      "id": "melton",
+      "name": "Melton",
+      "declared": false,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Jarrod Bingham"
+    },
+    {
+      "id": "mildura",
+      "name": "Mildura",
+      "declared": true,
+      "available": true,
+      "leader": "The Nationals",
+      "leaderName": "Jade Benham"
+    },
+    {
+      "id": "mill-park",
+      "name": "Mill Park",
+      "declared": true,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Joel Drysdale"
+    },
+    {
+      "id": "monbulk",
+      "name": "Monbulk",
+      "declared": false,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Clare Fitzmaurice"
+    },
+    {
+      "id": "mordialloc",
+      "name": "Mordialloc",
+      "declared": false,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Paul O'Halloran"
+    },
+    {
+      "id": "mornington",
+      "name": "Mornington",
+      "declared": true,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Chris Crewther"
+    },
+    {
+      "id": "morwell",
+      "name": "Morwell",
+      "declared": false,
+      "available": true,
+      "leader": "The Nationals",
+      "leaderName": "Martin Cameron"
+    },
+    {
+      "id": "mulgrave",
+      "name": "Mulgrave",
+      "declared": false,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Charles Tran"
+    },
+    {
+      "id": "murray-plains",
+      "name": "Murray Plains",
+      "declared": false,
+      "available": true,
+      "leader": "The Nationals",
+      "leaderName": "Brett Hosking"
+    },
+    {
+      "id": "narracan",
+      "name": "Narracan",
+      "declared": false,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Wayne Farnham"
+    },
+    {
+      "id": "narre-warren-north",
+      "name": "Narre Warren North",
+      "declared": false,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Shemane Nathanielsz"
+    },
+    {
+      "id": "narre-warren-south",
+      "name": "Narre Warren South",
+      "declared": false,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Norliah Peterson"
+    },
+    {
+      "id": "nepean",
+      "name": "Nepean",
+      "declared": false,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Anthony Marsh"
+    },
+    {
+      "id": "niddrie",
+      "name": "Niddrie",
+      "declared": false,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Samantha Byrne"
+    },
+    {
+      "id": "northcote",
+      "name": "Northcote",
+      "declared": false,
+      "available": true,
+      "leader": "The Greens",
+      "leaderName": "Campbell Gome"
+    },
+    {
+      "id": "oakleigh",
+      "name": "Oakleigh",
+      "declared": true,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Martin Jung"
+    },
+    {
+      "id": "ovens-valley",
+      "name": "Ovens Valley",
+      "declared": false,
+      "available": true,
+      "leader": "The Nationals",
+      "leaderName": "Tim McCurdy"
+    },
+    {
+      "id": "pakenham",
+      "name": "Pakenham",
+      "declared": false,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Radmila Dyson"
+    },
+    {
+      "id": "pascoe-vale",
+      "name": "Pascoe Vale",
+      "declared": false,
+      "available": true,
+      "leader": "The Greens",
+      "leaderName": "Angelica Panopoulos"
+    },
+    {
+      "id": "point-cook",
+      "name": "Point Cook",
+      "declared": false,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Raja Reddy"
+    },
+    {
+      "id": "polwarth",
+      "name": "Polwarth",
+      "declared": false,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Richard Riordan"
+    },
+    {
+      "id": "prahran",
+      "name": "Prahran",
+      "declared": false,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Rachel Westaway"
+    },
+    {
+      "id": "preston",
+      "name": "Preston",
+      "declared": false,
+      "available": true,
+      "leader": "The Greens",
+      "leaderName": "Loki Sangarya"
+    },
+    {
+      "id": "richmond",
+      "name": "Richmond",
+      "declared": false,
+      "available": true,
+      "leader": "The Greens",
+      "leaderName": "Gabrielle de Vietri"
+    },
+    {
+      "id": "ringwood",
+      "name": "Ringwood",
+      "declared": true,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Nick McGowan"
+    },
+    {
+      "id": "ripon",
+      "name": "Ripon",
+      "declared": false,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Megan Read"
+    },
+    {
+      "id": "rowville",
+      "name": "Rowville",
+      "declared": true,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Max Williams"
+    },
+    {
+      "id": "sandringham",
+      "name": "Sandringham",
+      "declared": true,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Brad Rowswell"
+    },
+    {
+      "id": "shepparton",
+      "name": "Shepparton",
+      "declared": false,
+      "available": true,
+      "leader": "The Nationals",
+      "leaderName": "Shane Sali"
+    },
+    {
+      "id": "south-barwon",
+      "name": "South Barwon",
+      "declared": false,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Libby Pettit"
+    },
+    {
+      "id": "south-west-coast",
+      "name": "South-West Coast",
+      "declared": true,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Roma Britnell"
+    },
+    {
+      "id": "st-albans",
+      "name": "St Albans",
+      "declared": true,
+      "available": true,
+      "leader": "Australian Labor Party",
+      "leaderName": "Natalie Suleyman"
+    },
+    {
+      "id": "sunbury",
+      "name": "Sunbury",
+      "declared": false,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Simmone Cottom"
+    },
+    {
+      "id": "sydenham",
+      "name": "Sydenham",
+      "declared": false,
+      "available": false,
+      "leader": "Liberal",
+      "leaderName": "Nathalie Moussi"
+    },
+    {
+      "id": "tarneit",
+      "name": "Tarneit",
+      "declared": false,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Venkat Ram Upparlapalle"
+    },
+    {
+      "id": "thomastown",
+      "name": "Thomastown",
+      "declared": false,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Belinda Stojcevski"
+    },
+    {
+      "id": "warrandyte",
+      "name": "Warrandyte",
+      "declared": true,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Nicole Werner"
+    },
+    {
+      "id": "wendouree",
+      "name": "Wendouree",
+      "declared": false,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Gav Ronan"
+    },
+    {
+      "id": "werribee",
+      "name": "Werribee",
+      "declared": false,
+      "available": true,
+      "leader": "Liberal",
+      "leaderName": "Reece Clark"
+    },
+    {
+      "id": "williamstown",
+      "name": "Williamstown",
+      "declared": false,
+      "available": true,
+      "leader": "The Greens",
+      "leaderName": "Ben Hocking"
+    },
+    {
+      "id": "yan-yean",
+      "name": "Yan Yean",
+      "declared": false,
+      "available": false,
+      "leader": "Liberal",
+      "leaderName": "Amanda Dow"
+    }
+  ]
+}

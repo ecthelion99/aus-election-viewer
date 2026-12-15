@@ -1,0 +1,158 @@
+{
+  "id": "gippsland-east",
+  "name": "Gippsland East",
+  "declared": false,
+  "available": true,
+  "leader": "The Nationals",
+  "leaderName": "Gemma Rendell",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Gippsland-East-District-results/Gippsland-East-results-distribution",
+  "updated": "Monday, 14 December 2026 16:39:39",
+  "formal": 44671,
+  "informal": 2345,
+  "enrolled": 51687,
+  "majority": 22336,
+  "candidates": [
+    {
+      "name": "Amy Espeseth",
+      "party": "Victorian Socialists",
+      "votes": 1348
+    },
+    {
+      "name": "Sonny Stephens",
+      "party": "Australian Labor Party",
+      "votes": 3532
+    },
+    {
+      "name": "Ash Munro",
+      "party": "The Greens",
+      "votes": 4199
+    },
+    {
+      "name": "Gemma Rendell",
+      "party": "The Nationals",
+      "votes": 17360
+    },
+    {
+      "name": "Alison Waters",
+      "party": "Family First",
+      "votes": 607
+    },
+    {
+      "name": "Steve Goodman",
+      "party": "One Nation Victoria",
+      "votes": 16472
+    },
+    {
+      "name": "Ricky Muir",
+      "party": "Shooters, Fishers and Farmers Party Victoria",
+      "votes": 1153
+    }
+  ],
+  "rounds": [
+    {
+      "from": 4,
+      "transfers": [
+        32,
+        54,
+        68,
+        127,
+        0,
+        200,
+        126
+      ],
+      "totals": [
+        1380,
+        3586,
+        4267,
+        17487,
+        0,
+        16672,
+        1279
+      ]
+    },
+    {
+      "from": 6,
+      "transfers": [
+        120,
+        127,
+        138,
+        329,
+        0,
+        565,
+        0
+      ],
+      "totals": [
+        1500,
+        3713,
+        4405,
+        17816,
+        0,
+        17237,
+        0
+      ]
+    },
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        375,
+        885,
+        164,
+        0,
+        76,
+        0
+      ],
+      "totals": [
+        0,
+        4088,
+        5290,
+        17980,
+        0,
+        17313,
+        0
+      ]
+    },
+    {
+      "from": 1,
+      "transfers": [
+        0,
+        0,
+        3044,
+        769,
+        0,
+        275,
+        0
+      ],
+      "totals": [
+        0,
+        0,
+        8334,
+        18749,
+        0,
+        17588,
+        0
+      ]
+    },
+    {
+      "from": 2,
+      "transfers": [
+        0,
+        0,
+        0,
+        7612,
+        0,
+        722,
+        0
+      ],
+      "totals": [
+        0,
+        0,
+        0,
+        26361,
+        0,
+        18310,
+        0
+      ]
+    }
+  ]
+}

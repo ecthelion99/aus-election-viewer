@@ -1,0 +1,158 @@
+{
+  "id": "murray-plains",
+  "name": "Murray Plains",
+  "declared": false,
+  "available": true,
+  "leader": "The Nationals",
+  "leaderName": "Brett Hosking",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Murray-Plains-District-results/Murray-Plains-results-distribution",
+  "updated": "Monday, 14 December 2026 16:39:47",
+  "formal": 41833,
+  "informal": 2170,
+  "enrolled": 48371,
+  "majority": 20917,
+  "candidates": [
+    {
+      "name": "Peita Collard",
+      "party": "Animal Justice Party",
+      "votes": 947
+    },
+    {
+      "name": "Brett Hosking",
+      "party": "The Nationals",
+      "votes": 16062
+    },
+    {
+      "name": "Ewan McDonald",
+      "party": "Family First",
+      "votes": 886
+    },
+    {
+      "name": "Garner Smith",
+      "party": "One Nation Victoria",
+      "votes": 18487
+    },
+    {
+      "name": "Christine Grundy",
+      "party": "Australian Labor Party",
+      "votes": 2640
+    },
+    {
+      "name": "Asyiqin Sanif",
+      "party": "Victorian Socialists",
+      "votes": 401
+    },
+    {
+      "name": "Zoe Cook",
+      "party": "The Greens",
+      "votes": 2410
+    }
+  ],
+  "rounds": [
+    {
+      "from": 5,
+      "transfers": [
+        52,
+        30,
+        16,
+        16,
+        39,
+        0,
+        248
+      ],
+      "totals": [
+        999,
+        16092,
+        902,
+        18503,
+        2679,
+        0,
+        2658
+      ]
+    },
+    {
+      "from": 2,
+      "transfers": [
+        164,
+        265,
+        0,
+        324,
+        69,
+        0,
+        80
+      ],
+      "totals": [
+        1163,
+        16357,
+        0,
+        18827,
+        2748,
+        0,
+        2738
+      ]
+    },
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        467,
+        0,
+        161,
+        161,
+        0,
+        374
+      ],
+      "totals": [
+        0,
+        16824,
+        0,
+        18988,
+        2909,
+        0,
+        3112
+      ]
+    },
+    {
+      "from": 4,
+      "transfers": [
+        0,
+        899,
+        0,
+        138,
+        0,
+        0,
+        1872
+      ],
+      "totals": [
+        0,
+        17723,
+        0,
+        19126,
+        0,
+        0,
+        4984
+      ]
+    },
+    {
+      "from": 6,
+      "transfers": [
+        0,
+        4260,
+        0,
+        724,
+        0,
+        0,
+        0
+      ],
+      "totals": [
+        0,
+        21983,
+        0,
+        19850,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

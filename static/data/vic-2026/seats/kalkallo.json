@@ -1,0 +1,196 @@
+{
+  "id": "kalkallo",
+  "name": "Kalkallo",
+  "declared": false,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "Eddie Dadisho",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Kalkallo-District-results/Kalkallo-results-distribution",
+  "updated": "Monday, 14 December 2026 16:39:42",
+  "formal": 57286,
+  "informal": 4861,
+  "enrolled": 70361,
+  "majority": 28644,
+  "candidates": [
+    {
+      "name": "Ros Spence",
+      "party": "Australian Labor Party",
+      "votes": 12179
+    },
+    {
+      "name": "Eddie Dadisho",
+      "party": "Liberal",
+      "votes": 18602
+    },
+    {
+      "name": "Jeanette Dobson",
+      "party": "Family First",
+      "votes": 1530
+    },
+    {
+      "name": "Matthew Lynch",
+      "party": "Animal Justice Party",
+      "votes": 791
+    },
+    {
+      "name": "Troy Steans",
+      "party": "One Nation Victoria",
+      "votes": 14050
+    },
+    {
+      "name": "Payal Tiwari",
+      "party": "The Greens",
+      "votes": 6079
+    },
+    {
+      "name": "Rebeca Islam",
+      "party": "",
+      "votes": 1579
+    },
+    {
+      "name": "Courtney Millett",
+      "party": "Victorian Socialists",
+      "votes": 2476
+    }
+  ],
+  "rounds": [
+    {
+      "from": 3,
+      "transfers": [
+        87,
+        86,
+        211,
+        0,
+        113,
+        180,
+        23,
+        91
+      ],
+      "totals": [
+        12266,
+        18688,
+        1741,
+        0,
+        14163,
+        6259,
+        1602,
+        2567
+      ]
+    },
+    {
+      "from": 6,
+      "transfers": [
+        182,
+        112,
+        123,
+        0,
+        44,
+        892,
+        0,
+        249
+      ],
+      "totals": [
+        12448,
+        18800,
+        1864,
+        0,
+        14207,
+        7151,
+        0,
+        2816
+      ]
+    },
+    {
+      "from": 2,
+      "transfers": [
+        311,
+        448,
+        0,
+        0,
+        563,
+        341,
+        0,
+        201
+      ],
+      "totals": [
+        12759,
+        19248,
+        0,
+        0,
+        14770,
+        7492,
+        0,
+        3017
+      ]
+    },
+    {
+      "from": 7,
+      "transfers": [
+        507,
+        306,
+        0,
+        0,
+        221,
+        1983,
+        0,
+        0
+      ],
+      "totals": [
+        13266,
+        19554,
+        0,
+        0,
+        14991,
+        9475,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 5,
+      "transfers": [
+        6329,
+        2100,
+        0,
+        0,
+        1046,
+        0,
+        0,
+        0
+      ],
+      "totals": [
+        19595,
+        21654,
+        0,
+        0,
+        16037,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 4,
+      "transfers": [
+        2476,
+        13561,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "totals": [
+        22071,
+        35215,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

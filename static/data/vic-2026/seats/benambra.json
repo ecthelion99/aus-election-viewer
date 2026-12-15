@@ -1,0 +1,238 @@
+{
+  "id": "benambra",
+  "name": "Benambra",
+  "declared": false,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "Steve Martin",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Benambra-District-results/Benambra-results-distribution",
+  "updated": "Monday, 14 December 2026 16:39:33",
+  "formal": 44048,
+  "informal": 2757,
+  "enrolled": 51973,
+  "majority": 22025,
+  "candidates": [
+    {
+      "name": "Mike Fuery",
+      "party": "Animal Justice Party",
+      "votes": 929
+    },
+    {
+      "name": "Graham Parton",
+      "party": "The Greens",
+      "votes": 1936
+    },
+    {
+      "name": "Oliver Young",
+      "party": "Australian Labor Party",
+      "votes": 1753
+    },
+    {
+      "name": "Alex Vangalen",
+      "party": "Victorian Socialists",
+      "votes": 430
+    },
+    {
+      "name": "Lachie McKeeman",
+      "party": "",
+      "votes": 13964
+    },
+    {
+      "name": "Steve Martin",
+      "party": "Liberal",
+      "votes": 12206
+    },
+    {
+      "name": "Kellie Sheppard",
+      "party": "One Nation Victoria",
+      "votes": 11915
+    },
+    {
+      "name": "Evette Pepper",
+      "party": "Family First",
+      "votes": 572
+    },
+    {
+      "name": "Tim Quilty",
+      "party": "Libertarian (formerly Liberal Democrats)",
+      "votes": 343
+    }
+  ],
+  "rounds": [
+    {
+      "from": 8,
+      "transfers": [
+        25,
+        12,
+        17,
+        9,
+        45,
+        62,
+        82,
+        91,
+        0
+      ],
+      "totals": [
+        954,
+        1948,
+        1770,
+        439,
+        14009,
+        12268,
+        11997,
+        663,
+        0
+      ]
+    },
+    {
+      "from": 3,
+      "transfers": [
+        70,
+        214,
+        33,
+        0,
+        93,
+        13,
+        9,
+        7,
+        0
+      ],
+      "totals": [
+        1024,
+        2162,
+        1803,
+        0,
+        14102,
+        12281,
+        12006,
+        670,
+        0
+      ]
+    },
+    {
+      "from": 7,
+      "transfers": [
+        75,
+        33,
+        34,
+        0,
+        80,
+        102,
+        346,
+        0,
+        0
+      ],
+      "totals": [
+        1099,
+        2195,
+        1837,
+        0,
+        14182,
+        12383,
+        12352,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        546,
+        129,
+        0,
+        230,
+        91,
+        103,
+        0,
+        0
+      ],
+      "totals": [
+        0,
+        2741,
+        1966,
+        0,
+        14412,
+        12474,
+        12455,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 2,
+      "transfers": [
+        0,
+        939,
+        0,
+        0,
+        620,
+        259,
+        148,
+        0,
+        0
+      ],
+      "totals": [
+        0,
+        3680,
+        0,
+        0,
+        15032,
+        12733,
+        12603,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 1,
+      "transfers": [
+        0,
+        0,
+        0,
+        0,
+        2843,
+        596,
+        241,
+        0,
+        0
+      ],
+      "totals": [
+        0,
+        0,
+        0,
+        0,
+        17875,
+        13329,
+        12844,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 6,
+      "transfers": [
+        0,
+        0,
+        0,
+        0,
+        4091,
+        8753,
+        0,
+        0,
+        0
+      ],
+      "totals": [
+        0,
+        0,
+        0,
+        0,
+        21966,
+        22082,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

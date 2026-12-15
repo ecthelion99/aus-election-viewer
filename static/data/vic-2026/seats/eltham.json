@@ -1,0 +1,158 @@
+{
+  "id": "eltham",
+  "name": "Eltham",
+  "declared": false,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "Paul Byrnes",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Eltham-District-results/Eltham-results-distribution",
+  "updated": "Monday, 14 December 2026 16:39:36",
+  "formal": 46131,
+  "informal": 1657,
+  "enrolled": 50567,
+  "majority": 23066,
+  "candidates": [
+    {
+      "name": "Maeve Riches",
+      "party": "Victorian Socialists",
+      "votes": 1828
+    },
+    {
+      "name": "Paul Byrnes",
+      "party": "Liberal",
+      "votes": 18059
+    },
+    {
+      "name": "Louise Brooksby",
+      "party": "Animal Justice Party",
+      "votes": 880
+    },
+    {
+      "name": "Steven Marasea",
+      "party": "Libertarian (formerly Liberal Democrats)",
+      "votes": 289
+    },
+    {
+      "name": "Vicki Ward",
+      "party": "Australian Labor Party",
+      "votes": 9723
+    },
+    {
+      "name": "Jessie Weatherley",
+      "party": "One Nation Victoria",
+      "votes": 7471
+    },
+    {
+      "name": "Rachel Busbridge",
+      "party": "The Greens",
+      "votes": 7881
+    }
+  ],
+  "rounds": [
+    {
+      "from": 3,
+      "transfers": [
+        22,
+        87,
+        31,
+        0,
+        24,
+        105,
+        20
+      ],
+      "totals": [
+        1850,
+        18146,
+        911,
+        0,
+        9747,
+        7576,
+        7901
+      ]
+    },
+    {
+      "from": 2,
+      "transfers": [
+        171,
+        120,
+        0,
+        0,
+        112,
+        78,
+        430
+      ],
+      "totals": [
+        2021,
+        18266,
+        0,
+        0,
+        9859,
+        7654,
+        8331
+      ]
+    },
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        165,
+        0,
+        0,
+        187,
+        48,
+        1621
+      ],
+      "totals": [
+        0,
+        18431,
+        0,
+        0,
+        10046,
+        7702,
+        9952
+      ]
+    },
+    {
+      "from": 5,
+      "transfers": [
+        0,
+        6726,
+        0,
+        0,
+        342,
+        0,
+        634
+      ],
+      "totals": [
+        0,
+        25157,
+        0,
+        0,
+        10388,
+        0,
+        10586
+      ]
+    },
+    {
+      "from": 4,
+      "transfers": [
+        0,
+        1639,
+        0,
+        0,
+        0,
+        0,
+        8749
+      ],
+      "totals": [
+        0,
+        26796,
+        0,
+        0,
+        0,
+        0,
+        19335
+      ]
+    }
+  ]
+}

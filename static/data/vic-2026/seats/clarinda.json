@@ -1,0 +1,158 @@
+{
+  "id": "clarinda",
+  "name": "Clarinda",
+  "declared": false,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "John Paganis",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Clarinda-District-results/Clarinda-results-distribution",
+  "updated": "Monday, 14 December 2026 16:39:36",
+  "formal": 42327,
+  "informal": 2895,
+  "enrolled": 49578,
+  "majority": 21164,
+  "candidates": [
+    {
+      "name": "Liam Roche",
+      "party": "Libertarian (formerly Liberal Democrats)",
+      "votes": 821
+    },
+    {
+      "name": "Conor Boyd-Eedle",
+      "party": "The Greens",
+      "votes": 4966
+    },
+    {
+      "name": "Meng Heang Tak",
+      "party": "Australian Labor Party",
+      "votes": 12386
+    },
+    {
+      "name": "Kit Message",
+      "party": "Victorian Socialists",
+      "votes": 1005
+    },
+    {
+      "name": "Caroline White",
+      "party": "",
+      "votes": 3247
+    },
+    {
+      "name": "Gavin Bain",
+      "party": "One Nation Victoria",
+      "votes": 5976
+    },
+    {
+      "name": "John Paganis",
+      "party": "Liberal",
+      "votes": 13926
+    }
+  ],
+  "rounds": [
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        315,
+        127,
+        42,
+        78,
+        109,
+        150
+      ],
+      "totals": [
+        0,
+        5281,
+        12513,
+        1047,
+        3325,
+        6085,
+        14076
+      ]
+    },
+    {
+      "from": 3,
+      "transfers": [
+        0,
+        737,
+        127,
+        0,
+        112,
+        37,
+        34
+      ],
+      "totals": [
+        0,
+        6018,
+        12640,
+        0,
+        3437,
+        6122,
+        14110
+      ]
+    },
+    {
+      "from": 4,
+      "transfers": [
+        0,
+        629,
+        534,
+        0,
+        0,
+        620,
+        1654
+      ],
+      "totals": [
+        0,
+        6647,
+        13174,
+        0,
+        0,
+        6742,
+        15764
+      ]
+    },
+    {
+      "from": 1,
+      "transfers": [
+        0,
+        0,
+        5603,
+        0,
+        0,
+        384,
+        660
+      ],
+      "totals": [
+        0,
+        0,
+        18777,
+        0,
+        0,
+        7126,
+        16424
+      ]
+    },
+    {
+      "from": 5,
+      "transfers": [
+        0,
+        0,
+        951,
+        0,
+        0,
+        0,
+        6175
+      ],
+      "totals": [
+        0,
+        0,
+        19728,
+        0,
+        0,
+        0,
+        22599
+      ]
+    }
+  ]
+}

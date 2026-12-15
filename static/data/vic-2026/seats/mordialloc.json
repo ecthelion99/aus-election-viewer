@@ -1,0 +1,196 @@
+{
+  "id": "mordialloc",
+  "name": "Mordialloc",
+  "declared": false,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "Paul O'Halloran",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Mordialloc-District-results/Mordialloc-results-distribution",
+  "updated": "Monday, 14 December 2026 16:39:46",
+  "formal": 48417,
+  "informal": 2185,
+  "enrolled": 54102,
+  "majority": 24209,
+  "candidates": [
+    {
+      "name": "Paul O'Halloran",
+      "party": "Liberal",
+      "votes": 20771
+    },
+    {
+      "name": "Mahee Hossain",
+      "party": "Victorian Socialists",
+      "votes": 1532
+    },
+    {
+      "name": "Lily Potucek",
+      "party": "Family First",
+      "votes": 692
+    },
+    {
+      "name": "Rachel Versteegen",
+      "party": "Libertarian (formerly Liberal Democrats)",
+      "votes": 368
+    },
+    {
+      "name": "Nadia Ticehurst",
+      "party": "One Nation Victoria",
+      "votes": 6746
+    },
+    {
+      "name": "Alex Breskin",
+      "party": "The Greens",
+      "votes": 7017
+    },
+    {
+      "name": "Tim Richardson",
+      "party": "Australian Labor Party",
+      "votes": 10229
+    },
+    {
+      "name": "Renee Thompson",
+      "party": "Legalise Cannabis Victoria",
+      "votes": 1062
+    }
+  ],
+  "rounds": [
+    {
+      "from": 3,
+      "transfers": [
+        88,
+        23,
+        99,
+        0,
+        77,
+        33,
+        17,
+        31
+      ],
+      "totals": [
+        20859,
+        1555,
+        791,
+        0,
+        6823,
+        7050,
+        10246,
+        1093
+      ]
+    },
+    {
+      "from": 2,
+      "transfers": [
+        165,
+        99,
+        0,
+        0,
+        293,
+        112,
+        56,
+        66
+      ],
+      "totals": [
+        21024,
+        1654,
+        0,
+        0,
+        7116,
+        7162,
+        10302,
+        1159
+      ]
+    },
+    {
+      "from": 7,
+      "transfers": [
+        178,
+        174,
+        0,
+        0,
+        145,
+        437,
+        225,
+        0
+      ],
+      "totals": [
+        21202,
+        1828,
+        0,
+        0,
+        7261,
+        7599,
+        10527,
+        0
+      ]
+    },
+    {
+      "from": 1,
+      "transfers": [
+        164,
+        0,
+        0,
+        0,
+        83,
+        1414,
+        167,
+        0
+      ],
+      "totals": [
+        21366,
+        0,
+        0,
+        0,
+        7344,
+        9013,
+        10694,
+        0
+      ]
+    },
+    {
+      "from": 4,
+      "transfers": [
+        6232,
+        0,
+        0,
+        0,
+        0,
+        760,
+        352,
+        0
+      ],
+      "totals": [
+        27598,
+        0,
+        0,
+        0,
+        0,
+        9773,
+        11046,
+        0
+      ]
+    },
+    {
+      "from": 5,
+      "transfers": [
+        2296,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7477,
+        0
+      ],
+      "totals": [
+        29894,
+        0,
+        0,
+        0,
+        0,
+        0,
+        18523,
+        0
+      ]
+    }
+  ]
+}

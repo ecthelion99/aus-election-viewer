@@ -1,0 +1,196 @@
+{
+  "id": "lara",
+  "name": "Lara",
+  "declared": false,
+  "available": true,
+  "leader": "One Nation Victoria",
+  "leaderName": "Steven Spyros",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Lara-District-results/Lara-results-distribution",
+  "updated": "Monday, 14 December 2026 16:39:43",
+  "formal": 43440,
+  "informal": 3191,
+  "enrolled": 51659,
+  "majority": 21721,
+  "candidates": [
+    {
+      "name": "Sarah Hathway",
+      "party": "Socialist Alliance",
+      "votes": 1273
+    },
+    {
+      "name": "Samantha Long",
+      "party": "Animal Justice Party",
+      "votes": 950
+    },
+    {
+      "name": "Tina Uwizeyimana",
+      "party": "Family First",
+      "votes": 1014
+    },
+    {
+      "name": "Theresa Slater",
+      "party": "The Greens",
+      "votes": 5529
+    },
+    {
+      "name": "Steven Spyros",
+      "party": "One Nation Victoria",
+      "votes": 13474
+    },
+    {
+      "name": "Oliver Randall",
+      "party": "Victorian Socialists",
+      "votes": 744
+    },
+    {
+      "name": "Ella George",
+      "party": "Australian Labor Party",
+      "votes": 11527
+    },
+    {
+      "name": "Tim Beddoe",
+      "party": "Liberal",
+      "votes": 8929
+    }
+  ],
+  "rounds": [
+    {
+      "from": 5,
+      "transfers": [
+        239,
+        127,
+        19,
+        258,
+        33,
+        0,
+        43,
+        25
+      ],
+      "totals": [
+        1512,
+        1077,
+        1033,
+        5787,
+        13507,
+        0,
+        11570,
+        8954
+      ]
+    },
+    {
+      "from": 2,
+      "transfers": [
+        102,
+        213,
+        0,
+        142,
+        324,
+        0,
+        105,
+        147
+      ],
+      "totals": [
+        1614,
+        1290,
+        0,
+        5929,
+        13831,
+        0,
+        11675,
+        9101
+      ]
+    },
+    {
+      "from": 1,
+      "transfers": [
+        356,
+        0,
+        0,
+        504,
+        206,
+        0,
+        129,
+        95
+      ],
+      "totals": [
+        1970,
+        0,
+        0,
+        6433,
+        14037,
+        0,
+        11804,
+        9196
+      ]
+    },
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        0,
+        0,
+        1383,
+        217,
+        0,
+        258,
+        112
+      ],
+      "totals": [
+        0,
+        0,
+        0,
+        7816,
+        14254,
+        0,
+        12062,
+        9308
+      ]
+    },
+    {
+      "from": 3,
+      "transfers": [
+        0,
+        0,
+        0,
+        0,
+        1272,
+        0,
+        5572,
+        972
+      ],
+      "totals": [
+        0,
+        0,
+        0,
+        0,
+        15526,
+        0,
+        17634,
+        10280
+      ]
+    },
+    {
+      "from": 7,
+      "transfers": [
+        0,
+        0,
+        0,
+        0,
+        7500,
+        0,
+        2780,
+        0
+      ],
+      "totals": [
+        0,
+        0,
+        0,
+        0,
+        23026,
+        0,
+        20414,
+        0
+      ]
+    }
+  ]
+}

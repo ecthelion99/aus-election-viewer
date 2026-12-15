@@ -1,0 +1,196 @@
+{
+  "id": "carrum",
+  "name": "Carrum",
+  "declared": false,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "Jeff Shelley",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Carrum-District-results/Carrum-results-distribution",
+  "updated": "Monday, 14 December 2026 16:39:35",
+  "formal": 47289,
+  "informal": 2557,
+  "enrolled": 54535,
+  "majority": 23645,
+  "candidates": [
+    {
+      "name": "Joshua Mathews",
+      "party": "One Nation Victoria",
+      "votes": 11704
+    },
+    {
+      "name": "Reema Ababneh",
+      "party": "Victorian Socialists",
+      "votes": 1166
+    },
+    {
+      "name": "Carolyn Moore",
+      "party": "Animal Justice Party",
+      "votes": 901
+    },
+    {
+      "name": "Harley MacKenzie",
+      "party": "Legalise Cannabis Victoria",
+      "votes": 1399
+    },
+    {
+      "name": "Trevor Smith",
+      "party": "Libertarian (formerly Liberal Democrats)",
+      "votes": 480
+    },
+    {
+      "name": "Sonya Kilkenny",
+      "party": "Australian Labor Party",
+      "votes": 10046
+    },
+    {
+      "name": "Zoe Pegrum",
+      "party": "The Greens",
+      "votes": 5781
+    },
+    {
+      "name": "Jeff Shelley",
+      "party": "Liberal",
+      "votes": 15812
+    }
+  ],
+  "rounds": [
+    {
+      "from": 4,
+      "transfers": [
+        165,
+        22,
+        38,
+        55,
+        0,
+        59,
+        39,
+        102
+      ],
+      "totals": [
+        11869,
+        1188,
+        939,
+        1454,
+        0,
+        10105,
+        5820,
+        15914
+      ]
+    },
+    {
+      "from": 2,
+      "transfers": [
+        82,
+        108,
+        0,
+        260,
+        0,
+        104,
+        295,
+        90
+      ],
+      "totals": [
+        11951,
+        1296,
+        0,
+        1714,
+        0,
+        10209,
+        6115,
+        16004
+      ]
+    },
+    {
+      "from": 1,
+      "transfers": [
+        72,
+        0,
+        0,
+        226,
+        0,
+        124,
+        829,
+        45
+      ],
+      "totals": [
+        12023,
+        0,
+        0,
+        1940,
+        0,
+        10333,
+        6944,
+        16049
+      ]
+    },
+    {
+      "from": 3,
+      "transfers": [
+        447,
+        0,
+        0,
+        0,
+        0,
+        391,
+        851,
+        251
+      ],
+      "totals": [
+        12470,
+        0,
+        0,
+        0,
+        0,
+        10724,
+        7795,
+        16300
+      ]
+    },
+    {
+      "from": 6,
+      "transfers": [
+        623,
+        0,
+        0,
+        0,
+        0,
+        5837,
+        0,
+        1335
+      ],
+      "totals": [
+        13093,
+        0,
+        0,
+        0,
+        0,
+        16561,
+        0,
+        17635
+      ]
+    },
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2084,
+        0,
+        11009
+      ],
+      "totals": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        18645,
+        0,
+        28644
+      ]
+    }
+  ]
+}

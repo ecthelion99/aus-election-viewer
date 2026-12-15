@@ -1,0 +1,196 @@
+{
+  "id": "bayswater",
+  "name": "Bayswater",
+  "declared": false,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "David Kitchen",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bayswater-District-results/Bayswater-results-distribution",
+  "updated": "Monday, 14 December 2026 16:39:32",
+  "formal": 44944,
+  "informal": 2861,
+  "enrolled": 51511,
+  "majority": 22473,
+  "candidates": [
+    {
+      "name": "Kayte Bleakney",
+      "party": "One Nation Victoria",
+      "votes": 9100
+    },
+    {
+      "name": "Jess Kennedy",
+      "party": "The Greens",
+      "votes": 6655
+    },
+    {
+      "name": "Julie Buxton",
+      "party": "Australian Labor Party",
+      "votes": 8306
+    },
+    {
+      "name": "David Kitchen",
+      "party": "Liberal",
+      "votes": 17049
+    },
+    {
+      "name": "Mathew Clarke",
+      "party": "",
+      "votes": 671
+    },
+    {
+      "name": "Naomi Hubbard",
+      "party": "Labour DLP",
+      "votes": 289
+    },
+    {
+      "name": "Alec Ferguson",
+      "party": "Victorian Socialists",
+      "votes": 1585
+    },
+    {
+      "name": "Gary Coombes",
+      "party": "Family First",
+      "votes": 1289
+    }
+  ],
+  "rounds": [
+    {
+      "from": 5,
+      "transfers": [
+        28,
+        41,
+        81,
+        59,
+        17,
+        0,
+        19,
+        44
+      ],
+      "totals": [
+        9128,
+        6696,
+        8387,
+        17108,
+        688,
+        0,
+        1604,
+        1333
+      ]
+    },
+    {
+      "from": 4,
+      "transfers": [
+        53,
+        164,
+        104,
+        158,
+        0,
+        0,
+        96,
+        113
+      ],
+      "totals": [
+        9181,
+        6860,
+        8491,
+        17266,
+        0,
+        0,
+        1700,
+        1446
+      ]
+    },
+    {
+      "from": 7,
+      "transfers": [
+        510,
+        204,
+        114,
+        325,
+        0,
+        0,
+        293,
+        0
+      ],
+      "totals": [
+        9691,
+        7064,
+        8605,
+        17591,
+        0,
+        0,
+        1993,
+        0
+      ]
+    },
+    {
+      "from": 6,
+      "transfers": [
+        121,
+        1488,
+        179,
+        205,
+        0,
+        0,
+        0,
+        0
+      ],
+      "totals": [
+        9812,
+        8552,
+        8784,
+        17796,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 1,
+      "transfers": [
+        550,
+        0,
+        6556,
+        1446,
+        0,
+        0,
+        0,
+        0
+      ],
+      "totals": [
+        10362,
+        0,
+        15340,
+        19242,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        0,
+        1420,
+        8942,
+        0,
+        0,
+        0,
+        0
+      ],
+      "totals": [
+        0,
+        0,
+        16760,
+        28184,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

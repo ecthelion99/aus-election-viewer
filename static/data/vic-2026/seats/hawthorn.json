@@ -1,0 +1,158 @@
+{
+  "id": "hawthorn",
+  "name": "Hawthorn",
+  "declared": true,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "John Pesutto",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Hawthorn-District-results/Hawthorn-results-distribution",
+  "updated": "",
+  "formal": 46895,
+  "informal": 1270,
+  "enrolled": 51920,
+  "majority": 23448,
+  "candidates": [
+    {
+      "name": "Clive Crosby",
+      "party": "Australian Labor Party",
+      "votes": 3520
+    },
+    {
+      "name": "Kylie Rocha",
+      "party": "The Greens",
+      "votes": 5186
+    },
+    {
+      "name": "Shima Ibuki",
+      "party": "",
+      "votes": 11177
+    },
+    {
+      "name": "Paul Pribilovics",
+      "party": "One Nation Victoria",
+      "votes": 2598
+    },
+    {
+      "name": "Adam Nicoll",
+      "party": "Family First",
+      "votes": 351
+    },
+    {
+      "name": "Tess McEnearney",
+      "party": "Victorian Socialists",
+      "votes": 1466
+    },
+    {
+      "name": "John Pesutto",
+      "party": "Liberal",
+      "votes": 22597
+    }
+  ],
+  "rounds": [
+    {
+      "from": 4,
+      "transfers": [
+        16,
+        22,
+        46,
+        143,
+        0,
+        22,
+        102
+      ],
+      "totals": [
+        3536,
+        5208,
+        11223,
+        2741,
+        0,
+        1488,
+        22699
+      ]
+    },
+    {
+      "from": 5,
+      "transfers": [
+        73,
+        1055,
+        301,
+        19,
+        0,
+        0,
+        40
+      ],
+      "totals": [
+        3609,
+        6263,
+        11524,
+        2760,
+        0,
+        0,
+        22739
+      ]
+    },
+    {
+      "from": 3,
+      "transfers": [
+        85,
+        122,
+        297,
+        0,
+        0,
+        0,
+        2256
+      ],
+      "totals": [
+        3694,
+        6385,
+        11821,
+        0,
+        0,
+        0,
+        24995
+      ]
+    },
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        2230,
+        925,
+        0,
+        0,
+        0,
+        539
+      ],
+      "totals": [
+        0,
+        8615,
+        12746,
+        0,
+        0,
+        0,
+        25534
+      ]
+    },
+    {
+      "from": 1,
+      "transfers": [
+        0,
+        0,
+        7300,
+        0,
+        0,
+        0,
+        1315
+      ],
+      "totals": [
+        0,
+        0,
+        20046,
+        0,
+        0,
+        0,
+        26849
+      ]
+    }
+  ]
+}

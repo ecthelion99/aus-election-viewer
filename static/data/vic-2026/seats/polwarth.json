@@ -1,0 +1,158 @@
+{
+  "id": "polwarth",
+  "name": "Polwarth",
+  "declared": false,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "Richard Riordan",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Polwarth-District-results/Polwarth-results-distribution",
+  "updated": "Monday, 14 December 2026 16:39:53",
+  "formal": 48975,
+  "informal": 2325,
+  "enrolled": 55081,
+  "majority": 24488,
+  "candidates": [
+    {
+      "name": "Lula Tolley",
+      "party": "Victorian Socialists",
+      "votes": 1315
+    },
+    {
+      "name": "Richard Riordan",
+      "party": "Liberal",
+      "votes": 20672
+    },
+    {
+      "name": "Hutch Hussein",
+      "party": "Australian Labor Party",
+      "votes": 6567
+    },
+    {
+      "name": "Jesse Holden",
+      "party": "The Greens",
+      "votes": 9275
+    },
+    {
+      "name": "Brenton Carbins",
+      "party": "Citizens Party",
+      "votes": 286
+    },
+    {
+      "name": "Anna Malcolm",
+      "party": "One Nation Victoria",
+      "votes": 10069
+    },
+    {
+      "name": "Vince Colla",
+      "party": "Family First",
+      "votes": 791
+    }
+  ],
+  "rounds": [
+    {
+      "from": 4,
+      "transfers": [
+        44,
+        30,
+        29,
+        59,
+        0,
+        44,
+        80
+      ],
+      "totals": [
+        1359,
+        20702,
+        6596,
+        9334,
+        0,
+        10113,
+        871
+      ]
+    },
+    {
+      "from": 6,
+      "transfers": [
+        104,
+        147,
+        59,
+        154,
+        0,
+        407,
+        0
+      ],
+      "totals": [
+        1463,
+        20849,
+        6655,
+        9488,
+        0,
+        10520,
+        0
+      ]
+    },
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        215,
+        172,
+        990,
+        0,
+        86,
+        0
+      ],
+      "totals": [
+        0,
+        21064,
+        6827,
+        10478,
+        0,
+        10606,
+        0
+      ]
+    },
+    {
+      "from": 2,
+      "transfers": [
+        0,
+        841,
+        0,
+        5680,
+        0,
+        306,
+        0
+      ],
+      "totals": [
+        0,
+        21905,
+        0,
+        16158,
+        0,
+        10912,
+        0
+      ]
+    },
+    {
+      "from": 5,
+      "transfers": [
+        0,
+        9130,
+        0,
+        1782,
+        0,
+        0,
+        0
+      ],
+      "totals": [
+        0,
+        31035,
+        0,
+        17940,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

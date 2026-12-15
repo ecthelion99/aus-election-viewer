@@ -1,0 +1,196 @@
+{
+  "id": "ivanhoe",
+  "name": "Ivanhoe",
+  "declared": false,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "Oscar Lopez Rios",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results/Ivanhoe-results-distribution",
+  "updated": "Monday, 14 December 2026 16:39:41",
+  "formal": 43632,
+  "informal": 2735,
+  "enrolled": 50245,
+  "majority": 21817,
+  "candidates": [
+    {
+      "name": "Michelle Kennedy",
+      "party": "",
+      "votes": 2418
+    },
+    {
+      "name": "Ben Milne",
+      "party": "Victorian Socialists",
+      "votes": 2601
+    },
+    {
+      "name": "Anthony Carbines",
+      "party": "Australian Labor Party",
+      "votes": 9206
+    },
+    {
+      "name": "Oscar Lopez Rios",
+      "party": "Liberal",
+      "votes": 15622
+    },
+    {
+      "name": "Wayne Hutchinson",
+      "party": "One Nation Victoria",
+      "votes": 4571
+    },
+    {
+      "name": "Ren Casonato",
+      "party": "Family First",
+      "votes": 483
+    },
+    {
+      "name": "Nina Crawley",
+      "party": "The Greens",
+      "votes": 8494
+    },
+    {
+      "name": "Dora Bergman",
+      "party": "",
+      "votes": 237
+    }
+  ],
+  "rounds": [
+    {
+      "from": 7,
+      "transfers": [
+        128,
+        11,
+        20,
+        19,
+        9,
+        13,
+        37,
+        0
+      ],
+      "totals": [
+        2546,
+        2612,
+        9226,
+        15641,
+        4580,
+        496,
+        8531,
+        0
+      ]
+    },
+    {
+      "from": 5,
+      "transfers": [
+        58,
+        33,
+        44,
+        96,
+        194,
+        0,
+        71,
+        0
+      ],
+      "totals": [
+        2604,
+        2645,
+        9270,
+        15737,
+        4774,
+        0,
+        8602,
+        0
+      ]
+    },
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        588,
+        483,
+        357,
+        86,
+        0,
+        1090,
+        0
+      ],
+      "totals": [
+        0,
+        3233,
+        9753,
+        16094,
+        4860,
+        0,
+        9692,
+        0
+      ]
+    },
+    {
+      "from": 1,
+      "transfers": [
+        0,
+        0,
+        465,
+        133,
+        50,
+        0,
+        2585,
+        0
+      ],
+      "totals": [
+        0,
+        0,
+        10218,
+        16227,
+        4910,
+        0,
+        12277,
+        0
+      ]
+    },
+    {
+      "from": 4,
+      "transfers": [
+        0,
+        0,
+        285,
+        4096,
+        0,
+        0,
+        529,
+        0
+      ],
+      "totals": [
+        0,
+        0,
+        10503,
+        20323,
+        0,
+        0,
+        12806,
+        0
+      ]
+    },
+    {
+      "from": 2,
+      "transfers": [
+        0,
+        0,
+        0,
+        2022,
+        0,
+        0,
+        8481,
+        0
+      ],
+      "totals": [
+        0,
+        0,
+        0,
+        22345,
+        0,
+        0,
+        21287,
+        0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "id": "bulleen",
+  "name": "Bulleen",
+  "declared": true,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "Matthew Guy",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bulleen-District-results/Bulleen-results-distribution",
+  "updated": "",
+  "formal": 44499,
+  "informal": 2806,
+  "enrolled": 51233,
+  "majority": 22250,
+  "candidates": [
+    {
+      "name": "Greg Rublee",
+      "party": "",
+      "votes": 927
+    },
+    {
+      "name": "Tomas Lightbody",
+      "party": "The Greens",
+      "votes": 5456
+    },
+    {
+      "name": "Bradley Harvey",
+      "party": "Family First",
+      "votes": 656
+    },
+    {
+      "name": "Matthew Guy",
+      "party": "Liberal",
+      "votes": 23852
+    },
+    {
+      "name": "Amanda Paliouras",
+      "party": "",
+      "votes": 406
+    },
+    {
+      "name": "Dimitrios Tafidis",
+      "party": "Victorian Socialists",
+      "votes": 1058
+    },
+    {
+      "name": "Tim Dale",
+      "party": "Australian Labor Party",
+      "votes": 6538
+    },
+    {
+      "name": "Mahdi Athari",
+      "party": "One Nation Victoria",
+      "votes": 5606
+    }
+  ],
+  "rounds": [
+    {
+      "from": 4,
+      "transfers": [
+        173,
+        18,
+        29,
+        98,
+        0,
+        49,
+        20,
+        19
+      ],
+      "totals": [
+        1100,
+        5474,
+        685,
+        23950,
+        0,
+        1107,
+        6558,
+        5625
+      ]
+    },
+    {
+      "from": 2,
+      "transfers": [
+        76,
+        126,
+        0,
+        213,
+        0,
+        32,
+        60,
+        178
+      ],
+      "totals": [
+        1176,
+        5600,
+        0,
+        24163,
+        0,
+        1139,
+        6618,
+        5803
+      ]
+    },
+    {
+      "from": 5,
+      "transfers": [
+        120,
+        750,
+        0,
+        107,
+        0,
+        0,
+        126,
+        36
+      ],
+      "totals": [
+        1296,
+        6350,
+        0,
+        24270,
+        0,
+        0,
+        6744,
+        5839
+      ]
+    },
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        737,
+        0,
+        280,
+        0,
+        0,
+        188,
+        91
+      ],
+      "totals": [
+        0,
+        7087,
+        0,
+        24550,
+        0,
+        0,
+        6932,
+        5930
+      ]
+    },
+    {
+      "from": 7,
+      "transfers": [
+        0,
+        571,
+        0,
+        5052,
+        0,
+        0,
+        307,
+        0
+      ],
+      "totals": [
+        0,
+        7658,
+        0,
+        29602,
+        0,
+        0,
+        7239,
+        0
+      ]
+    },
+    {
+      "from": 6,
+      "transfers": [
+        0,
+        5521,
+        0,
+        1718,
+        0,
+        0,
+        0,
+        0
+      ],
+      "totals": [
+        0,
+        13179,
+        0,
+        31320,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,284 @@
+{
+  "id": "pakenham",
+  "name": "Pakenham",
+  "declared": false,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "Radmila Dyson",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Pakenham-District-results/Pakenham-results-distribution",
+  "updated": "Monday, 14 December 2026 16:39:51",
+  "formal": 47659,
+  "informal": 3539,
+  "enrolled": 55910,
+  "majority": 23830,
+  "candidates": [
+    {
+      "name": "Jesse Hamalainen",
+      "party": "Labour DLP",
+      "votes": 944
+    },
+    {
+      "name": "Raymond French",
+      "party": "",
+      "votes": 411
+    },
+    {
+      "name": "Kate Hands",
+      "party": "Libertarian (formerly Liberal Democrats)",
+      "votes": 704
+    },
+    {
+      "name": "Lucas Ogden",
+      "party": "",
+      "votes": 526
+    },
+    {
+      "name": "Stephanie Grigg",
+      "party": "Victorian Socialists",
+      "votes": 1072
+    },
+    {
+      "name": "Alessandra Soliven",
+      "party": "Australian Labor Party",
+      "votes": 6611
+    },
+    {
+      "name": "Radmila Dyson",
+      "party": "Liberal",
+      "votes": 15494
+    },
+    {
+      "name": "Nasser Yawari",
+      "party": "The Greens",
+      "votes": 5970
+    },
+    {
+      "name": "Warren Pickering",
+      "party": "One Nation Victoria",
+      "votes": 15384
+    },
+    {
+      "name": "Stephanie Davies",
+      "party": "",
+      "votes": 543
+    }
+  ],
+  "rounds": [
+    {
+      "from": 1,
+      "transfers": [
+        40,
+        0,
+        41,
+        129,
+        16,
+        22,
+        32,
+        23,
+        42,
+        66
+      ],
+      "totals": [
+        984,
+        0,
+        745,
+        655,
+        1088,
+        6633,
+        15526,
+        5993,
+        15426,
+        609
+      ]
+    },
+    {
+      "from": 9,
+      "transfers": [
+        24,
+        0,
+        40,
+        207,
+        45,
+        37,
+        61,
+        63,
+        132,
+        0
+      ],
+      "totals": [
+        1008,
+        0,
+        785,
+        862,
+        1133,
+        6670,
+        15587,
+        6056,
+        15558,
+        0
+      ]
+    },
+    {
+      "from": 2,
+      "transfers": [
+        98,
+        0,
+        0,
+        122,
+        67,
+        46,
+        190,
+        69,
+        193,
+        0
+      ],
+      "totals": [
+        1106,
+        0,
+        0,
+        984,
+        1200,
+        6716,
+        15777,
+        6125,
+        15751,
+        0
+      ]
+    },
+    {
+      "from": 3,
+      "transfers": [
+        120,
+        0,
+        0,
+        0,
+        320,
+        94,
+        135,
+        222,
+        93,
+        0
+      ],
+      "totals": [
+        1226,
+        0,
+        0,
+        0,
+        1520,
+        6810,
+        15912,
+        6347,
+        15844,
+        0
+      ]
+    },
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        0,
+        0,
+        0,
+        401,
+        341,
+        182,
+        159,
+        143,
+        0
+      ],
+      "totals": [
+        0,
+        0,
+        0,
+        0,
+        1921,
+        7151,
+        16094,
+        6506,
+        15987,
+        0
+      ]
+    },
+    {
+      "from": 4,
+      "transfers": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        518,
+        188,
+        1110,
+        105,
+        0
+      ],
+      "totals": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        7669,
+        16282,
+        7616,
+        16092,
+        0
+      ]
+    },
+    {
+      "from": 7,
+      "transfers": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        5418,
+        1533,
+        0,
+        665,
+        0
+      ],
+      "totals": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        13087,
+        17815,
+        0,
+        16757,
+        0
+      ]
+    },
+    {
+      "from": 5,
+      "transfers": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        11670,
+        0,
+        1417,
+        0
+      ],
+      "totals": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        29485,
+        0,
+        18174,
+        0
+      ]
+    }
+  ]
+}

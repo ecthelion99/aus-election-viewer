@@ -1,0 +1,124 @@
+{
+  "id": "bass",
+  "name": "Bass",
+  "declared": false,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "Rochelle Halstead",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bass-District-results/Bass-results-distribution",
+  "updated": "Monday, 14 December 2026 16:39:31",
+  "formal": 52002,
+  "informal": 1592,
+  "enrolled": 57998,
+  "majority": 26002,
+  "candidates": [
+    {
+      "name": "Chris Jobe",
+      "party": "Victorian Socialists",
+      "votes": 1826
+    },
+    {
+      "name": "Sophie Thorn",
+      "party": "The Greens",
+      "votes": 6994
+    },
+    {
+      "name": "Nikole Schellekens",
+      "party": "One Nation Victoria",
+      "votes": 16264
+    },
+    {
+      "name": "Rochelle Halstead",
+      "party": "Liberal",
+      "votes": 18248
+    },
+    {
+      "name": "Ben Cauneac",
+      "party": "Family First",
+      "votes": 1056
+    },
+    {
+      "name": "Chris Buckingham",
+      "party": "Australian Labor Party",
+      "votes": 7614
+    }
+  ],
+  "rounds": [
+    {
+      "from": 4,
+      "transfers": [
+        164,
+        182,
+        347,
+        205,
+        0,
+        158
+      ],
+      "totals": [
+        1990,
+        7176,
+        16611,
+        18453,
+        0,
+        7772
+      ]
+    },
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        1464,
+        182,
+        150,
+        0,
+        194
+      ],
+      "totals": [
+        0,
+        8640,
+        16793,
+        18603,
+        0,
+        7966
+      ]
+    },
+    {
+      "from": 5,
+      "transfers": [
+        0,
+        6127,
+        523,
+        1316,
+        0,
+        0
+      ],
+      "totals": [
+        0,
+        14767,
+        17316,
+        19919,
+        0,
+        0
+      ]
+    },
+    {
+      "from": 1,
+      "transfers": [
+        0,
+        0,
+        2173,
+        12594,
+        0,
+        0
+      ],
+      "totals": [
+        0,
+        0,
+        19489,
+        32513,
+        0,
+        0
+      ]
+    }
+  ]
+}

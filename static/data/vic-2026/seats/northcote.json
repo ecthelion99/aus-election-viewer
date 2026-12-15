@@ -1,0 +1,284 @@
+{
+  "id": "northcote",
+  "name": "Northcote",
+  "declared": false,
+  "available": true,
+  "leader": "The Greens",
+  "leaderName": "Campbell Gome",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Northcote-District-results/Northcote-results-distribution",
+  "updated": "Monday, 14 December 2026 16:39:50",
+  "formal": 47228,
+  "informal": 2439,
+  "enrolled": 53893,
+  "majority": 23615,
+  "candidates": [
+    {
+      "name": "Richard Cimbaro",
+      "party": "Family First",
+      "votes": 440
+    },
+    {
+      "name": "Jim Penman",
+      "party": "Libertarian (formerly Liberal Democrats)",
+      "votes": 403
+    },
+    {
+      "name": "Kath Larkin",
+      "party": "Victorian Socialists",
+      "votes": 6871
+    },
+    {
+      "name": "Clive Pilley",
+      "party": "I'm Voting to Avoid the Fine",
+      "votes": 168
+    },
+    {
+      "name": "Ian Hillman",
+      "party": "",
+      "votes": 362
+    },
+    {
+      "name": "Christopher Bradbury",
+      "party": "One Nation Victoria",
+      "votes": 2983
+    },
+    {
+      "name": "Lynda Awad",
+      "party": "Liberal",
+      "votes": 7503
+    },
+    {
+      "name": "Kat Theophanous",
+      "party": "Australian Labor Party",
+      "votes": 10885
+    },
+    {
+      "name": "Hannah Kafel",
+      "party": "Free Palestine",
+      "votes": 168
+    },
+    {
+      "name": "Campbell Gome",
+      "party": "The Greens",
+      "votes": 17445
+    }
+  ],
+  "rounds": [
+    {
+      "from": 3,
+      "transfers": [
+        33,
+        13,
+        11,
+        0,
+        35,
+        17,
+        11,
+        16,
+        14,
+        18
+      ],
+      "totals": [
+        473,
+        416,
+        6882,
+        0,
+        397,
+        3000,
+        7514,
+        10901,
+        182,
+        17463
+      ]
+    },
+    {
+      "from": 8,
+      "transfers": [
+        15,
+        6,
+        33,
+        0,
+        10,
+        8,
+        17,
+        25,
+        0,
+        68
+      ],
+      "totals": [
+        488,
+        422,
+        6915,
+        0,
+        407,
+        3008,
+        7531,
+        10926,
+        0,
+        17531
+      ]
+    },
+    {
+      "from": 4,
+      "transfers": [
+        28,
+        42,
+        71,
+        0,
+        0,
+        28,
+        50,
+        73,
+        0,
+        115
+      ],
+      "totals": [
+        516,
+        464,
+        6986,
+        0,
+        0,
+        3036,
+        7581,
+        10999,
+        0,
+        17646
+      ]
+    },
+    {
+      "from": 1,
+      "transfers": [
+        88,
+        0,
+        29,
+        0,
+        0,
+        163,
+        109,
+        32,
+        0,
+        43
+      ],
+      "totals": [
+        604,
+        0,
+        7015,
+        0,
+        0,
+        3199,
+        7690,
+        11031,
+        0,
+        17689
+      ]
+    },
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        0,
+        250,
+        0,
+        0,
+        140,
+        99,
+        48,
+        0,
+        67
+      ],
+      "totals": [
+        0,
+        0,
+        7265,
+        0,
+        0,
+        3339,
+        7789,
+        11079,
+        0,
+        17756
+      ]
+    },
+    {
+      "from": 5,
+      "transfers": [
+        0,
+        0,
+        303,
+        0,
+        0,
+        0,
+        2669,
+        164,
+        0,
+        203
+      ],
+      "totals": [
+        0,
+        0,
+        7568,
+        0,
+        0,
+        0,
+        10458,
+        11243,
+        0,
+        17959
+      ]
+    },
+    {
+      "from": 2,
+      "transfers": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        490,
+        601,
+        0,
+        6477
+      ],
+      "totals": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10948,
+        11844,
+        0,
+        24436
+      ]
+    },
+    {
+      "from": 6,
+      "transfers": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6874,
+        0,
+        4074
+      ],
+      "totals": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        18718,
+        0,
+        28510
+      ]
+    }
+  ]
+}

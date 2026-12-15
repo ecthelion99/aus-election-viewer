@@ -1,0 +1,196 @@
+{
+  "id": "croydon",
+  "name": "Croydon",
+  "declared": false,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "Toby Wooldridge",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Croydon-District-results/Croydon-results-distribution",
+  "updated": "Monday, 14 December 2026 16:39:36",
+  "formal": 49151,
+  "informal": 2761,
+  "enrolled": 55612,
+  "majority": 24576,
+  "candidates": [
+    {
+      "name": "Richard Farr",
+      "party": "Australian Labor Party",
+      "votes": 7697
+    },
+    {
+      "name": "David Vanderwolf",
+      "party": "",
+      "votes": 2025
+    },
+    {
+      "name": "Nathan Schwab",
+      "party": "Libertarian (formerly Liberal Democrats)",
+      "votes": 460
+    },
+    {
+      "name": "Nofoao Thomas",
+      "party": "Family First",
+      "votes": 1222
+    },
+    {
+      "name": "Toby Wooldridge",
+      "party": "Liberal",
+      "votes": 19681
+    },
+    {
+      "name": "Beth Grimshaw",
+      "party": "Victorian Socialists",
+      "votes": 1464
+    },
+    {
+      "name": "Glenn Brindley",
+      "party": "One Nation Victoria",
+      "votes": 9108
+    },
+    {
+      "name": "Lini Fernando",
+      "party": "The Greens",
+      "votes": 7494
+    }
+  ],
+  "rounds": [
+    {
+      "from": 2,
+      "transfers": [
+        40,
+        61,
+        0,
+        92,
+        130,
+        15,
+        87,
+        35
+      ],
+      "totals": [
+        7737,
+        2086,
+        0,
+        1314,
+        19811,
+        1479,
+        9195,
+        7529
+      ]
+    },
+    {
+      "from": 3,
+      "transfers": [
+        82,
+        129,
+        0,
+        0,
+        358,
+        80,
+        516,
+        149
+      ],
+      "totals": [
+        7819,
+        2215,
+        0,
+        0,
+        20169,
+        1559,
+        9711,
+        7678
+      ]
+    },
+    {
+      "from": 5,
+      "transfers": [
+        100,
+        242,
+        0,
+        0,
+        71,
+        0,
+        42,
+        1104
+      ],
+      "totals": [
+        7919,
+        2457,
+        0,
+        0,
+        20240,
+        0,
+        9753,
+        8782
+      ]
+    },
+    {
+      "from": 1,
+      "transfers": [
+        581,
+        0,
+        0,
+        0,
+        519,
+        0,
+        198,
+        1159
+      ],
+      "totals": [
+        8500,
+        0,
+        0,
+        0,
+        20759,
+        0,
+        9951,
+        9941
+      ]
+    },
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        0,
+        0,
+        0,
+        2228,
+        0,
+        920,
+        5352
+      ],
+      "totals": [
+        0,
+        0,
+        0,
+        0,
+        22987,
+        0,
+        10871,
+        15293
+      ]
+    },
+    {
+      "from": 6,
+      "transfers": [
+        0,
+        0,
+        0,
+        0,
+        8653,
+        0,
+        0,
+        2218
+      ],
+      "totals": [
+        0,
+        0,
+        0,
+        0,
+        31640,
+        0,
+        0,
+        17511
+      ]
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "id": "malvern",
+  "name": "Malvern",
+  "declared": true,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "Amelia Hamer",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Malvern-District-results/Malvern-results-distribution",
+  "updated": "",
+  "formal": 43845,
+  "informal": 1333,
+  "enrolled": 49058,
+  "majority": 21923,
+  "candidates": [
+    {
+      "name": "David Segal",
+      "party": "Libertarian (formerly Liberal Democrats)",
+      "votes": 464
+    },
+    {
+      "name": "Peter Martin",
+      "party": "Australian Labor Party",
+      "votes": 4088
+    },
+    {
+      "name": "Edward Bode",
+      "party": "One Nation Victoria",
+      "votes": 2862
+    },
+    {
+      "name": "Gavin Leonard",
+      "party": "Victorian Socialists",
+      "votes": 1172
+    },
+    {
+      "name": "Georgia Katsikis",
+      "party": "The Greens",
+      "votes": 6459
+    },
+    {
+      "name": "Christina Zigouras",
+      "party": "",
+      "votes": 2548
+    },
+    {
+      "name": "Amelia Hamer",
+      "party": "Liberal",
+      "votes": 26252
+    }
+  ],
+  "rounds": [
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        98,
+        118,
+        23,
+        39,
+        40,
+        146
+      ],
+      "totals": [
+        0,
+        4186,
+        2980,
+        1195,
+        6498,
+        2588,
+        26398
+      ]
+    },
+    {
+      "from": 3,
+      "transfers": [
+        0,
+        73,
+        15,
+        0,
+        956,
+        134,
+        17
+      ],
+      "totals": [
+        0,
+        4259,
+        2995,
+        0,
+        7454,
+        2722,
+        26415
+      ]
+    },
+    {
+      "from": 5,
+      "transfers": [
+        0,
+        639,
+        54,
+        0,
+        1523,
+        0,
+        506
+      ],
+      "totals": [
+        0,
+        4898,
+        3049,
+        0,
+        8977,
+        0,
+        26921
+      ]
+    },
+    {
+      "from": 2,
+      "transfers": [
+        0,
+        161,
+        0,
+        0,
+        252,
+        0,
+        2636
+      ],
+      "totals": [
+        0,
+        5059,
+        0,
+        0,
+        9229,
+        0,
+        29557
+      ]
+    },
+    {
+      "from": 1,
+      "transfers": [
+        0,
+        0,
+        0,
+        0,
+        4137,
+        0,
+        922
+      ],
+      "totals": [
+        0,
+        0,
+        0,
+        0,
+        13366,
+        0,
+        30479
+      ]
+    }
+  ]
+}

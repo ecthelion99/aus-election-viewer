@@ -1,0 +1,388 @@
+{
+  "id": "ripon",
+  "name": "Ripon",
+  "declared": false,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "Megan Read",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ripon-District-results/Ripon-results-distribution",
+  "updated": "Monday, 14 December 2026 16:39:54",
+  "formal": 45813,
+  "informal": 4528,
+  "enrolled": 54525,
+  "majority": 22907,
+  "candidates": [
+    {
+      "name": "Krzysztof Wojtkowski",
+      "party": "Shooters, Fishers and Farmers Party Victoria",
+      "votes": 1172
+    },
+    {
+      "name": "Bernard Quince",
+      "party": "",
+      "votes": 194
+    },
+    {
+      "name": "Mark McGrath",
+      "party": "Family First",
+      "votes": 774
+    },
+    {
+      "name": "Ronald Skruzny",
+      "party": "Labour DLP",
+      "votes": 246
+    },
+    {
+      "name": "Taylah Brennan-Jones",
+      "party": "Victorian Socialists",
+      "votes": 795
+    },
+    {
+      "name": "Jeff Barry",
+      "party": "Libertarian (formerly Liberal Democrats)",
+      "votes": 212
+    },
+    {
+      "name": "Trevor Scott Andrei",
+      "party": "",
+      "votes": 152
+    },
+    {
+      "name": "Martha Haylett",
+      "party": "Australian Labor Party",
+      "votes": 7967
+    },
+    {
+      "name": "Tim Drylie",
+      "party": "The Greens",
+      "votes": 4488
+    },
+    {
+      "name": "Donna Buxton",
+      "party": "One Nation Victoria",
+      "votes": 15030
+    },
+    {
+      "name": "Megan Read",
+      "party": "Liberal",
+      "votes": 11015
+    },
+    {
+      "name": "Jo Armstrong",
+      "party": "The Nationals",
+      "votes": 3768
+    }
+  ],
+  "rounds": [
+    {
+      "from": 6,
+      "transfers": [
+        13,
+        63,
+        5,
+        4,
+        7,
+        11,
+        0,
+        10,
+        8,
+        21,
+        4,
+        6
+      ],
+      "totals": [
+        1185,
+        257,
+        779,
+        250,
+        802,
+        223,
+        0,
+        7977,
+        4496,
+        15051,
+        11019,
+        3774
+      ]
+    },
+    {
+      "from": 5,
+      "transfers": [
+        46,
+        14,
+        13,
+        14,
+        21,
+        0,
+        0,
+        16,
+        24,
+        38,
+        26,
+        11
+      ],
+      "totals": [
+        1231,
+        271,
+        792,
+        264,
+        823,
+        0,
+        0,
+        7993,
+        4520,
+        15089,
+        11045,
+        3785
+      ]
+    },
+    {
+      "from": 3,
+      "transfers": [
+        32,
+        12,
+        49,
+        0,
+        20,
+        0,
+        0,
+        73,
+        31,
+        21,
+        10,
+        16
+      ],
+      "totals": [
+        1263,
+        283,
+        841,
+        0,
+        843,
+        0,
+        0,
+        8066,
+        4551,
+        15110,
+        11055,
+        3801
+      ]
+    },
+    {
+      "from": 1,
+      "transfers": [
+        78,
+        0,
+        46,
+        0,
+        31,
+        0,
+        0,
+        33,
+        36,
+        25,
+        11,
+        23
+      ],
+      "totals": [
+        1341,
+        0,
+        887,
+        0,
+        874,
+        0,
+        0,
+        8099,
+        4587,
+        15135,
+        11066,
+        3824
+      ]
+    },
+    {
+      "from": 4,
+      "transfers": [
+        52,
+        0,
+        54,
+        0,
+        0,
+        0,
+        0,
+        110,
+        588,
+        22,
+        24,
+        24
+      ],
+      "totals": [
+        1393,
+        0,
+        941,
+        0,
+        0,
+        0,
+        0,
+        8209,
+        5175,
+        15157,
+        11090,
+        3848
+      ]
+    },
+    {
+      "from": 2,
+      "transfers": [
+        306,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        117,
+        102,
+        235,
+        80,
+        101
+      ],
+      "totals": [
+        1699,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8326,
+        5277,
+        15392,
+        11170,
+        3949
+      ]
+    },
+    {
+      "from": 0,
+      "transfers": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        530,
+        267,
+        528,
+        155,
+        219
+      ],
+      "totals": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8856,
+        5544,
+        15920,
+        11325,
+        4168
+      ]
+    },
+    {
+      "from": 11,
+      "transfers": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        335,
+        305,
+        556,
+        2972,
+        0
+      ],
+      "totals": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        9191,
+        5849,
+        16476,
+        14297,
+        0
+      ]
+    },
+    {
+      "from": 8,
+      "transfers": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4348,
+        0,
+        559,
+        942,
+        0
+      ],
+      "totals": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        13539,
+        0,
+        17035,
+        15239,
+        0
+      ]
+    },
+    {
+      "from": 7,
+      "transfers": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2387,
+        11152,
+        0
+      ],
+      "totals": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        19422,
+        26391,
+        0
+      ]
+    }
+  ]
+}

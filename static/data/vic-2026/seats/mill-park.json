@@ -1,0 +1,196 @@
+{
+  "id": "mill-park",
+  "name": "Mill Park",
+  "declared": true,
+  "available": true,
+  "leader": "Liberal",
+  "leaderName": "Joel Drysdale",
+  "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Mill-Park-District-results/Mill-Park-results-distribution",
+  "updated": "",
+  "formal": 40386,
+  "informal": 3661,
+  "enrolled": 48297,
+  "majority": 20194,
+  "candidates": [
+    {
+      "name": "Elizabeth Nealy",
+      "party": "Australian Labor Party",
+      "votes": 9373
+    },
+    {
+      "name": "Joel Drysdale",
+      "party": "Liberal",
+      "votes": 11940
+    },
+    {
+      "name": "Kath Van Der End",
+      "party": "Family First",
+      "votes": 1030
+    },
+    {
+      "name": "Binoy Zacharias",
+      "party": "The Greens",
+      "votes": 4516
+    },
+    {
+      "name": "Aidan McLindon",
+      "party": "",
+      "votes": 316
+    },
+    {
+      "name": "Jesse Lambourn",
+      "party": "Victorian Socialists",
+      "votes": 1534
+    },
+    {
+      "name": "Arthur Tsoutsoulis",
+      "party": "One Nation Victoria",
+      "votes": 10947
+    },
+    {
+      "name": "Eve Levens",
+      "party": "Animal Justice Party",
+      "votes": 730
+    }
+  ],
+  "rounds": [
+    {
+      "from": 4,
+      "transfers": [
+        39,
+        41,
+        40,
+        53,
+        0,
+        37,
+        62,
+        44
+      ],
+      "totals": [
+        9412,
+        11981,
+        1070,
+        4569,
+        0,
+        1571,
+        11009,
+        774
+      ]
+    },
+    {
+      "from": 7,
+      "transfers": [
+        98,
+        66,
+        145,
+        188,
+        0,
+        135,
+        142,
+        0
+      ],
+      "totals": [
+        9510,
+        12047,
+        1215,
+        4757,
+        0,
+        1706,
+        11151,
+        0
+      ]
+    },
+    {
+      "from": 2,
+      "transfers": [
+        185,
+        245,
+        0,
+        277,
+        0,
+        107,
+        401,
+        0
+      ],
+      "totals": [
+        9695,
+        12292,
+        0,
+        5034,
+        0,
+        1813,
+        11552,
+        0
+      ]
+    },
+    {
+      "from": 5,
+      "transfers": [
+        238,
+        103,
+        0,
+        1308,
+        0,
+        0,
+        164,
+        0
+      ],
+      "totals": [
+        9933,
+        12395,
+        0,
+        6342,
+        0,
+        0,
+        11716,
+        0
+      ]
+    },
+    {
+      "from": 3,
+      "transfers": [
+        4625,
+        1147,
+        0,
+        0,
+        0,
+        0,
+        570,
+        0
+      ],
+      "totals": [
+        14558,
+        13542,
+        0,
+        0,
+        0,
+        0,
+        12286,
+        0
+      ]
+    },
+    {
+      "from": 6,
+      "transfers": [
+        1422,
+        10864,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "totals": [
+        15980,
+        24406,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}
